@@ -1,4 +1,5 @@
 import { wortGruppen } from "@/data/wortUpgrade";
+import WortUpgradeTable from "@/components/WortUpgradeTable";
 
 export const metadata = {
   title: "A1/A2 → B2 | Deutsch Mindmap",
@@ -19,7 +20,7 @@ export default function NangCapTuPage() {
         </h1>
         <p className="mt-3 text-neutral-500 max-w-2xl">
           Nhiều từ đơn giản có thể thay bằng từ chính xác, trang trọng hơn. Cột 3: <b>≈</b> đồng nghĩa,{" "}
-          <b>↔</b> trái nghĩa với từ B2.
+          <b>↔</b> trái nghĩa với từ B2. Bấm vào bất kỳ ô nào để nghe phát âm và xem nghĩa.
         </p>
         <nav className="mt-4 flex flex-wrap gap-2">
           {wortGruppen.map((g) => (
@@ -39,30 +40,7 @@ export default function NangCapTuPage() {
           <h2 className="text-xl font-bold mb-3">
             {g.title} <span className="text-neutral-400 font-medium">· {g.titleVi}</span>
           </h2>
-          <div className="overflow-x-auto rounded-xl border-2 border-neutral-800 bg-white dark:bg-neutral-950">
-            <table className="w-full min-w-[720px] border-collapse text-[15px]">
-              <thead>
-                <tr className="bg-neutral-100 dark:bg-neutral-900">
-                  <th className="border border-neutral-700 px-3 py-2 w-[16%] font-bold">A1/A2</th>
-                  <th className="border border-neutral-700 px-3 py-2 w-[20%] font-bold text-[#be123c]">B2</th>
-                  <th className="border border-neutral-700 px-3 py-2 w-[20%] font-bold">Đồng / trái nghĩa</th>
-                  <th className="border border-neutral-700 px-3 py-2 font-bold">Beispielsatz (B2)</th>
-                </tr>
-              </thead>
-              <tbody>
-                {g.rows.map((r) => (
-                  <tr key={r.a2 + r.b2} className="hover:bg-neutral-50 dark:hover:bg-neutral-900">
-                    <td className="border border-neutral-700 px-3 py-2 text-center font-semibold">{r.a2}</td>
-                    <td className="border border-neutral-700 px-3 py-2 text-center font-bold text-[#be123c]">{r.b2}</td>
-                    <td className="border border-neutral-700 px-3 py-2 text-center text-neutral-600 dark:text-neutral-300">
-                      {r.rel}
-                    </td>
-                    <td className="border border-neutral-700 px-3 py-2">{r.ex}</td>
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <WortUpgradeTable gruppe={g} />
         </section>
       ))}
     </div>
