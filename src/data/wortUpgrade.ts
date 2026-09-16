@@ -3,6 +3,11 @@
  * equivalent, a synonym (≈) or antonym (↔) of the B2 word, and an example
  * sentence using the B2 word.
  */
+import { verbenSections } from "./wortUpgrade/verben";
+import { nomenSections } from "./wortUpgrade/nomen";
+import { adjektiveSections } from "./wortUpgrade/adjektive";
+import { adverbienSections } from "./wortUpgrade/adverbien";
+
 export type WortUpgrade = {
   /** Column 1 — A1/A2 word */
   a2: string;
@@ -16,191 +21,31 @@ export type WortUpgrade = {
   ex: string;
 };
 
+/** Compact authoring form: [a2, b2, vi, rel, ex]. */
+export type WortRow = [string, string, string, string, string];
+
+export type WortSection = {
+  title: string;
+  titleVi: string;
+  /** Where the words are most useful: everyday speech, writing, or both. */
+  use: "Giao tiếp" | "Viết" | "Giao tiếp & Viết";
+  rows: WortUpgrade[];
+};
+
 export type WortGruppe = {
   id: string;
   title: string;
   titleVi: string;
-  rows: WortUpgrade[];
+  sections: WortSection[];
 };
 
 export const wortGruppen: WortGruppe[] = [
-  {
-    id: "verben",
-    title: "Verben",
-    titleVi: "Động từ",
-    rows: [
-      { a2: "sprechen", b2: "kommunizieren", vi: "giao tiếp, trao đổi", rel: "≈ sich verständigen", ex: "Im Team kommunizieren wir hauptsächlich per E-Mail." },
-      { a2: "bekommen", b2: "erhalten", vi: "nhận được", rel: "↔ versenden", ex: "Wir haben Ihre Bewerbung gestern erhalten." },
-      { a2: "benutzen", b2: "verwenden", vi: "sử dụng", rel: "≈ einsetzen", ex: "Für die Reinigung sollte man keine aggressiven Mittel verwenden." },
-      { a2: "essen", b2: "verzehren", vi: "ăn, dùng (thực phẩm)", rel: "≈ zu sich nehmen", ex: "Das Produkt sollte innerhalb von drei Tagen verzehrt werden." },
-      { a2: "machen", b2: "erledigen", vi: "giải quyết, hoàn thành", rel: "≈ bewältigen", ex: "Ich muss heute noch einige Behördengänge erledigen." },
-      { a2: "verstehen", b2: "begreifen", vi: "hiểu thấu", rel: "≈ nachvollziehen", ex: "Er hat endlich begriffen, worum es geht." },
-      { a2: "schicken", b2: "versenden", vi: "gửi đi", rel: "↔ empfangen", ex: "Die Einladungen werden nächste Woche versendet." },
-      { a2: "wegmachen", b2: "entfernen", vi: "loại bỏ, gỡ đi", rel: "↔ hinzufügen", ex: "Bitte entfernen Sie alle persönlichen Gegenstände." },
-      { a2: "brauchen", b2: "benötigen", vi: "cần", rel: "↔ verzichten auf", ex: "Für den Antrag benötigen Sie einen gültigen Ausweis." },
-      { a2: "vergessen", b2: "versäumen", vi: "lỡ, bỏ quên", rel: "≈ verpassen", ex: "Sie hat die Frist für die Anmeldung versäumt." },
-      { a2: "anfangen", b2: "beginnen", vi: "bắt đầu", rel: "↔ beenden", ex: "Die Veranstaltung beginnt pünktlich um 19 Uhr." },
-      { a2: "zeigen", b2: "präsentieren", vi: "trình bày, giới thiệu", rel: "≈ vorstellen", ex: "Morgen präsentiert das Team die Ergebnisse der Studie." },
-      { a2: "helfen", b2: "unterstützen", vi: "hỗ trợ, giúp đỡ", rel: "↔ behindern", ex: "Der Verein unterstützt Familien bei der Wohnungssuche." },
-      { a2: "sagen", b2: "mitteilen", vi: "thông báo", rel: "≈ bekannt geben", ex: "Bitte teilen Sie uns Ihre neue Adresse mit." },
-      { a2: "kaufen", b2: "erwerben", vi: "mua, sở hữu", rel: "↔ veräußern", ex: "Das Grundstück wurde von einer Stiftung erworben." },
-      { a2: "denken", b2: "vermuten", vi: "phỏng đoán", rel: "≈ annehmen", ex: "Die Polizei vermutet, dass der Täter geflohen ist." },
-      { a2: "fragen", b2: "sich erkundigen", vi: "hỏi thăm, tìm hiểu", rel: "↔ Auskunft geben", ex: "Ich möchte mich nach den Öffnungszeiten erkundigen." },
-      { a2: "sehen", b2: "beobachten", vi: "quan sát", rel: "≈ wahrnehmen", ex: "Forscher beobachten seit Jahren einen deutlichen Wandel." },
-      { a2: "finden (Meinung)", b2: "halten für", vi: "cho rằng, coi là", rel: "≈ erachten als", ex: "Ich halte diesen Vorschlag für wenig realistisch." },
-      { a2: "wählen", b2: "sich entscheiden", vi: "quyết định", rel: "↔ zögern", ex: "Nach langem Überlegen hat sie sich für das Studium entschieden." },
-      { a2: "zumachen", b2: "schließen", vi: "đóng cửa", rel: "↔ eröffnen", ex: "Die Filiale wird Ende des Jahres geschlossen." },
-      { a2: "aufmachen", b2: "eröffnen", vi: "khai trương, mở", rel: "↔ schließen", ex: "In der Innenstadt hat ein neues Museum eröffnet." },
-      { a2: "kaputt machen", b2: "beschädigen", vi: "làm hư hại", rel: "↔ reparieren", ex: "Der Sturm hat mehrere Dächer beschädigt." },
-      { a2: "reparieren", b2: "instand setzen", vi: "sửa chữa, tu bổ", rel: "↔ beschädigen", ex: "Die Brücke muss dringend instand gesetzt werden." },
-      { a2: "besser machen", b2: "verbessern", vi: "cải thiện", rel: "↔ verschlechtern", ex: "Die Maßnahmen sollen die Luftqualität verbessern." },
-      { a2: "mehr werden", b2: "zunehmen", vi: "tăng lên", rel: "↔ abnehmen", ex: "Der Verkehr in den Städten nimmt ständig zu." },
-      { a2: "weniger werden", b2: "sinken", vi: "giảm xuống", rel: "↔ steigen", ex: "Die Arbeitslosenquote ist im letzten Jahr gesunken." },
-      { a2: "gehen (weg)", b2: "verlassen", vi: "rời khỏi", rel: "↔ betreten", ex: "Viele junge Menschen verlassen ihr Dorf." },
-      { a2: "reingehen", b2: "betreten", vi: "bước vào", rel: "↔ verlassen", ex: "Das Gelände darf nur mit Helm betreten werden." },
-      { a2: "erzählen", b2: "berichten", vi: "tường thuật, kể lại", rel: "≈ schildern", ex: "Die Zeitung berichtet ausführlich über den Unfall." },
-      { a2: "erklären", b2: "erläutern", vi: "giải thích cặn kẽ", rel: "≈ verdeutlichen", ex: "Könnten Sie das Verfahren bitte genauer erläutern?" },
-      { a2: "wollen", b2: "beabsichtigen", vi: "có ý định", rel: "≈ vorhaben", ex: "Die Firma beabsichtigt, 200 neue Stellen zu schaffen." },
-      { a2: "können", b2: "in der Lage sein", vi: "có khả năng", rel: "≈ imstande sein", ex: "Er ist nicht in der Lage, die Kosten allein zu tragen." },
-      { a2: "müssen", b2: "verpflichtet sein", vi: "có nghĩa vụ", rel: "↔ freigestellt sein", ex: "Arbeitgeber sind verpflichtet, die Daten zu schützen." },
-      { a2: "erlauben", b2: "genehmigen", vi: "cho phép, phê duyệt", rel: "↔ verbieten", ex: "Der Antrag auf Elternzeit wurde genehmigt." },
-      { a2: "verbieten", b2: "untersagen", vi: "cấm", rel: "↔ gestatten", ex: "Das Rauchen ist im gesamten Gebäude untersagt." },
-      { a2: "probieren", b2: "ausprobieren / testen", vi: "thử nghiệm", rel: "≈ erproben", ex: "Das neue System wird zunächst in zwei Städten erprobt." },
-      { a2: "suchen", b2: "recherchieren", vi: "tra cứu, tìm hiểu", rel: "≈ nachforschen", ex: "Vor der Reise habe ich im Internet recherchiert." },
-      { a2: "bleiben", b2: "verweilen", vi: "lưu lại, nán lại", rel: "↔ aufbrechen", ex: "Die Gäste verweilten noch lange im Garten." },
-      { a2: "wohnen", b2: "ansässig sein", vi: "cư ngụ, đặt trụ sở", rel: "≈ sich niederlassen", ex: "Das Unternehmen ist seit 1950 in Hamburg ansässig." },
-      { a2: "bezahlen", b2: "begleichen", vi: "thanh toán", rel: "↔ schulden", ex: "Bitte begleichen Sie die Rechnung innerhalb von 14 Tagen." },
-      { a2: "sparen", b2: "einsparen", vi: "tiết kiệm", rel: "↔ verschwenden", ex: "Durch die Dämmung lassen sich Heizkosten einsparen." },
-      { a2: "ändern", b2: "modifizieren", vi: "sửa đổi, điều chỉnh", rel: "≈ anpassen", ex: "Der Plan musste mehrmals modifiziert werden." },
-      { a2: "lernen", b2: "sich aneignen", vi: "tiếp thu, lĩnh hội", rel: "↔ verlernen", ex: "Im Praktikum hat sie sich wichtige Kenntnisse angeeignet." },
-      { a2: "glauben", b2: "überzeugt sein", vi: "tin chắc", rel: "↔ bezweifeln", ex: "Ich bin überzeugt, dass sich die Mühe lohnt." },
-      { a2: "mögen", b2: "schätzen", vi: "quý trọng", rel: "↔ verachten", ex: "Ich schätze Ihre Offenheit sehr." },
-      { a2: "hoffen", b2: "erwarten", vi: "mong đợi, dự kiến", rel: "↔ befürchten", ex: "Experten erwarten einen Anstieg der Preise." },
-      { a2: "Angst haben", b2: "befürchten", vi: "lo sợ", rel: "↔ erhoffen", ex: "Viele befürchten, ihren Arbeitsplatz zu verlieren." },
-      { a2: "treffen", b2: "begegnen", vi: "tình cờ gặp", rel: "≈ zusammentreffen", ex: "Ich bin ihm zufällig am Bahnhof begegnet." },
-      { a2: "warten", b2: "abwarten", vi: "chờ xem", rel: "↔ handeln", ex: "Wir sollten die Ergebnisse der Untersuchung abwarten." },
-      { a2: "geben", b2: "überreichen", vi: "trao tặng", rel: "↔ entgegennehmen", ex: "Die Bürgermeisterin überreichte die Auszeichnung." },
-      { a2: "nehmen", b2: "entgegennehmen", vi: "tiếp nhận", rel: "↔ überreichen", ex: "Die Rezeption nimmt Ihre Pakete gern entgegen." },
-      { a2: "kontrollieren", b2: "überprüfen", vi: "kiểm tra lại", rel: "≈ kontrollieren", ex: "Bitte überprüfen Sie Ihre Angaben noch einmal." },
-      { a2: "planen", b2: "organisieren", vi: "tổ chức", rel: "≈ koordinieren", ex: "Sie organisiert jedes Jahr ein Sommerfest für die Nachbarn." },
-      { a2: "streiten", b2: "sich auseinandersetzen", vi: "tranh luận, đối mặt", rel: "↔ sich einigen", ex: "Die Parteien setzen sich seit Monaten über die Reform auseinander." },
-    ],
-  },
-  {
-    id: "nomen",
-    title: "Nomen",
-    titleVi: "Danh từ",
-    rows: [
-      { a2: "der Fehler", b2: "der Irrtum", vi: "sự nhầm lẫn", rel: "↔ die Richtigkeit", ex: "Das war ein bedauerlicher Irrtum der Verwaltung." },
-      { a2: "die Idee", b2: "der Einfall", vi: "ý tưởng chợt nảy ra", rel: "≈ der Gedanke", ex: "Ihr kam ein genialer Einfall für das Projekt." },
-      { a2: "das Problem", b2: "die Schwierigkeit", vi: "khó khăn", rel: "↔ die Lösung", ex: "Neue Mitarbeiter haben oft Schwierigkeiten mit der Software." },
-      { a2: "die Arbeit", b2: "die Tätigkeit", vi: "công việc, hoạt động", rel: "≈ die Beschäftigung", ex: "Seine Tätigkeit umfasst vor allem die Beratung von Kunden." },
-      { a2: "der Job", b2: "die Stelle", vi: "vị trí việc làm", rel: "≈ die Position", ex: "Die Stelle ist ab sofort zu besetzen." },
-      { a2: "das Geld", b2: "die finanziellen Mittel", vi: "nguồn tài chính", rel: "≈ das Kapital", ex: "Für die Sanierung fehlen die finanziellen Mittel." },
-      { a2: "der Grund", b2: "die Ursache", vi: "nguyên nhân", rel: "↔ die Folge", ex: "Die Ursache des Brandes ist noch unklar." },
-      { a2: "das Ende", b2: "der Abschluss", vi: "sự kết thúc, hoàn tất", rel: "↔ der Beginn", ex: "Nach Abschluss der Bauarbeiten wird die Straße freigegeben." },
-      { a2: "der Anfang", b2: "der Beginn", vi: "sự bắt đầu", rel: "↔ das Ende", ex: "Zu Beginn des Semesters gibt es eine Einführung." },
-      { a2: "die Hilfe", b2: "die Unterstützung", vi: "sự hỗ trợ", rel: "↔ die Behinderung", ex: "Vielen Dank für Ihre freundliche Unterstützung." },
-      { a2: "die Frage", b2: "die Anfrage", vi: "yêu cầu, thư hỏi", rel: "↔ die Antwort", ex: "Wir haben Ihre Anfrage an die zuständige Abteilung weitergeleitet." },
-      { a2: "die Antwort", b2: "die Rückmeldung", vi: "phản hồi", rel: "≈ die Stellungnahme", ex: "Ich warte noch auf eine Rückmeldung vom Personalbüro." },
-      { a2: "die Meinung", b2: "die Ansicht", vi: "quan điểm", rel: "≈ der Standpunkt", ex: "Nach Ansicht der Experten ist die Maßnahme sinnvoll." },
-      { a2: "das Ziel", b2: "die Absicht", vi: "ý định", rel: "≈ das Vorhaben", ex: "Er hatte nie die Absicht, jemanden zu verletzen." },
-      { a2: "die Chance", b2: "die Gelegenheit", vi: "cơ hội, dịp", rel: "≈ die Möglichkeit", ex: "Das Praktikum ist eine gute Gelegenheit, Erfahrungen zu sammeln." },
-      { a2: "der Plan", b2: "das Konzept", vi: "kế hoạch, phương án", rel: "≈ der Entwurf", ex: "Die Stadt hat ein neues Konzept für den Nahverkehr vorgelegt." },
-      { a2: "das Ergebnis", b2: "die Konsequenz", vi: "hệ quả", rel: "↔ die Ursache", ex: "Die Entscheidung hatte weitreichende Konsequenzen." },
-      { a2: "die Regel", b2: "die Vorschrift", vi: "quy định", rel: "≈ die Bestimmung", ex: "Alle Mitarbeiter müssen die Sicherheitsvorschriften einhalten." },
-      { a2: "der Streit", b2: "der Konflikt", vi: "xung đột", rel: "↔ die Einigung", ex: "Der Konflikt zwischen den Nachbarn eskalierte." },
-      { a2: "die Angst", b2: "die Befürchtung", vi: "nỗi lo ngại", rel: "↔ die Zuversicht", ex: "Die Befürchtungen der Anwohner haben sich nicht bestätigt." },
-      { a2: "der Wunsch", b2: "das Bedürfnis", vi: "nhu cầu", rel: "≈ das Anliegen", ex: "Ältere Menschen haben ein starkes Bedürfnis nach Sicherheit." },
-      { a2: "die Wohnung", b2: "die Unterkunft", vi: "chỗ ở", rel: "≈ die Bleibe", ex: "Die Stadt sucht dringend Unterkünfte für Studierende." },
-      { a2: "das Essen", b2: "die Ernährung", vi: "chế độ ăn uống", rel: "≈ die Verpflegung", ex: "Eine ausgewogene Ernährung ist wichtig für die Gesundheit." },
-      { a2: "der Arzt", b2: "der Mediziner", vi: "bác sĩ, nhà y học", rel: "≈ die Fachkraft", ex: "Die Mediziner warnen vor einer neuen Grippewelle." },
-      { a2: "die Firma", b2: "das Unternehmen", vi: "doanh nghiệp", rel: "≈ der Betrieb", ex: "Das Unternehmen beschäftigt über 3.000 Mitarbeiter." },
-      { a2: "der Chef", b2: "die Führungskraft", vi: "người quản lý", rel: "↔ der Angestellte", ex: "Gute Führungskräfte fördern ihr Team." },
-      { a2: "der Preis", b2: "die Kosten", vi: "chi phí", rel: "≈ der Aufwand", ex: "Die Kosten für die Renovierung sind stark gestiegen." },
-      { a2: "die Lösung", b2: "der Ausweg", vi: "lối thoát", rel: "↔ die Sackgasse", ex: "Für viele Familien gibt es keinen Ausweg aus der Schuldenfalle." },
-      { a2: "die Erfahrung", b2: "die Kenntnis", vi: "kiến thức, hiểu biết", rel: "↔ die Unwissenheit", ex: "Gute Deutschkenntnisse sind Voraussetzung für die Stelle." },
-      { a2: "die Veränderung", b2: "der Wandel", vi: "sự thay đổi", rel: "↔ der Stillstand", ex: "Der demografische Wandel stellt die Gesellschaft vor Herausforderungen." },
-      { a2: "der Vorteil", b2: "der Nutzen", vi: "lợi ích", rel: "↔ der Nachteil", ex: "Der Nutzen der neuen Technik ist unbestritten." },
-      { a2: "der Nachteil", b2: "die Schattenseite", vi: "mặt trái", rel: "↔ der Vorzug", ex: "Die Digitalisierung hat auch ihre Schattenseiten." },
-      { a2: "die Freizeit", b2: "die Mußezeit", vi: "thời gian rảnh rỗi", rel: "↔ die Arbeitszeit", ex: "In seiner Mußezeit widmet er sich der Malerei." },
-      { a2: "die Reise", b2: "der Aufenthalt", vi: "thời gian lưu trú", rel: "≈ der Besuch", ex: "Während meines Aufenthalts in Berlin habe ich viel gelernt." },
-      { a2: "die Hausaufgabe", b2: "die Aufgabenstellung", vi: "đề bài, yêu cầu", rel: "≈ der Auftrag", ex: "Lesen Sie die Aufgabenstellung sorgfältig durch." },
-    ],
-  },
-  {
-    id: "adjektive",
-    title: "Adjektive",
-    titleVi: "Tính từ",
-    rows: [
-      { a2: "schnell", b2: "rasch", vi: "nhanh chóng", rel: "↔ langsam", ex: "Die Polizei war rasch am Unfallort." },
-      { a2: "klein", b2: "winzig", vi: "tí hon, rất nhỏ", rel: "↔ riesig", ex: "Die Wohnung hat nur eine winzige Küche." },
-      { a2: "groß", b2: "riesig", vi: "khổng lồ", rel: "↔ winzig", ex: "Das Interesse an dem Kurs war riesig." },
-      { a2: "schön", b2: "attraktiv", vi: "hấp dẫn", rel: "↔ unattraktiv", ex: "Die Stadt ist ein attraktiver Standort für Unternehmen." },
-      { a2: "wichtig", b2: "bedeutend", vi: "quan trọng, đáng kể", rel: "↔ unwesentlich", ex: "Sie leistete einen bedeutenden Beitrag zur Forschung." },
-      { a2: "gut", b2: "hervorragend", vi: "xuất sắc", rel: "↔ mangelhaft", ex: "Das Hotel bietet einen hervorragenden Service." },
-      { a2: "schlecht", b2: "mangelhaft", vi: "kém, có khiếm khuyết", rel: "↔ einwandfrei", ex: "Die Qualität der Ware war mangelhaft." },
-      { a2: "neu", b2: "modern / aktuell", vi: "hiện đại / cập nhật", rel: "↔ veraltet", ex: "Die Software ist leider völlig veraltet." },
-      { a2: "alt", b2: "veraltet", vi: "lỗi thời", rel: "↔ zeitgemäß", ex: "Viele Schulen arbeiten noch mit veralteter Technik." },
-      { a2: "schwer", b2: "anspruchsvoll", vi: "đòi hỏi cao", rel: "↔ mühelos", ex: "Die Prüfung ist anspruchsvoll, aber machbar." },
-      { a2: "leicht", b2: "mühelos", vi: "dễ dàng, không tốn sức", rel: "↔ mühsam", ex: "Sie hat die Aufgabe mühelos gelöst." },
-      { a2: "teuer", b2: "kostspielig", vi: "đắt đỏ", rel: "↔ preiswert", ex: "Ein Studium im Ausland ist oft sehr kostspielig." },
-      { a2: "billig", b2: "preiswert", vi: "giá phải chăng", rel: "↔ kostspielig", ex: "In der Kantine kann man preiswert essen." },
-      { a2: "richtig", b2: "zutreffend", vi: "đúng, chính xác", rel: "↔ unzutreffend", ex: "Kreuzen Sie die zutreffende Antwort an." },
-      { a2: "falsch", b2: "fehlerhaft", vi: "có lỗi, sai sót", rel: "↔ einwandfrei", ex: "Die Rechnung war leider fehlerhaft." },
-      { a2: "krank", b2: "erkrankt", vi: "bị bệnh", rel: "↔ genesen", ex: "Mehrere Mitarbeiter sind an Grippe erkrankt." },
-      { a2: "müde", b2: "erschöpft", vi: "kiệt sức", rel: "↔ ausgeruht", ex: "Nach der Nachtschicht war sie völlig erschöpft." },
-      { a2: "froh", b2: "erleichtert", vi: "nhẹ nhõm", rel: "↔ besorgt", ex: "Wir waren erleichtert, als die Nachricht kam." },
-      { a2: "traurig", b2: "betrübt", vi: "buồn rầu", rel: "↔ heiter", ex: "Er wirkte nach dem Gespräch sehr betrübt." },
-      { a2: "böse", b2: "verärgert", vi: "bực tức", rel: "↔ zufrieden", ex: "Die Kunden sind über die Verspätung verärgert." },
-      { a2: "nett", b2: "zuvorkommend", vi: "chu đáo, lịch thiệp", rel: "↔ unhöflich", ex: "Das Personal war äußerst zuvorkommend." },
-      { a2: "klug", b2: "scharfsinnig", vi: "sắc sảo", rel: "↔ einfältig", ex: "Die Journalistin stellte scharfsinnige Fragen." },
-      { a2: "komisch", b2: "merkwürdig", vi: "kỳ lạ", rel: "↔ gewöhnlich", ex: "Ich fand sein Verhalten ziemlich merkwürdig." },
-      { a2: "möglich", b2: "denkbar", vi: "có thể xảy ra", rel: "↔ ausgeschlossen", ex: "Es ist durchaus denkbar, dass die Preise weiter steigen." },
-      { a2: "nötig", b2: "erforderlich", vi: "cần thiết", rel: "↔ überflüssig", ex: "Für die Stelle ist ein Führerschein erforderlich." },
-      { a2: "klar", b2: "eindeutig", vi: "rõ ràng, dứt khoát", rel: "↔ mehrdeutig", ex: "Die Ergebnisse der Studie sind eindeutig." },
-      { a2: "sicher", b2: "zuverlässig", vi: "đáng tin cậy", rel: "↔ unzuverlässig", ex: "Wir suchen einen zuverlässigen Partner." },
-      { a2: "normal", b2: "üblich", vi: "thông thường", rel: "↔ ungewöhnlich", ex: "In Deutschland ist es üblich, pünktlich zu sein." },
-      { a2: "voll", b2: "überfüllt", vi: "chật cứng", rel: "↔ menschenleer", ex: "Zur Rushhour sind die Züge überfüllt." },
-      { a2: "leer", b2: "menschenleer", vi: "vắng tanh", rel: "↔ überfüllt", ex: "Nachts sind die Straßen fast menschenleer." },
-      { a2: "laut", b2: "lärmend", vi: "ồn ào", rel: "↔ still", ex: "Die lärmende Baustelle stört die Anwohner." },
-      { a2: "ruhig", b2: "gelassen", vi: "điềm tĩnh", rel: "↔ nervös", ex: "Trotz des Drucks blieb sie ganz gelassen." },
-      { a2: "interessant", b2: "spannend / faszinierend", vi: "hấp dẫn / cuốn hút", rel: "↔ langweilig", ex: "Der Vortrag war absolut faszinierend." },
-      { a2: "gefährlich", b2: "riskant", vi: "rủi ro", rel: "↔ ungefährlich", ex: "Die Investition gilt als ziemlich riskant." },
-      { a2: "gesund", b2: "bekömmlich", vi: "dễ tiêu, tốt cho sức khỏe", rel: "↔ schädlich", ex: "Leichte Kost ist besonders bekömmlich." },
-      { a2: "ehrlich", b2: "aufrichtig", vi: "chân thành", rel: "↔ heuchlerisch", ex: "Ich danke Ihnen für Ihre aufrichtige Meinung." },
-    ],
-  },
-  {
-    id: "adverbien",
-    title: "Adverbien",
-    titleVi: "Trạng từ",
-    rows: [
-      { a2: "jeden Tag", b2: "täglich", vi: "hằng ngày", rel: "≈ tagtäglich", ex: "Die Medikamente müssen täglich eingenommen werden." },
-      { a2: "zusammen", b2: "gemeinsam", vi: "cùng nhau", rel: "↔ getrennt", ex: "Wir haben das Projekt gemeinsam entwickelt." },
-      { a2: "immer", b2: "ständig", vi: "liên tục", rel: "↔ selten", ex: "Das Telefon klingelt ständig." },
-      { a2: "jetzt", b2: "derzeit / aktuell", vi: "hiện tại", rel: "↔ früher", ex: "Derzeit sind alle Plätze belegt." },
-      { a2: "oft", b2: "häufig", vi: "thường xuyên", rel: "↔ selten", ex: "Dieser Fehler tritt häufig bei Anfängern auf." },
-      { a2: "manchmal", b2: "gelegentlich", vi: "thỉnh thoảng", rel: "≈ ab und zu", ex: "Gelegentlich arbeite ich im Homeoffice." },
-      { a2: "nie", b2: "keineswegs", vi: "hoàn toàn không", rel: "↔ durchaus", ex: "Das Problem ist keineswegs gelöst." },
-      { a2: "sehr", b2: "äußerst", vi: "cực kỳ", rel: "↔ kaum", ex: "Die Situation ist äußerst kompliziert." },
-      { a2: "fast", b2: "nahezu", vi: "gần như", rel: "≈ beinahe", ex: "Nahezu alle Teilnehmer haben bestanden." },
-      { a2: "vielleicht", b2: "möglicherweise", vi: "có lẽ", rel: "↔ zweifellos", ex: "Möglicherweise verschiebt sich der Termin." },
-      { a2: "sicher", b2: "zweifellos", vi: "chắc chắn", rel: "↔ fraglich", ex: "Das ist zweifellos die beste Lösung." },
-      { a2: "auch", b2: "ebenfalls", vi: "cũng vậy", rel: "≈ gleichfalls", ex: "Die Kollegen aus Wien waren ebenfalls anwesend." },
-      { a2: "aber", b2: "jedoch", vi: "tuy nhiên", rel: "≈ allerdings", ex: "Die Idee ist gut, jedoch zu teuer." },
-      { a2: "deshalb", b2: "folglich", vi: "do đó", rel: "≈ infolgedessen", ex: "Er hat die Frist verpasst, folglich wurde der Antrag abgelehnt." },
-      { a2: "danach", b2: "anschließend", vi: "sau đó", rel: "↔ zuvor", ex: "Anschließend findet eine Diskussion statt." },
-      { a2: "vorher", b2: "zuvor", vi: "trước đó", rel: "↔ anschließend", ex: "Zuvor müssen Sie sich online registrieren." },
-      { a2: "sofort", b2: "unverzüglich", vi: "ngay lập tức", rel: "↔ verzögert", ex: "Bitte informieren Sie uns unverzüglich über Änderungen." },
-      { a2: "schnell", b2: "zügig", vi: "nhanh gọn", rel: "↔ schleppend", ex: "Die Bauarbeiten gehen zügig voran." },
-      { a2: "leider", b2: "bedauerlicherweise", vi: "đáng tiếc là", rel: "↔ erfreulicherweise", ex: "Bedauerlicherweise müssen wir Ihnen absagen." },
-      { a2: "zum Glück", b2: "glücklicherweise", vi: "may mắn là", rel: "↔ unglücklicherweise", ex: "Glücklicherweise wurde niemand verletzt." },
-      { a2: "wirklich", b2: "tatsächlich", vi: "thực sự", rel: "≈ in der Tat", ex: "Die Kosten sind tatsächlich höher als erwartet." },
-      { a2: "genug", b2: "ausreichend", vi: "đủ", rel: "↔ unzureichend", ex: "Es gibt nicht ausreichend Kitaplätze." },
-      { a2: "überall", b2: "flächendeckend", vi: "trên diện rộng", rel: "↔ vereinzelt", ex: "Schnelles Internet ist noch nicht flächendeckend verfügbar." },
-      { a2: "zuerst", b2: "zunächst", vi: "trước tiên", rel: "↔ schließlich", ex: "Zunächst möchte ich mich vorstellen." },
-      { a2: "am Ende", b2: "schließlich", vi: "cuối cùng", rel: "↔ zunächst", ex: "Schließlich einigten sich beide Seiten auf einen Kompromiss." },
-    ],
-  },
+  { id: "verben", title: "Verben", titleVi: "Động từ", sections: verbenSections },
+  { id: "nomen", title: "Nomen", titleVi: "Danh từ", sections: nomenSections },
+  { id: "adjektive", title: "Adjektive", titleVi: "Tính từ", sections: adjektiveSections },
+  { id: "adverbien", title: "Adverbien", titleVi: "Trạng từ & từ nối", sections: adverbienSections },
 ];
+
+export function countRows(gruppe: WortGruppe) {
+  return gruppe.sections.reduce((sum, s) => sum + s.rows.length, 0);
+}
