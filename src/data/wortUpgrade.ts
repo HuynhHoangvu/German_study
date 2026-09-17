@@ -5,6 +5,7 @@
  */
 import { verbenSections } from "./wortUpgrade/verben";
 import { nomenSections } from "./wortUpgrade/nomen";
+import { nomenPraepSections } from "./wortUpgrade/nomenPraep";
 import { adjektiveSections } from "./wortUpgrade/adjektive";
 import { adverbienSections } from "./wortUpgrade/adverbien";
 
@@ -42,6 +43,7 @@ export type WortGruppe = {
 export const wortGruppen: WortGruppe[] = [
   { id: "verben", title: "Verben", titleVi: "Động từ", sections: verbenSections },
   { id: "nomen", title: "Nomen", titleVi: "Danh từ", sections: nomenSections },
+  { id: "nomen-praep", title: "Nomen + Präposition", titleVi: "Cụm danh từ + giới từ", sections: nomenPraepSections },
   { id: "adjektive", title: "Adjektive", titleVi: "Tính từ", sections: adjektiveSections },
   { id: "adverbien", title: "Adverbien", titleVi: "Trạng từ & từ nối", sections: adverbienSections },
 ];
