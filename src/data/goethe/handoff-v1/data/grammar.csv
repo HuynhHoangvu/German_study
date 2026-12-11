@@ -1,0 +1,13 @@
+﻿id,de,vi,rule_vi,example_de,example_vi,source_id
+g01,Konzessivsatz,Nhượng bộ,"obwohl + động từ cuối mệnh đề, trotzdem + động từ ở vị trí 2.","Obwohl die Miete steigt, ziehen wir nicht um. Trotzdem suchen wir eine günstigere Wohnung.","Dù tiền thuê tăng, chúng tôi vẫn không chuyển đi. Tuy vậy, chúng tôi tìm một căn rẻ hơn.",original
+g02,Finalsatz,Mục đích,"um ... zu khi hai hành động chung chủ thể, damit cho phép chủ thể khác.","Die Stadt baut Rampen, damit alle das Gebäude betreten können.",Thành phố xây đường dốc để mọi người vào được tòa nhà.,original
+g03,Passiv mit Modalverb,Bị động với động từ tình thái,Modalverb + Partizip II + werden.,Der Antrag muss bis Freitag eingereicht werden.,Đơn phải được nộp trước hoặc vào thứ Sáu.,original
+g04,Relativsatz,Mệnh đề quan hệ,Giống và số theo danh từ được bổ nghĩa. Cách theo vai trò trong mệnh đề phụ.,"Die Kollegin, mit der ich arbeite, kommt aus Köln.",Đồng nghiệp làm cùng tôi đến từ Köln.,original
+g05,Konjunktiv II,Cách nói giả định hoặc lịch sự,"Könnten Sie ...? dùng khi đề nghị lịch sự. Nếu điều kiện phi thực, có thể dùng wenn + hätte/wäre/würde.",Könnten Sie mir einen Ersatztermin anbieten?,Ông/bà có thể xếp cho tôi một lịch thay thế không?,original
+g06,Indirekte Frage,Câu hỏi gián tiếp,Dùng ob cho câu hỏi có/không và giữ từ để hỏi ở câu hỏi mở. Động từ chia đứng cuối.,"Ich möchte wissen, ob der Kurs noch Plätze hat.",Tôi muốn biết khóa học còn chỗ không.,original
+g07,Infinitiv mit zu,Động từ nguyên mẫu với zu,"Với động từ tách được, zu đứng giữa tiền tố và thân động từ.","Ich habe vor, früh aufzustehen.",Tôi định dậy sớm.,original
+g08,Präpositionalobjekt,Bổ ngữ giới từ,"Học cả giới từ và cách. Khi hỏi về vật hoặc sự việc, có thể dùng wo(r) + giới từ.",Worauf warten Sie? Ich warte auf die Antwort.,Ông/bà đang chờ gì? Tôi đang chờ câu trả lời.,original
+g09,Nominalisierung,Danh từ hóa,"Khi dùng wegen với danh từ trong văn viết chuẩn, ưu tiên Genitiv.",Wegen des starken Regens wurde das Fest verschoben.,"Vì mưa lớn, lễ hội đã bị hoãn.",original
+g10,Satzverknüpfung,Liên kết hệ quả,"deshalb đứng vị trí 1 và động từ chia đứng ngay sau, còn weil đưa động từ về cuối mệnh đề.",Der Bus fiel aus. Deshalb kam ich später.,Xe buýt bị hủy chuyến. Vì vậy tôi đến muộn.,original
+g11,Partizipialattribut,Định ngữ phân từ,Partizip II bổ nghĩa cho danh từ và chia đuôi như tính từ.,Die gestern veröffentlichten Zahlen sind vorläufig.,Các số liệu công bố hôm qua là tạm thời.,original
+g12,Zweiteilige Konnektoren,Liên từ đôi,sowohl ... als auch nối cấu trúc song song. Không đặt dấu phẩy chỉ vì có cặp nối này.,Das Angebot ist sowohl günstig als auch leicht zugänglich.,Dịch vụ vừa rẻ vừa dễ tiếp cận.,original

@@ -1,0 +1,17 @@
+﻿id,function_de,function_vi,form_de,meaning_vi,source_id
+r01,Meinung,Nêu quan điểm,"Ich halte es für sinnvoll, dass …",Tôi cho rằng việc … là hợp lý.,original
+r02,Begründung,Đưa lý do,"Ein wesentlicher Grund dafür ist, dass …",Một lý do quan trọng cho điều đó là …,original
+r03,Beispiel,Nêu ví dụ,Das lässt sich am Beispiel von … verdeutlichen.,Có thể làm rõ điều này qua ví dụ về …,original
+r04,Gegenposition,Phản biện,"Ich verstehe Ihren Einwand. Allerdings stellt sich die Frage, ob …","Tôi hiểu ý kiến phản đối của ông/bà. Tuy nhiên, câu hỏi đặt ra là liệu …",original
+r05,Abwägung,Cân nhắc,"Dem Vorteil, dass …, steht der Nachteil gegenüber, dass …","Bên cạnh lợi thế là …, còn có bất lợi là …",original
+r06,Zustimmung,Đồng tình có điều kiện,"Dem würde ich unter der Voraussetzung zustimmen, dass …",Tôi sẽ đồng ý với điều đó với điều kiện …,original
+r07,Nachfrage,Hỏi làm rõ,"Könnten Sie kurz erläutern, was Sie unter … verstehen?",Ông/bà có thể giải thích ngắn gọn ông/bà hiểu … là gì không?,original
+r08,Gliederung,Bố cục bài trình bày,Zunächst gehe ich auf … ein. Anschließend erläutere ich …,Trước tiên tôi đề cập đến … Sau đó tôi trình bày …,original
+r09,Zusammenfassung,Tóm tắt,"Zusammenfassend lässt sich festhalten, dass …","Tóm lại, có thể khẳng định rằng …",original
+r10,Entschuldigung,Xin lỗi trang trọng,"Ich bitte Sie, die kurzfristige Änderung zu entschuldigen.",Tôi mong ông/bà thông cảm cho thay đổi sát giờ.,original
+r11,Bitte,Đề nghị lịch sự,"Wäre es möglich, den Termin auf … zu verschieben?",Liệu có thể dời lịch sang … được không?,original
+r12,Kompromiss,Đề xuất thỏa hiệp,"Könnten wir uns darauf einigen, zunächst … zu erproben?",Chúng ta có thể thống nhất thử … trước được không?,original
+r13,Alternative,Nêu phương án khác,"Eine praktikable Alternative bestünde darin, …",Một phương án khả thi là …,original
+r14,Einschränkung,Nêu giới hạn,"Diese Lösung eignet sich nur, sofern …",Giải pháp này chỉ phù hợp với điều kiện …,original
+r15,Überleitung,Chuyển ý,Damit komme ich zu einem weiteren Aspekt.,"Tiếp theo, tôi xin đề cập một khía cạnh khác.",original
+r16,Verständnis,Bày tỏ thấu hiểu,"Mir ist bewusst, dass die Änderung zusätzlichen Aufwand verursacht.",Tôi hiểu rằng thay đổi này làm phát sinh thêm việc.,original

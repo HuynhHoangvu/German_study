@@ -1,0 +1,27 @@
+﻿id,de,vi,description_de,level_hint,root_node_id,source_id
+gesundheit,Gesundheit,Sức khỏe,"Gewohnheiten, Krankheiten und gesunde Lebensweise",B2,node:gesundheit:root,local_topics
+kriminalitaet,Kriminalität,Tội phạm,"Ursachen, Arten und Bekämpfung von Kriminalität",B2,node:kriminalitaet:root,local_topics
+verkehr,Verkehr / Transport,Giao thông,"Verkehrsmittel, Probleme und Lösungen im Verkehr",B2,node:verkehr:root,local_topics
+umwelt,Umwelt,Môi trường,"Umweltprobleme, Klimawandel und Umweltschutz",B2,node:umwelt:root,local_topics
+arbeit,Arbeit & Beruf,Công việc,"Arbeitswelt, Bewerbung und Work-Life-Balance",B2,node:arbeit:root,local_topics
+bildung,Bildung,Giáo dục,"Schulsystem, Studium und lebenslanges Lernen",B2,node:bildung:root,local_topics
+familie,Familie,Gia đình,"Familienformen, Erziehung und Generationen",B2,node:familie:root,local_topics
+wohnen,Wohnen,Nhà ở,"Wohnformen, Wohnungssuche und Wohnungsmarkt",B2,node:wohnen:root,local_topics
+reisen,Reisen & Tourismus,Du lịch,"Reiseformen, Vorteile und Auswirkungen des Tourismus",B2,node:reisen:root,local_topics
+technologie,Technologie & Medien,Công nghệ & truyền thông,"Digitalisierung, soziale Medien und ihre Auswirkungen",B2,node:technologie:root,local_topics
+ernaehrung,Ernährung,Dinh dưỡng,"Essgewohnheiten, gesunde Ernährung und Ernährungstrends",B2,node:ernaehrung:root,local_topics
+freizeit,Freizeit,Thời gian rảnh,"Freizeitaktivitäten, Hobbys und ihre Bedeutung",B2,node:freizeit:root,local_topics
+kultur,Kultur & Kunst,Văn hóa & Nghệ thuật,"Theater, Musik, Museen, Feste und interkulturelle Unterschiede",B2,node:kultur:root,local_topics
+konsum,Konsum & Geld,Tiêu dùng & Tiền bạc,"Einkaufsgewohnheiten, Online-Shopping, Sparen und Konsumgesellschaft",B2,node:konsum:root,local_topics
+sport,Sport & Fitness,Thể thao & Thể hình,"Breitensport, Leistungssport, Extremsport und die Rolle des Sports",B2,node:sport:root,local_topics
+sprache,Sprache & Kommunikation,Ngôn ngữ & Giao tiếp,"Fremdsprachen lernen, Körpersprache, Dialekte und Mehrsprachigkeit",B2,node:sprache:root,local_topics
+politik,Politik & Gesellschaft,Chính trị & Xã hội,"Integration, Gleichberechtigung, Ehrenamt und demografischer Wandel",B2,node:politik:root,local_topics
+krankenpflege,Krankenpflege & Klinik,Chăm sóc y tế & Bệnh viện,"Fachsprache Pflege: Stationen, Schichten, Geräte und Dokumentation",B2,node:krankenpflege:root,local_topics
+koerper,Menschlicher Körper & Anatomie,Cơ thể người & Giải phẫu cơ bản,"Körperteile, innere Organe und das Skelett",B2,node:koerper:root,local_topics
+notfall,Notfall & Erste Hilfe,Cấp cứu & Sơ cứu,"Notfälle, Unfälle und Erste-Hilfe-Maßnahmen",B2,node:notfall:root,local_topics
+person,Eine Person beschreiben,Miêu tả một người,"Aussehen, Charakter und Beziehung zu einer Person",B2,node:person:root,local_topics
+stadtland,Stadt und Land,Thành thị & Nông thôn,Vorteile und Nachteile des Lebens in der Stadt oder auf dem Land,B2,node:stadtland:root,local_topics
+ehrenamt,Ehrenamtliches Engagement,Hoạt động tình nguyện,"Freiwilligenarbeit, Motivation und gesellschaftliches Engagement",B2,node:ehrenamt:root,local_topics
+haustiere,Haustiere,Thú cưng,"Tierarten, Verantwortung, Pflege und Haustiere in der Gesellschaft",B2,node:haustiere:root,local_topics
+aussehen,Aussehen & Mode,Ngoại hình & Thời trang,"Kleidungsstil, Körperbild und aktuelle Modetrends",B2,node:aussehen:root,local_topics
+beziehungen,Zwischenmenschliche Beziehungen,Mối quan hệ xã hội,"Freundschaft, Familie, Nachbarschaft und Konflikte im Miteinander",B2,node:beziehungen:root,local_topics

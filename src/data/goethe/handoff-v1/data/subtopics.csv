@@ -1,0 +1,366 @@
+﻿id,topic_id,de,vi,depth,parent_node_id,source_id
+node:gesundheit:root/schlechte-gewohnheiten,gesundheit,Schlechte Gewohnheiten,thói quen xấu,1,node:gesundheit:root,local_topics
+node:gesundheit:root/vorteile-fastfood,gesundheit,"""Vorteile"" von Fast Food",lợi ích của fastfood,1,node:gesundheit:root,local_topics
+node:gesundheit:root/probleme,gesundheit,Probleme,vấn đề sức khỏe,1,node:gesundheit:root,local_topics
+node:gesundheit:root/praevention,gesundheit,Prävention,phòng ngừa,1,node:gesundheit:root,local_topics
+node:gesundheit:root/wortarten,gesundheit,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:gesundheit:root,local_topics
+node:gesundheit:root/wortarten/wortarten-nomen,gesundheit,Nomen,danh từ,2,node:gesundheit:root/wortarten,local_topics
+node:gesundheit:root/wortarten/wortarten-phrasen,gesundheit,Nominalphrasen,cụm danh từ,2,node:gesundheit:root/wortarten,local_topics
+node:gesundheit:root/wortarten/wortarten-verben,gesundheit,Verben,động từ,2,node:gesundheit:root/wortarten,local_topics
+node:gesundheit:root/wortarten/wortarten-adjektive,gesundheit,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:gesundheit:root/wortarten,local_topics
+node:kriminalitaet:root/arten,kriminalitaet,Arten von Straftaten,các loại tội phạm,1,node:kriminalitaet:root,local_topics
+node:kriminalitaet:root/ursachen,kriminalitaet,Ursachen,nguyên nhân,1,node:kriminalitaet:root,local_topics
+node:kriminalitaet:root/folgen,kriminalitaet,Folgen,hậu quả,1,node:kriminalitaet:root,local_topics
+node:kriminalitaet:root/bekaempfung,kriminalitaet,Bekämpfung,phòng chống,1,node:kriminalitaet:root,local_topics
+node:kriminalitaet:root/meinung,kriminalitaet,Meine Meinung,quan điểm cá nhân,1,node:kriminalitaet:root,local_topics
+node:kriminalitaet:root/wortarten,kriminalitaet,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:kriminalitaet:root,local_topics
+node:kriminalitaet:root/wortarten/wortarten-nomen,kriminalitaet,Nomen,danh từ,2,node:kriminalitaet:root/wortarten,local_topics
+node:kriminalitaet:root/wortarten/wortarten-phrasen,kriminalitaet,Nominalphrasen,cụm danh từ,2,node:kriminalitaet:root/wortarten,local_topics
+node:kriminalitaet:root/wortarten/wortarten-verben,kriminalitaet,Verben,động từ,2,node:kriminalitaet:root/wortarten,local_topics
+node:kriminalitaet:root/wortarten/wortarten-adjektive,kriminalitaet,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:kriminalitaet:root/wortarten,local_topics
+node:verkehr:root/verkehrsmittel,verkehr,Verkehrsmittel,phương tiện giao thông,1,node:verkehr:root,local_topics
+node:verkehr:root/probleme,verkehr,Probleme,vấn đề,1,node:verkehr:root,local_topics
+node:verkehr:root/vorteile,verkehr,Vor- und Nachteile Auto,ưu nhược điểm ô tô,1,node:verkehr:root,local_topics
+node:verkehr:root/loesungen,verkehr,Lösungen,giải pháp,1,node:verkehr:root,local_topics
+node:verkehr:root/zukunft,verkehr,Zukunft,tương lai,1,node:verkehr:root,local_topics
+node:verkehr:root/trends,verkehr,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:verkehr:root,local_topics
+node:verkehr:root/trends/trend-elektroauto,verkehr,Elektroautos,xe điện,2,node:verkehr:root/trends,local_topics
+node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-vorteile,verkehr,Vorteile,ưu điểm,3,node:verkehr:root/trends/trend-elektroauto,local_topics
+node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-nachteile,verkehr,Nachteile,nhược điểm,3,node:verkehr:root/trends/trend-elektroauto,local_topics
+node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-alt,verkehr,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:verkehr:root/trends/trend-elektroauto,local_topics
+node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-vn,verkehr,Situation in Vietnam,tình hình ở Việt Nam,3,node:verkehr:root/trends/trend-elektroauto,local_topics
+node:verkehr:root/trends/trend-autofrei,verkehr,Autofreie Innenstadt,cấm ô tô trong trung tâm thành phố,2,node:verkehr:root/trends,local_topics
+node:verkehr:root/trends/trend-autofrei/trend-autofrei-vorteile,verkehr,Vorteile,ưu điểm,3,node:verkehr:root/trends/trend-autofrei,local_topics
+node:verkehr:root/trends/trend-autofrei/trend-autofrei-nachteile,verkehr,Nachteile,nhược điểm,3,node:verkehr:root/trends/trend-autofrei,local_topics
+node:verkehr:root/trends/trend-autofrei/trend-autofrei-alt,verkehr,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:verkehr:root/trends/trend-autofrei,local_topics
+node:verkehr:root/trends/trend-autofrei/trend-autofrei-vn,verkehr,Situation in Vietnam,tình hình ở Việt Nam,3,node:verkehr:root/trends/trend-autofrei,local_topics
+node:verkehr:root/wortarten,verkehr,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:verkehr:root,local_topics
+node:verkehr:root/wortarten/wortarten-nomen,verkehr,Nomen,danh từ,2,node:verkehr:root/wortarten,local_topics
+node:verkehr:root/wortarten/wortarten-phrasen,verkehr,Nominalphrasen,cụm danh từ,2,node:verkehr:root/wortarten,local_topics
+node:verkehr:root/wortarten/wortarten-verben,verkehr,Verben,động từ,2,node:verkehr:root/wortarten,local_topics
+node:verkehr:root/wortarten/wortarten-adjektive,verkehr,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:verkehr:root/wortarten,local_topics
+node:umwelt:root/probleme,umwelt,Umweltprobleme,vấn đề môi trường,1,node:umwelt:root,local_topics
+node:umwelt:root/ursachen,umwelt,Ursachen,nguyên nhân,1,node:umwelt:root,local_topics
+node:umwelt:root/folgen,umwelt,Folgen,hậu quả,1,node:umwelt:root,local_topics
+node:umwelt:root/loesungen,umwelt,Lösungen,giải pháp,1,node:umwelt:root,local_topics
+node:umwelt:root/trends,umwelt,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:umwelt:root,local_topics
+node:umwelt:root/trends/trend-plastik,umwelt,Plastikverpackungen und Umweltsteuer,bao bì nhựa và thuế môi trường,2,node:umwelt:root/trends,local_topics
+node:umwelt:root/trends/trend-plastik/trend-plastik-vorteile,umwelt,Vorteile,ưu điểm,3,node:umwelt:root/trends/trend-plastik,local_topics
+node:umwelt:root/trends/trend-plastik/trend-plastik-nachteile,umwelt,Nachteile,nhược điểm,3,node:umwelt:root/trends/trend-plastik,local_topics
+node:umwelt:root/trends/trend-plastik/trend-plastik-alt,umwelt,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:umwelt:root/trends/trend-plastik,local_topics
+node:umwelt:root/trends/trend-plastik/trend-plastik-vn,umwelt,Situation in Vietnam,tình hình ở Việt Nam,3,node:umwelt:root/trends/trend-plastik,local_topics
+node:umwelt:root/trends/trend-secondhand,umwelt,Second-Hand-Artikel kaufen,mua đồ cũ,2,node:umwelt:root/trends,local_topics
+node:umwelt:root/trends/trend-secondhand/trend-secondhand-vorteile,umwelt,Vorteile,ưu điểm,3,node:umwelt:root/trends/trend-secondhand,local_topics
+node:umwelt:root/trends/trend-secondhand/trend-secondhand-nachteile,umwelt,Nachteile,nhược điểm,3,node:umwelt:root/trends/trend-secondhand,local_topics
+node:umwelt:root/trends/trend-secondhand/trend-secondhand-alt,umwelt,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:umwelt:root/trends/trend-secondhand,local_topics
+node:umwelt:root/trends/trend-secondhand/trend-secondhand-vn,umwelt,Situation in Vietnam,tình hình ở Việt Nam,3,node:umwelt:root/trends/trend-secondhand,local_topics
+node:umwelt:root/wortarten,umwelt,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:umwelt:root,local_topics
+node:umwelt:root/wortarten/wortarten-nomen,umwelt,Nomen,danh từ,2,node:umwelt:root/wortarten,local_topics
+node:umwelt:root/wortarten/wortarten-phrasen,umwelt,Nominalphrasen,cụm danh từ,2,node:umwelt:root/wortarten,local_topics
+node:umwelt:root/wortarten/wortarten-verben,umwelt,Verben,động từ,2,node:umwelt:root/wortarten,local_topics
+node:umwelt:root/wortarten/wortarten-adjektive,umwelt,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:umwelt:root/wortarten,local_topics
+node:arbeit:root/bewerbung,arbeit,Bewerbung,hồ sơ xin việc,1,node:arbeit:root,local_topics
+node:arbeit:root/arbeitsformen,arbeit,Arbeitsformen,hình thức làm việc,1,node:arbeit:root,local_topics
+node:arbeit:root/probleme,arbeit,Probleme im Job,vấn đề trong công việc,1,node:arbeit:root,local_topics
+node:arbeit:root/worklife,arbeit,Work-Life-Balance,cân bằng cuộc sống - công việc,1,node:arbeit:root,local_topics
+node:arbeit:root/trends,arbeit,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:arbeit:root,local_topics
+node:arbeit:root/trends/trend-homeoffice,arbeit,Home-Office,làm việc tại nhà,2,node:arbeit:root/trends,local_topics
+node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-vorteile,arbeit,Vorteile,ưu điểm,3,node:arbeit:root/trends/trend-homeoffice,local_topics
+node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-nachteile,arbeit,Nachteile,nhược điểm,3,node:arbeit:root/trends/trend-homeoffice,local_topics
+node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-alt,arbeit,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:arbeit:root/trends/trend-homeoffice,local_topics
+node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-vn,arbeit,Situation in Vietnam,tình hình ở Việt Nam,3,node:arbeit:root/trends/trend-homeoffice,local_topics
+node:arbeit:root/trends/trend-4tage,arbeit,die 4-Tage-Woche,tuần làm việc 4 ngày,2,node:arbeit:root/trends,local_topics
+node:arbeit:root/trends/trend-4tage/trend-4tage-vorteile,arbeit,Vorteile,ưu điểm,3,node:arbeit:root/trends/trend-4tage,local_topics
+node:arbeit:root/trends/trend-4tage/trend-4tage-nachteile,arbeit,Nachteile,nhược điểm,3,node:arbeit:root/trends/trend-4tage,local_topics
+node:arbeit:root/trends/trend-4tage/trend-4tage-alt,arbeit,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:arbeit:root/trends/trend-4tage,local_topics
+node:arbeit:root/trends/trend-4tage/trend-4tage-vn,arbeit,Situation in Vietnam,tình hình ở Việt Nam,3,node:arbeit:root/trends/trend-4tage,local_topics
+node:arbeit:root/wortarten,arbeit,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:arbeit:root,local_topics
+node:arbeit:root/wortarten/wortarten-nomen,arbeit,Nomen,danh từ,2,node:arbeit:root/wortarten,local_topics
+node:arbeit:root/wortarten/wortarten-phrasen,arbeit,Nominalphrasen,cụm danh từ,2,node:arbeit:root/wortarten,local_topics
+node:arbeit:root/wortarten/wortarten-verben,arbeit,Verben,động từ,2,node:arbeit:root/wortarten,local_topics
+node:arbeit:root/wortarten/wortarten-adjektive,arbeit,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:arbeit:root/wortarten,local_topics
+node:bildung:root/system,bildung,Bildungssystem,hệ thống giáo dục,1,node:bildung:root,local_topics
+node:bildung:root/vorteile,bildung,Vorteile guter Bildung,lợi ích giáo dục tốt,1,node:bildung:root,local_topics
+node:bildung:root/probleme,bildung,Probleme,vấn đề,1,node:bildung:root,local_topics
+node:bildung:root/lebenslang,bildung,Lebenslanges Lernen,học tập suốt đời,1,node:bildung:root,local_topics
+node:bildung:root/trends,bildung,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:bildung:root,local_topics
+node:bildung:root/trends/trend-gapyear,bildung,Gap-Year nach dem Studium,năm nghỉ sau khi tốt nghiệp,2,node:bildung:root/trends,local_topics
+node:bildung:root/trends/trend-gapyear/trend-gapyear-vorteile,bildung,Vorteile,ưu điểm,3,node:bildung:root/trends/trend-gapyear,local_topics
+node:bildung:root/trends/trend-gapyear/trend-gapyear-nachteile,bildung,Nachteile,nhược điểm,3,node:bildung:root/trends/trend-gapyear,local_topics
+node:bildung:root/trends/trend-gapyear/trend-gapyear-alt,bildung,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:bildung:root/trends/trend-gapyear,local_topics
+node:bildung:root/trends/trend-gapyear/trend-gapyear-vn,bildung,Situation in Vietnam,tình hình ở Việt Nam,3,node:bildung:root/trends/trend-gapyear,local_topics
+node:bildung:root/trends/trend-fremdsprachen-kiga,bildung,Fremdsprachen ab dem Kindergarten,học ngoại ngữ từ tuổi mẫu giáo,2,node:bildung:root/trends,local_topics
+node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-vorteile,bildung,Vorteile,ưu điểm,3,node:bildung:root/trends/trend-fremdsprachen-kiga,local_topics
+node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-nachteile,bildung,Nachteile,nhược điểm,3,node:bildung:root/trends/trend-fremdsprachen-kiga,local_topics
+node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-alt,bildung,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:bildung:root/trends/trend-fremdsprachen-kiga,local_topics
+node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-vn,bildung,Situation in Vietnam,tình hình ở Việt Nam,3,node:bildung:root/trends/trend-fremdsprachen-kiga,local_topics
+node:bildung:root/wortarten,bildung,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:bildung:root,local_topics
+node:bildung:root/wortarten/wortarten-nomen,bildung,Nomen,danh từ,2,node:bildung:root/wortarten,local_topics
+node:bildung:root/wortarten/wortarten-phrasen,bildung,Nominalphrasen,cụm danh từ,2,node:bildung:root/wortarten,local_topics
+node:bildung:root/wortarten/wortarten-verben,bildung,Verben,động từ,2,node:bildung:root/wortarten,local_topics
+node:bildung:root/wortarten/wortarten-adjektive,bildung,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:bildung:root/wortarten,local_topics
+node:familie:root/formen,familie,Familienformen,hình thức gia đình,1,node:familie:root,local_topics
+node:familie:root/erziehung,familie,Erziehung,nuôi dạy con,1,node:familie:root,local_topics
+node:familie:root/probleme,familie,Probleme,vấn đề gia đình,1,node:familie:root,local_topics
+node:familie:root/wandel,familie,Wandel der Familie,sự thay đổi của gia đình,1,node:familie:root,local_topics
+node:familie:root/trends,familie,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:familie:root,local_topics
+node:familie:root/trends/trend-kinderbetreuung,familie,Kinderbetreuung durch Großeltern oder Kita,trẻ em được chăm sóc bởi ông bà hay đi nhà trẻ,2,node:familie:root/trends,local_topics
+node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-vorteile,familie,Vorteile,ưu điểm,3,node:familie:root/trends/trend-kinderbetreuung,local_topics
+node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-nachteile,familie,Nachteile,nhược điểm,3,node:familie:root/trends/trend-kinderbetreuung,local_topics
+node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-alt,familie,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:familie:root/trends/trend-kinderbetreuung,local_topics
+node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-vn,familie,Situation in Vietnam,tình hình ở Việt Nam,3,node:familie:root/trends/trend-kinderbetreuung,local_topics
+node:familie:root/wortarten,familie,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:familie:root,local_topics
+node:familie:root/wortarten/wortarten-nomen,familie,Nomen,danh từ,2,node:familie:root/wortarten,local_topics
+node:familie:root/wortarten/wortarten-phrasen,familie,Nominalphrasen,cụm danh từ,2,node:familie:root/wortarten,local_topics
+node:familie:root/wortarten/wortarten-verben,familie,Verben,động từ,2,node:familie:root/wortarten,local_topics
+node:familie:root/wortarten/wortarten-adjektive,familie,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:familie:root/wortarten,local_topics
+node:wohnen:root/wohnformen,wohnen,Wohnformen,hình thức nhà ở,1,node:wohnen:root,local_topics
+node:wohnen:root/wohnungssuche,wohnen,Wohnungssuche,tìm nhà,1,node:wohnen:root,local_topics
+node:wohnen:root/probleme,wohnen,Probleme,vấn đề,1,node:wohnen:root,local_topics
+node:wohnen:root/loesungen,wohnen,Lösungen,giải pháp,1,node:wohnen:root,local_topics
+node:wohnen:root/trends,wohnen,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:wohnen:root,local_topics
+node:wohnen:root/trends/trend-hotelmama,wohnen,Hotel Mama,thanh niên sống chung với bố mẹ quá lâu,2,node:wohnen:root/trends,local_topics
+node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-vorteile,wohnen,Vorteile,ưu điểm,3,node:wohnen:root/trends/trend-hotelmama,local_topics
+node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-nachteile,wohnen,Nachteile,nhược điểm,3,node:wohnen:root/trends/trend-hotelmama,local_topics
+node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-alt,wohnen,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:wohnen:root/trends/trend-hotelmama,local_topics
+node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-vn,wohnen,Situation in Vietnam,tình hình ở Việt Nam,3,node:wohnen:root/trends/trend-hotelmama,local_topics
+node:wohnen:root/trends/trend-wg,wohnen,Wohngemeinschaft (WG),sống trong căn hộ chia sẻ,2,node:wohnen:root/trends,local_topics
+node:wohnen:root/trends/trend-wg/trend-wg-vorteile,wohnen,Vorteile,ưu điểm,3,node:wohnen:root/trends/trend-wg,local_topics
+node:wohnen:root/trends/trend-wg/trend-wg-nachteile,wohnen,Nachteile,nhược điểm,3,node:wohnen:root/trends/trend-wg,local_topics
+node:wohnen:root/trends/trend-wg/trend-wg-alt,wohnen,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:wohnen:root/trends/trend-wg,local_topics
+node:wohnen:root/trends/trend-wg/trend-wg-vn,wohnen,Situation in Vietnam,tình hình ở Việt Nam,3,node:wohnen:root/trends/trend-wg,local_topics
+node:wohnen:root/wortarten,wohnen,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:wohnen:root,local_topics
+node:wohnen:root/wortarten/wortarten-nomen,wohnen,Nomen,danh từ,2,node:wohnen:root/wortarten,local_topics
+node:wohnen:root/wortarten/wortarten-phrasen,wohnen,Nominalphrasen,cụm danh từ,2,node:wohnen:root/wortarten,local_topics
+node:wohnen:root/wortarten/wortarten-verben,wohnen,Verben,động từ,2,node:wohnen:root/wortarten,local_topics
+node:wohnen:root/wortarten/wortarten-adjektive,wohnen,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:wohnen:root/wortarten,local_topics
+node:reisen:root/reiseformen,reisen,Reiseformen,hình thức du lịch,1,node:reisen:root,local_topics
+node:reisen:root/vorteile,reisen,Vorteile,lợi ích,1,node:reisen:root,local_topics
+node:reisen:root/nachteile,reisen,Negative Auswirkungen,tác động tiêu cực,1,node:reisen:root,local_topics
+node:reisen:root/nachhaltig,reisen,Nachhaltiger Tourismus,du lịch bền vững,1,node:reisen:root,local_topics
+node:reisen:root/wortarten,reisen,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:reisen:root,local_topics
+node:reisen:root/wortarten/wortarten-nomen,reisen,Nomen,danh từ,2,node:reisen:root/wortarten,local_topics
+node:reisen:root/wortarten/wortarten-phrasen,reisen,Nominalphrasen,cụm danh từ,2,node:reisen:root/wortarten,local_topics
+node:reisen:root/wortarten/wortarten-verben,reisen,Verben,động từ,2,node:reisen:root/wortarten,local_topics
+node:reisen:root/wortarten/wortarten-adjektive,reisen,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:reisen:root/wortarten,local_topics
+node:technologie:root/digitalisierung,technologie,Digitalisierung,số hóa,1,node:technologie:root,local_topics
+node:technologie:root/sozialemedien,technologie,Soziale Medien,mạng xã hội,1,node:technologie:root,local_topics
+node:technologie:root/risiken,technologie,Risiken,rủi ro,1,node:technologie:root,local_topics
+node:technologie:root/vorteile,technologie,Vorteile,lợi ích,1,node:technologie:root,local_topics
+node:technologie:root/trends,technologie,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:technologie:root,local_topics
+node:technologie:root/trends/trend-ebooks,technologie,E-Books vs. gedruckte Bücher,sách điện tử vs. sách giấy,2,node:technologie:root/trends,local_topics
+node:technologie:root/trends/trend-ebooks/trend-ebooks-vorteile,technologie,Vorteile,ưu điểm,3,node:technologie:root/trends/trend-ebooks,local_topics
+node:technologie:root/trends/trend-ebooks/trend-ebooks-nachteile,technologie,Nachteile,nhược điểm,3,node:technologie:root/trends/trend-ebooks,local_topics
+node:technologie:root/trends/trend-ebooks/trend-ebooks-alt,technologie,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:technologie:root/trends/trend-ebooks,local_topics
+node:technologie:root/trends/trend-ebooks/trend-ebooks-vn,technologie,Situation in Vietnam,tình hình ở Việt Nam,3,node:technologie:root/trends/trend-ebooks,local_topics
+node:technologie:root/trends/trend-smartphonekinder,technologie,Smartphones für Kinder,trẻ em và điện thoại thông minh,2,node:technologie:root/trends,local_topics
+node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-vorteile,technologie,Vorteile,ưu điểm,3,node:technologie:root/trends/trend-smartphonekinder,local_topics
+node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-nachteile,technologie,Nachteile,nhược điểm,3,node:technologie:root/trends/trend-smartphonekinder,local_topics
+node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-alt,technologie,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:technologie:root/trends/trend-smartphonekinder,local_topics
+node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-vn,technologie,Situation in Vietnam,tình hình ở Việt Nam,3,node:technologie:root/trends/trend-smartphonekinder,local_topics
+node:technologie:root/wortarten,technologie,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:technologie:root,local_topics
+node:technologie:root/wortarten/wortarten-nomen,technologie,Nomen,danh từ,2,node:technologie:root/wortarten,local_topics
+node:technologie:root/wortarten/wortarten-phrasen,technologie,Nominalphrasen,cụm danh từ,2,node:technologie:root/wortarten,local_topics
+node:technologie:root/wortarten/wortarten-verben,technologie,Verben,động từ,2,node:technologie:root/wortarten,local_topics
+node:technologie:root/wortarten/wortarten-adjektive,technologie,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:technologie:root/wortarten,local_topics
+node:ernaehrung:root/trends,ernaehrung,Ernährungstrends,xu hướng ăn uống,1,node:ernaehrung:root,local_topics
+node:ernaehrung:root/gewohnheiten,ernaehrung,Essgewohnheiten,thói quen ăn uống,1,node:ernaehrung:root,local_topics
+node:ernaehrung:root/probleme,ernaehrung,Probleme,vấn đề,1,node:ernaehrung:root,local_topics
+node:ernaehrung:root/empfehlungen,ernaehrung,Empfehlungen,khuyến nghị,1,node:ernaehrung:root,local_topics
+node:ernaehrung:root/wortarten,ernaehrung,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:ernaehrung:root,local_topics
+node:ernaehrung:root/wortarten/wortarten-nomen,ernaehrung,Nomen,danh từ,2,node:ernaehrung:root/wortarten,local_topics
+node:ernaehrung:root/wortarten/wortarten-phrasen,ernaehrung,Nominalphrasen,cụm danh từ,2,node:ernaehrung:root/wortarten,local_topics
+node:ernaehrung:root/wortarten/wortarten-verben,ernaehrung,Verben,động từ,2,node:ernaehrung:root/wortarten,local_topics
+node:ernaehrung:root/wortarten/wortarten-adjektive,ernaehrung,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:ernaehrung:root/wortarten,local_topics
+node:freizeit:root/aktivitaeten,freizeit,Aktivitäten,hoạt động,1,node:freizeit:root,local_topics
+node:freizeit:root/bedeutung,freizeit,Bedeutung,ý nghĩa,1,node:freizeit:root,local_topics
+node:freizeit:root/probleme,freizeit,Probleme,vấn đề,1,node:freizeit:root,local_topics
+node:freizeit:root/wortarten,freizeit,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:freizeit:root,local_topics
+node:freizeit:root/wortarten/wortarten-nomen,freizeit,Nomen,danh từ,2,node:freizeit:root/wortarten,local_topics
+node:freizeit:root/wortarten/wortarten-phrasen,freizeit,Nominalphrasen,cụm danh từ,2,node:freizeit:root/wortarten,local_topics
+node:freizeit:root/wortarten/wortarten-verben,freizeit,Verben,động từ,2,node:freizeit:root/wortarten,local_topics
+node:freizeit:root/wortarten/wortarten-adjektive,freizeit,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:freizeit:root/wortarten,local_topics
+node:kultur:root/kunstformen,kultur,Kunstformen,các loại hình nghệ thuật,1,node:kultur:root,local_topics
+node:kultur:root/feste,kultur,Feste & Traditionen,lễ hội & truyền thống,1,node:kultur:root,local_topics
+node:kultur:root/interkulturell,kultur,Interkulturelle Unterschiede,khác biệt liên văn hóa,1,node:kultur:root,local_topics
+node:kultur:root/bedeutung,kultur,Bedeutung von Kultur,ý nghĩa của văn hóa,1,node:kultur:root,local_topics
+node:kultur:root/wortarten,kultur,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:kultur:root,local_topics
+node:kultur:root/wortarten/wortarten-nomen,kultur,Nomen,danh từ,2,node:kultur:root/wortarten,local_topics
+node:kultur:root/wortarten/wortarten-phrasen,kultur,Nominalphrasen,cụm danh từ,2,node:kultur:root/wortarten,local_topics
+node:kultur:root/wortarten/wortarten-verben,kultur,Verben,động từ,2,node:kultur:root/wortarten,local_topics
+node:kultur:root/wortarten/wortarten-adjektive,kultur,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:kultur:root/wortarten,local_topics
+node:konsum:root/einkaufen,konsum,Einkaufsgewohnheiten,thói quen mua sắm,1,node:konsum:root,local_topics
+node:konsum:root/finanzen,konsum,Finanzen,tài chính,1,node:konsum:root,local_topics
+node:konsum:root/konsumgesellschaft,konsum,Konsumgesellschaft,xã hội tiêu dùng,1,node:konsum:root,local_topics
+node:konsum:root/verbraucherschutz,konsum,Verbraucherschutz,bảo vệ người tiêu dùng,1,node:konsum:root,local_topics
+node:konsum:root/trends,konsum,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:konsum:root,local_topics
+node:konsum:root/trends/trend-bargeldlos,konsum,Bargeldloses Bezahlen,thanh toán không dùng tiền mặt,2,node:konsum:root/trends,local_topics
+node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-vorteile,konsum,Vorteile,ưu điểm,3,node:konsum:root/trends/trend-bargeldlos,local_topics
+node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-nachteile,konsum,Nachteile,nhược điểm,3,node:konsum:root/trends/trend-bargeldlos,local_topics
+node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-alt,konsum,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:konsum:root/trends/trend-bargeldlos,local_topics
+node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-vn,konsum,Situation in Vietnam,tình hình ở Việt Nam,3,node:konsum:root/trends/trend-bargeldlos,local_topics
+node:konsum:root/trends/trend-onlineshop,konsum,Online-Shopping vs. Einkaufen im traditionellen Geschäft,mua sắm trực tuyến vs. mua sắm ở cửa hàng truyền thống,2,node:konsum:root/trends,local_topics
+node:konsum:root/trends/trend-onlineshop/trend-onlineshop-vorteile,konsum,Vorteile,ưu điểm,3,node:konsum:root/trends/trend-onlineshop,local_topics
+node:konsum:root/trends/trend-onlineshop/trend-onlineshop-nachteile,konsum,Nachteile,nhược điểm,3,node:konsum:root/trends/trend-onlineshop,local_topics
+node:konsum:root/trends/trend-onlineshop/trend-onlineshop-alt,konsum,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:konsum:root/trends/trend-onlineshop,local_topics
+node:konsum:root/trends/trend-onlineshop/trend-onlineshop-vn,konsum,Situation in Vietnam,tình hình ở Việt Nam,3,node:konsum:root/trends/trend-onlineshop,local_topics
+node:konsum:root/trend-konsumzwang,konsum,Konsumzwang bei jungen Leuten,áp lực tiêu dùng ở giới trẻ,1,node:konsum:root,local_topics
+node:konsum:root/trend-konsumzwang/trend-konsumzwang-vorteile,konsum,Vorteile,ưu điểm (mặt tích cực có kiểm soát),2,node:konsum:root/trend-konsumzwang,local_topics
+node:konsum:root/trend-konsumzwang/trend-konsumzwang-nachteile,konsum,Nachteile,nhược điểm,2,node:konsum:root/trend-konsumzwang,local_topics
+node:konsum:root/trend-konsumzwang/trend-konsumzwang-alt,konsum,Alternativen / Möglichkeiten,giải pháp thay thế,2,node:konsum:root/trend-konsumzwang,local_topics
+node:konsum:root/trend-konsumzwang/trend-konsumzwang-vn,konsum,Situation in Vietnam,tình hình ở Việt Nam,2,node:konsum:root/trend-konsumzwang,local_topics
+node:konsum:root/wortarten,konsum,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:konsum:root,local_topics
+node:konsum:root/wortarten/wortarten-nomen,konsum,Nomen,danh từ,2,node:konsum:root/wortarten,local_topics
+node:konsum:root/wortarten/wortarten-phrasen,konsum,Nominalphrasen,cụm danh từ,2,node:konsum:root/wortarten,local_topics
+node:konsum:root/wortarten/wortarten-verben,konsum,Verben,động từ,2,node:konsum:root/wortarten,local_topics
+node:konsum:root/wortarten/wortarten-adjektive,konsum,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:konsum:root/wortarten,local_topics
+node:sport:root/sportarten,sport,Sportarten,các môn thể thao,1,node:sport:root,local_topics
+node:sport:root/fitness,sport,Fitness,thể hình,1,node:sport:root,local_topics
+node:sport:root/vorteile,sport,Vorteile,lợi ích,1,node:sport:root,local_topics
+node:sport:root/gesellschaft,sport,Rolle in der Gesellschaft,vai trò trong xã hội,1,node:sport:root,local_topics
+node:sport:root/wortarten,sport,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:sport:root,local_topics
+node:sport:root/wortarten/wortarten-nomen,sport,Nomen,danh từ,2,node:sport:root/wortarten,local_topics
+node:sport:root/wortarten/wortarten-phrasen,sport,Nominalphrasen,cụm danh từ,2,node:sport:root/wortarten,local_topics
+node:sport:root/wortarten/wortarten-verben,sport,Verben,động từ,2,node:sport:root/wortarten,local_topics
+node:sport:root/wortarten/wortarten-adjektive,sport,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:sport:root/wortarten,local_topics
+node:sprache:root/sprachenlernen,sprache,Fremdsprachen lernen,học ngoại ngữ,1,node:sprache:root,local_topics
+node:sprache:root/kommunikation,sprache,Kommunikation,giao tiếp,1,node:sprache:root,local_topics
+node:sprache:root/mehrsprachigkeit,sprache,Mehrsprachigkeit,đa ngôn ngữ,1,node:sprache:root,local_topics
+node:sprache:root/digitale-kommunikation,sprache,Digitale Kommunikation,giao tiếp số,1,node:sprache:root,local_topics
+node:sprache:root/wortarten,sprache,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:sprache:root,local_topics
+node:sprache:root/wortarten/wortarten-nomen,sprache,Nomen,danh từ,2,node:sprache:root/wortarten,local_topics
+node:sprache:root/wortarten/wortarten-phrasen,sprache,Nominalphrasen,cụm danh từ,2,node:sprache:root/wortarten,local_topics
+node:sprache:root/wortarten/wortarten-verben,sprache,Verben,động từ,2,node:sprache:root/wortarten,local_topics
+node:sprache:root/wortarten/wortarten-adjektive,sprache,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:sprache:root/wortarten,local_topics
+node:politik:root/integration,politik,Integration,sự hòa nhập,1,node:politik:root,local_topics
+node:politik:root/gleichberechtigung,politik,Gleichberechtigung,bình đẳng giới,1,node:politik:root,local_topics
+node:politik:root/ehrenamt,politik,Ehrenamt,hoạt động tình nguyện,1,node:politik:root,local_topics
+node:politik:root/demografie,politik,Demografischer Wandel,biến đổi nhân khẩu học,1,node:politik:root,local_topics
+node:politik:root/wortarten,politik,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:politik:root,local_topics
+node:politik:root/wortarten/wortarten-nomen,politik,Nomen,danh từ,2,node:politik:root/wortarten,local_topics
+node:politik:root/wortarten/wortarten-phrasen,politik,Nominalphrasen,cụm danh từ,2,node:politik:root/wortarten,local_topics
+node:politik:root/wortarten/wortarten-verben,politik,Verben,động từ,2,node:politik:root/wortarten,local_topics
+node:politik:root/wortarten/wortarten-adjektive,politik,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:politik:root/wortarten,local_topics
+node:krankenpflege:root/stationen,krankenpflege,Stationen im Krankenhaus,các khoa trong bệnh viện,1,node:krankenpflege:root,local_topics
+node:krankenpflege:root/schichten,krankenpflege,Schichten,ca trực,1,node:krankenpflege:root,local_topics
+node:krankenpflege:root/geraete,krankenpflege,Pflegeartikel & Geräte,dụng cụ & thiết bị y tế,1,node:krankenpflege:root,local_topics
+node:krankenpflege:root/dokumentation,krankenpflege,Übergabe & Dokumentation,bàn giao & hồ sơ,1,node:krankenpflege:root,local_topics
+node:krankenpflege:root/wortarten,krankenpflege,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:krankenpflege:root,local_topics
+node:krankenpflege:root/wortarten/wortarten-nomen,krankenpflege,Nomen,danh từ,2,node:krankenpflege:root/wortarten,local_topics
+node:krankenpflege:root/wortarten/wortarten-phrasen,krankenpflege,Nominalphrasen,cụm danh từ,2,node:krankenpflege:root/wortarten,local_topics
+node:krankenpflege:root/wortarten/wortarten-verben,krankenpflege,Verben,động từ,2,node:krankenpflege:root/wortarten,local_topics
+node:krankenpflege:root/wortarten/wortarten-adjektive,krankenpflege,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:krankenpflege:root/wortarten,local_topics
+node:koerper:root/organe,koerper,Innere Organe,cơ quan nội tạng,1,node:koerper:root,local_topics
+node:koerper:root/skelett,koerper,Skelett & Gelenke,xương & khớp,1,node:koerper:root,local_topics
+node:koerper:root/aeussere-koerperteile,koerper,Äußere Körperteile,bộ phận cơ thể bên ngoài,1,node:koerper:root,local_topics
+node:koerper:root/sinne,koerper,Sinne & Nervensystem,giác quan & hệ thần kinh,1,node:koerper:root,local_topics
+node:koerper:root/wortarten,koerper,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:koerper:root,local_topics
+node:koerper:root/wortarten/wortarten-nomen,koerper,Nomen,danh từ,2,node:koerper:root/wortarten,local_topics
+node:koerper:root/wortarten/wortarten-phrasen,koerper,Nominalphrasen,cụm danh từ,2,node:koerper:root/wortarten,local_topics
+node:koerper:root/wortarten/wortarten-verben,koerper,Verben,động từ,2,node:koerper:root/wortarten,local_topics
+node:koerper:root/wortarten/wortarten-adjektive,koerper,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:koerper:root/wortarten,local_topics
+node:notfall:root/notfaelle,notfall,Arten von Notfällen,các loại tình huống khẩn cấp,1,node:notfall:root,local_topics
+node:notfall:root/erste-hilfe,notfall,Erste-Hilfe-Maßnahmen,biện pháp sơ cứu,1,node:notfall:root,local_topics
+node:notfall:root/hilfe-rufen,notfall,Hilfe rufen,gọi trợ giúp,1,node:notfall:root,local_topics
+node:notfall:root/vorbeugung,notfall,Vorbeugung,phòng ngừa,1,node:notfall:root,local_topics
+node:notfall:root/wortarten,notfall,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:notfall:root,local_topics
+node:notfall:root/wortarten/wortarten-nomen,notfall,Nomen,danh từ,2,node:notfall:root/wortarten,local_topics
+node:notfall:root/wortarten/wortarten-phrasen,notfall,Nominalphrasen,cụm danh từ,2,node:notfall:root/wortarten,local_topics
+node:notfall:root/wortarten/wortarten-verben,notfall,Verben,động từ,2,node:notfall:root/wortarten,local_topics
+node:notfall:root/wortarten/wortarten-adjektive,notfall,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:notfall:root/wortarten,local_topics
+node:person:root/aussehen,person,Aussehen,ngoại hình,1,node:person:root,local_topics
+node:person:root/charakter,person,Charakter,tính cách,1,node:person:root,local_topics
+node:person:root/beziehung,person,Beziehung,mối quan hệ,1,node:person:root,local_topics
+node:person:root/gemeinsame-aktivitaeten,person,Gemeinsame Aktivitäten,hoạt động chung,1,node:person:root,local_topics
+node:person:root/wortarten,person,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:person:root,local_topics
+node:person:root/wortarten/wortarten-nomen,person,Nomen,danh từ,2,node:person:root/wortarten,local_topics
+node:person:root/wortarten/wortarten-phrasen,person,Nominalphrasen,cụm danh từ,2,node:person:root/wortarten,local_topics
+node:person:root/wortarten/wortarten-verben,person,Verben,động từ,2,node:person:root/wortarten,local_topics
+node:person:root/wortarten/wortarten-adjektive,person,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:person:root/wortarten,local_topics
+node:stadtland:root/stadt-vorteile,stadtland,Stadt: Vorteile,thành thị: ưu điểm,1,node:stadtland:root,local_topics
+node:stadtland:root/stadt-nachteile,stadtland,Stadt: Nachteile,thành thị: nhược điểm,1,node:stadtland:root,local_topics
+node:stadtland:root/land-vorteile,stadtland,Land: Vorteile,nông thôn: ưu điểm,1,node:stadtland:root,local_topics
+node:stadtland:root/land-nachteile,stadtland,Land: Nachteile,nông thôn: nhược điểm,1,node:stadtland:root,local_topics
+node:stadtland:root/wortarten,stadtland,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:stadtland:root,local_topics
+node:stadtland:root/wortarten/wortarten-nomen,stadtland,Nomen,danh từ,2,node:stadtland:root/wortarten,local_topics
+node:stadtland:root/wortarten/wortarten-phrasen,stadtland,Nominalphrasen,cụm danh từ,2,node:stadtland:root/wortarten,local_topics
+node:stadtland:root/wortarten/wortarten-verben,stadtland,Verben,động từ,2,node:stadtland:root/wortarten,local_topics
+node:stadtland:root/wortarten/wortarten-adjektive,stadtland,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:stadtland:root/wortarten,local_topics
+node:ehrenamt:root/arten,ehrenamt,Arten von ehrenamtlicher Arbeit,các hình thức hoạt động tình nguyện,1,node:ehrenamt:root,local_topics
+node:ehrenamt:root/motivation,ehrenamt,Motivation,động lực tham gia,1,node:ehrenamt:root,local_topics
+node:ehrenamt:root/organisation,ehrenamt,Organisation,cách tổ chức hoạt động tình nguyện,1,node:ehrenamt:root,local_topics
+node:ehrenamt:root/trends,ehrenamt,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:ehrenamt:root,local_topics
+node:ehrenamt:root/trends/trend-ehrenamt,ehrenamt,Ehrenamtliches Engagement,hoạt động tình nguyện,2,node:ehrenamt:root/trends,local_topics
+node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-vorteile,ehrenamt,Vorteile,ưu điểm,3,node:ehrenamt:root/trends/trend-ehrenamt,local_topics
+node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-nachteile,ehrenamt,Nachteile,nhược điểm,3,node:ehrenamt:root/trends/trend-ehrenamt,local_topics
+node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-alt,ehrenamt,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:ehrenamt:root/trends/trend-ehrenamt,local_topics
+node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-vn,ehrenamt,Situation in Vietnam,tình hình ở Việt Nam,3,node:ehrenamt:root/trends/trend-ehrenamt,local_topics
+node:ehrenamt:root/wortarten,ehrenamt,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:ehrenamt:root,local_topics
+node:ehrenamt:root/wortarten/wortarten-nomen,ehrenamt,Nomen,danh từ,2,node:ehrenamt:root/wortarten,local_topics
+node:ehrenamt:root/wortarten/wortarten-phrasen,ehrenamt,Nominalphrasen,cụm danh từ,2,node:ehrenamt:root/wortarten,local_topics
+node:ehrenamt:root/wortarten/wortarten-verben,ehrenamt,Verben,động từ,2,node:ehrenamt:root/wortarten,local_topics
+node:ehrenamt:root/wortarten/wortarten-adjektive,ehrenamt,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:ehrenamt:root/wortarten,local_topics
+node:haustiere:root/arten,haustiere,Arten von Haustieren,các loại thú cưng,1,node:haustiere:root,local_topics
+node:haustiere:root/pflege,haustiere,Verantwortung & Pflege,trách nhiệm và chăm sóc,1,node:haustiere:root,local_topics
+node:haustiere:root/gesellschaft,haustiere,Haustiere und Gesellschaft,thú cưng và xã hội,1,node:haustiere:root,local_topics
+node:haustiere:root/trends,haustiere,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:haustiere:root,local_topics
+node:haustiere:root/trends/trend-stadtwohnung,haustiere,Haustiere in der Stadtwohnung halten,nuôi thú cưng trong căn hộ thành phố nhỏ,2,node:haustiere:root/trends,local_topics
+node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-vorteile,haustiere,Vorteile,ưu điểm,3,node:haustiere:root/trends/trend-stadtwohnung,local_topics
+node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-nachteile,haustiere,Nachteile,nhược điểm,3,node:haustiere:root/trends/trend-stadtwohnung,local_topics
+node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-alt,haustiere,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:haustiere:root/trends/trend-stadtwohnung,local_topics
+node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-vn,haustiere,Situation in Vietnam,tình hình ở Việt Nam,3,node:haustiere:root/trends/trend-stadtwohnung,local_topics
+node:haustiere:root/trends/trend-kosten,haustiere,Die Kosten der Haustierhaltung,chi phí nuôi thú cưng,2,node:haustiere:root/trends,local_topics
+node:haustiere:root/trends/trend-kosten/trend-kosten-vorteile,haustiere,Vorteile / Vorzüge trotz Kosten,ưu điểm dù tốn kém,3,node:haustiere:root/trends/trend-kosten,local_topics
+node:haustiere:root/trends/trend-kosten/trend-kosten-nachteile,haustiere,Nachteile / finanzielle Belastung,nhược điểm / gánh nặng tài chính,3,node:haustiere:root/trends/trend-kosten,local_topics
+node:haustiere:root/trends/trend-kosten/trend-kosten-alt,haustiere,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:haustiere:root/trends/trend-kosten,local_topics
+node:haustiere:root/trends/trend-kosten/trend-kosten-vn,haustiere,Situation in Vietnam,tình hình ở Việt Nam,3,node:haustiere:root/trends/trend-kosten,local_topics
+node:haustiere:root/trends/trend-kindliche-entwicklung,haustiere,Auswirkungen von Haustieren auf die kindliche Entwicklung,ảnh hưởng của thú cưng đến sự phát triển của trẻ em,2,node:haustiere:root/trends,local_topics
+node:haustiere:root/trends/trend-kindliche-entwicklung/trend-kindliche-entwicklung-vorteile,haustiere,Vorteile,ưu điểm,3,node:haustiere:root/trends/trend-kindliche-entwicklung,local_topics
+node:haustiere:root/trends/trend-kindliche-entwicklung/trend-kindliche-entwicklung-nachteile,haustiere,Nachteile,nhược điểm,3,node:haustiere:root/trends/trend-kindliche-entwicklung,local_topics
+node:haustiere:root/wortarten,haustiere,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:haustiere:root,local_topics
+node:haustiere:root/wortarten/wortarten-nomen,haustiere,Nomen,danh từ,2,node:haustiere:root/wortarten,local_topics
+node:haustiere:root/wortarten/wortarten-phrasen,haustiere,Nominalphrasen,cụm danh từ,2,node:haustiere:root/wortarten,local_topics
+node:haustiere:root/wortarten/wortarten-verben,haustiere,Verben,động từ,2,node:haustiere:root/wortarten,local_topics
+node:haustiere:root/wortarten/wortarten-adjektive,haustiere,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:haustiere:root/wortarten,local_topics
+node:aussehen:root/kleidungsstil,aussehen,Kleidungsstil,phong cách ăn mặc,1,node:aussehen:root,local_topics
+node:aussehen:root/koerperbild,aussehen,Körperbild & Selbstbild,hình ảnh cơ thể & nhận thức bản thân,1,node:aussehen:root,local_topics
+node:aussehen:root/trends,aussehen,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:aussehen:root,local_topics
+node:aussehen:root/trends/trend-tattoos,aussehen,Tattoos und Piercings im Beruf,hình xăm/khuyên tai nơi công sở,2,node:aussehen:root/trends,local_topics
+node:aussehen:root/trends/trend-tattoos/trend-tattoos-vorteile,aussehen,Vorteile,ưu điểm,3,node:aussehen:root/trends/trend-tattoos,local_topics
+node:aussehen:root/trends/trend-tattoos/trend-tattoos-nachteile,aussehen,Nachteile,nhược điểm,3,node:aussehen:root/trends/trend-tattoos,local_topics
+node:aussehen:root/trends/trend-tattoos/trend-tattoos-alt,aussehen,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:aussehen:root/trends/trend-tattoos,local_topics
+node:aussehen:root/trends/trend-tattoos/trend-tattoos-vn,aussehen,Situation in Vietnam,tình hình ở Việt Nam,3,node:aussehen:root/trends/trend-tattoos,local_topics
+node:aussehen:root/trends/trend-schoenheitsop,aussehen,Schönheitsoperationen,phẫu thuật thẩm mỹ,2,node:aussehen:root/trends,local_topics
+node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-vorteile,aussehen,Vorteile,ưu điểm,3,node:aussehen:root/trends/trend-schoenheitsop,local_topics
+node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-nachteile,aussehen,Nachteile,nhược điểm,3,node:aussehen:root/trends/trend-schoenheitsop,local_topics
+node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-alt,aussehen,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:aussehen:root/trends/trend-schoenheitsop,local_topics
+node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-vn,aussehen,Situation in Vietnam,tình hình ở Việt Nam,3,node:aussehen:root/trends/trend-schoenheitsop,local_topics
+node:aussehen:root/trends/trend-fastfashion,aussehen,Fast Fashion vs. Markenkleidung,thời trang nhanh vs. quần áo hàng hiệu,2,node:aussehen:root/trends,local_topics
+node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-vorteile,aussehen,Vorteile,ưu điểm,3,node:aussehen:root/trends/trend-fastfashion,local_topics
+node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-nachteile,aussehen,Nachteile,nhược điểm,3,node:aussehen:root/trends/trend-fastfashion,local_topics
+node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-alt,aussehen,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:aussehen:root/trends/trend-fastfashion,local_topics
+node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-vn,aussehen,Situation in Vietnam,tình hình ở Việt Nam,3,node:aussehen:root/trends/trend-fastfashion,local_topics
+node:aussehen:root/wortarten,aussehen,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:aussehen:root,local_topics
+node:aussehen:root/wortarten/wortarten-nomen,aussehen,Nomen,danh từ,2,node:aussehen:root/wortarten,local_topics
+node:aussehen:root/wortarten/wortarten-phrasen,aussehen,Nominalphrasen,cụm danh từ,2,node:aussehen:root/wortarten,local_topics
+node:aussehen:root/wortarten/wortarten-verben,aussehen,Verben,động từ,2,node:aussehen:root/wortarten,local_topics
+node:aussehen:root/wortarten/wortarten-adjektive,aussehen,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:aussehen:root/wortarten,local_topics
+node:beziehungen:root/arten,beziehungen,Arten von Beziehungen,các loại mối quan hệ,1,node:beziehungen:root,local_topics
+node:beziehungen:root/konflikte,beziehungen,Konflikte & Kommunikation,xung đột và giao tiếp,1,node:beziehungen:root,local_topics
+node:beziehungen:root/naehe-distanz,beziehungen,Nähe & Distanz,sự gần gũi và khoảng cách,1,node:beziehungen:root,local_topics
+node:beziehungen:root/trends,beziehungen,Aktuelle Trend-Themen,các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1),1,node:beziehungen:root,local_topics
+node:beziehungen:root/trends/trend-online,beziehungen,Online-Freundschaften vs. Freundschaften im echten Leben,tình bạn trên mạng vs. đời thực,2,node:beziehungen:root/trends,local_topics
+node:beziehungen:root/trends/trend-online/trend-online-vorteile,beziehungen,Vorteile,ưu điểm,3,node:beziehungen:root/trends/trend-online,local_topics
+node:beziehungen:root/trends/trend-online/trend-online-nachteile,beziehungen,Nachteile,nhược điểm,3,node:beziehungen:root/trends/trend-online,local_topics
+node:beziehungen:root/trends/trend-online/trend-online-alt,beziehungen,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:beziehungen:root/trends/trend-online,local_topics
+node:beziehungen:root/trends/trend-online/trend-online-vn,beziehungen,Situation in Vietnam,tình hình ở Việt Nam,3,node:beziehungen:root/trends/trend-online,local_topics
+node:beziehungen:root/trends/trend-nachbarn,beziehungen,Das Verhältnis zu Nachbarn,mối quan hệ hàng xóm,2,node:beziehungen:root/trends,local_topics
+node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-vorteile,beziehungen,Vorteile,ưu điểm,3,node:beziehungen:root/trends/trend-nachbarn,local_topics
+node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-nachteile,beziehungen,Nachteile,nhược điểm,3,node:beziehungen:root/trends/trend-nachbarn,local_topics
+node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-alt,beziehungen,Alternativen / Möglichkeiten,giải pháp thay thế,3,node:beziehungen:root/trends/trend-nachbarn,local_topics
+node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-vn,beziehungen,Situation in Vietnam,tình hình ở Việt Nam,3,node:beziehungen:root/trends/trend-nachbarn,local_topics
+node:beziehungen:root/wortarten,beziehungen,Wortschatz nach Wortart,từ vựng theo loại từ,1,node:beziehungen:root,local_topics
+node:beziehungen:root/wortarten/wortarten-nomen,beziehungen,Nomen,danh từ,2,node:beziehungen:root/wortarten,local_topics
+node:beziehungen:root/wortarten/wortarten-phrasen,beziehungen,Nominalphrasen,cụm danh từ,2,node:beziehungen:root/wortarten,local_topics
+node:beziehungen:root/wortarten/wortarten-verben,beziehungen,Verben,động từ,2,node:beziehungen:root/wortarten,local_topics
+node:beziehungen:root/wortarten/wortarten-adjektive,beziehungen,Adjektive + Präpositionen,tính từ kèm giới từ,2,node:beziehungen:root/wortarten,local_topics

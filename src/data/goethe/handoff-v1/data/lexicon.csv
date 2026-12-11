@@ -1,0 +1,131 @@
+﻿id,topic_id,kind,display_de,lemma_de,vi,article,plural_de,plural_status,preposition_de,governed_case,source_id
+lex:gesundheit:1,gesundheit,noun,die Vorsorgeuntersuchung,Vorsorgeuntersuchung,khám dự phòng,die,Vorsorgeuntersuchungen,usual,,,original
+lex:gesundheit:2,gesundheit,verb_preposition,sich von einer Krankheit erholen,sich von einer Krankheit erholen,hồi phục sau bệnh,,,,von,Dat,original
+lex:gesundheit:3,gesundheit,noun_phrase,eine ausgewogene Lebensweise,eine ausgewogene Lebensweise,lối sống cân bằng,,,,,,original
+lex:gesundheit:4,gesundheit,verb_phrase,Beschwerden frühzeitig abklären lassen,Beschwerden frühzeitig abklären lassen,đi khám để làm rõ triệu chứng sớm,,,,,,original
+lex:gesundheit:5,gesundheit,noun_verb_connection,eine Diagnose stellen,eine Diagnose stellen,chẩn đoán,,,,,,original
+lex:kriminalitaet:1,kriminalitaet,noun,die Zeugenaussage,Zeugenaussage,lời khai nhân chứng,die,Zeugenaussagen,usual,,,original
+lex:kriminalitaet:2,kriminalitaet,verb_preposition,vor Betrug warnen,vor Betrug warnen,cảnh báo về lừa đảo,,,,vor,Dat,original
+lex:kriminalitaet:3,kriminalitaet,noun_phrase,ein begründeter Verdacht,ein begründeter Verdacht,mối nghi ngờ có căn cứ,,,,,,original
+lex:kriminalitaet:4,kriminalitaet,verb_phrase,Beweise sorgfältig sichern,Beweise sorgfältig sichern,thu thập và bảo toàn chứng cứ cẩn thận,,,,,,original
+lex:kriminalitaet:5,kriminalitaet,noun_verb_connection,Anzeige erstatten,Anzeige erstatten,trình báo,,,,,,original
+lex:verkehr:1,verkehr,noun,die Umleitung,Umleitung,đường chuyển hướng,die,Umleitungen,usual,,,original
+lex:verkehr:2,verkehr,verb_preposition,auf öffentliche Verkehrsmittel umsteigen,auf öffentliche Verkehrsmittel umsteigen,chuyển sang phương tiện công cộng,,,,auf,Akk,original
+lex:verkehr:3,verkehr,noun_phrase,eine barrierefreie Haltestelle,eine barrierefreie Haltestelle,điểm dừng dễ tiếp cận,,,,,,original
+lex:verkehr:4,verkehr,verb_phrase,den Berufsverkehr entlasten,den Berufsverkehr entlasten,giảm tải giao thông giờ đi làm,,,,,,original
+lex:verkehr:5,verkehr,noun_verb_connection,Rücksicht nehmen,Rücksicht nehmen,biết ý và nhường nhịn,,,,,,original
+lex:umwelt:1,umwelt,noun,die Kreislaufwirtschaft,Kreislaufwirtschaft,kinh tế tuần hoàn,die,Kreislaufwirtschaften,rare,,,original
+lex:umwelt:2,umwelt,verb_preposition,zu geringeren Emissionen beitragen,zu geringeren Emissionen beitragen,góp phần giảm phát thải,,,,zu,Dat,original
+lex:umwelt:3,umwelt,noun_phrase,erneuerbare Energiequellen,erneuerbare Energiequellen,nguồn năng lượng tái tạo,,,,,,original
+lex:umwelt:4,umwelt,verb_phrase,den Ressourcenverbrauch senken,den Ressourcenverbrauch senken,giảm tiêu thụ tài nguyên,,,,,,original
+lex:umwelt:5,umwelt,noun_verb_connection,Maßnahmen ergreifen,Maßnahmen ergreifen,thực hiện biện pháp,,,,,,original
+lex:arbeit:1,arbeit,noun,die Arbeitsbelastung,Arbeitsbelastung,khối lượng và áp lực công việc,die,Arbeitsbelastungen,usual,,,original
+lex:arbeit:2,arbeit,verb_preposition,sich um eine Stelle bewerben,sich um eine Stelle bewerben,ứng tuyển vào một vị trí,,,,um,Akk,original
+lex:arbeit:3,arbeit,noun_phrase,ein befristeter Arbeitsvertrag,ein befristeter Arbeitsvertrag,hợp đồng lao động có thời hạn,,,,,,original
+lex:arbeit:4,arbeit,verb_phrase,Aufgaben sinnvoll verteilen,Aufgaben sinnvoll verteilen,phân công công việc hợp lý,,,,,,original
+lex:arbeit:5,arbeit,noun_verb_connection,Verantwortung übernehmen,Verantwortung übernehmen,đảm nhận trách nhiệm,,,,,,original
+lex:bildung:1,bildung,noun,die Weiterbildung,Weiterbildung,bồi dưỡng chuyên môn,die,Weiterbildungen,usual,,,original
+lex:bildung:2,bildung,verb_preposition,an einer Fortbildung teilnehmen,an einer Fortbildung teilnehmen,tham gia khóa bồi dưỡng,,,,an,Dat,original
+lex:bildung:3,bildung,noun_phrase,ein praxisnahes Lernangebot,ein praxisnahes Lernangebot,chương trình học sát thực tế,,,,,,original
+lex:bildung:4,bildung,verb_phrase,Lernfortschritte dokumentieren,Lernfortschritte dokumentieren,ghi nhận tiến bộ học tập,,,,,,original
+lex:bildung:5,bildung,noun_verb_connection,Kenntnisse erwerben,Kenntnisse erwerben,tiếp thu kiến thức,,,,,,original
+lex:familie:1,familie,noun,die Betreuungslücke,Betreuungslücke,khoảng trống trong việc trông nom,die,Betreuungslücken,usual,,,original
+lex:familie:2,familie,verb_preposition,sich um Angehörige kümmern,sich um Angehörige kümmern,chăm sóc người thân,,,,um,Akk,original
+lex:familie:3,familie,noun_phrase,die gemeinsame Sorgearbeit,die gemeinsame Sorgearbeit,công việc chăm sóc được chia sẻ,,,,,,original
+lex:familie:4,familie,verb_phrase,Betreuungszeiten flexibel abstimmen,Betreuungszeiten flexibel abstimmen,điều phối linh hoạt giờ chăm sóc,,,,,,original
+lex:familie:5,familie,noun_verb_connection,Unterstützung in Anspruch nehmen,Unterstützung in Anspruch nehmen,sử dụng sự hỗ trợ,,,,,,original
+lex:wohnen:1,wohnen,noun,die Nebenkostenabrechnung,Nebenkostenabrechnung,bảng quyết toán chi phí phụ,die,Nebenkostenabrechnungen,usual,,,original
+lex:wohnen:2,wohnen,verb_preposition,sich bei der Hausverwaltung beschweren,sich bei der Hausverwaltung beschweren,khiếu nại với ban quản lý,,,,bei,Dat,original
+lex:wohnen:3,wohnen,noun_phrase,eine bezahlbare Mietwohnung,eine bezahlbare Mietwohnung,căn hộ thuê vừa túi tiền,,,,,,original
+lex:wohnen:4,wohnen,verb_phrase,die Kaution fristgerecht überweisen,die Kaution fristgerecht überweisen,chuyển tiền đặt cọc đúng hạn,,,,,,original
+lex:wohnen:5,wohnen,noun_verb_connection,einen Antrag stellen,einen Antrag stellen,nộp đơn,,,,,,original
+lex:reisen:1,reisen,noun,die Reiseversicherung,Reiseversicherung,bảo hiểm du lịch,die,Reiseversicherungen,usual,,,original
+lex:reisen:2,reisen,verb_preposition,sich nach einer Verbindung erkundigen,sich nach einer Verbindung erkundigen,hỏi về chuyến đi phù hợp,,,,nach,Dat,original
+lex:reisen:3,reisen,noun_phrase,eine kurzfristige Umbuchung,eine kurzfristige Umbuchung,việc đổi đặt chỗ sát giờ,,,,,,original
+lex:reisen:4,reisen,verb_phrase,eine Alternative vor Ort finden,eine Alternative vor Ort finden,tìm phương án thay thế tại chỗ,,,,,,original
+lex:reisen:5,reisen,noun_verb_connection,eine Reise antreten,eine Reise antreten,khởi hành chuyến đi,,,,,,original
+lex:technologie:1,technologie,noun,die Sicherheitslücke,Sicherheitslücke,lỗ hổng bảo mật,die,Sicherheitslücken,usual,,,original
+lex:technologie:2,technologie,verb_preposition,auf persönliche Daten zugreifen,auf persönliche Daten zugreifen,truy cập dữ liệu cá nhân,,,,auf,Akk,original
+lex:technologie:3,technologie,noun_phrase,eine datensparsame App,eine datensparsame App,ứng dụng thu thập ít dữ liệu,,,,,,original
+lex:technologie:4,technologie,verb_phrase,Benachrichtigungen gezielt einschränken,Benachrichtigungen gezielt einschränken,hạn chế thông báo có chọn lọc,,,,,,original
+lex:technologie:5,technologie,noun_verb_connection,zur Verfügung stehen,zur Verfügung stehen,sẵn có,,,,,,original
+lex:ernaehrung:1,ernaehrung,noun,die Unverträglichkeit,Unverträglichkeit,chứng không dung nạp,die,Unverträglichkeiten,usual,,,original
+lex:ernaehrung:2,ernaehrung,verb_preposition,auf zugesetzten Zucker verzichten,auf zugesetzten Zucker verzichten,kiêng đường bổ sung,,,,auf,Akk,original
+lex:ernaehrung:3,ernaehrung,noun_phrase,eine ballaststoffreiche Mahlzeit,eine ballaststoffreiche Mahlzeit,bữa ăn giàu chất xơ,,,,,,original
+lex:ernaehrung:4,ernaehrung,verb_phrase,Lebensmittelreste sinnvoll verwerten,Lebensmittelreste sinnvoll verwerten,tận dụng thức ăn thừa hợp lý,,,,,,original
+lex:ernaehrung:5,ernaehrung,noun_verb_connection,eine Auswahl treffen,eine Auswahl treffen,đưa ra lựa chọn,,,,,,original
+lex:freizeit:1,freizeit,noun,die Freizeitgestaltung,Freizeitgestaltung,cách tổ chức thời gian rảnh,die,Freizeitgestaltungen,rare,,,original
+lex:freizeit:2,freizeit,verb_preposition,sich für einen Kurs anmelden,sich für einen Kurs anmelden,đăng ký một khóa học,,,,für,Akk,original
+lex:freizeit:3,freizeit,noun_phrase,ein niedrigschwelliges Freizeitangebot,ein niedrigschwelliges Freizeitangebot,hoạt động giải trí có ít rào cản tham gia,,,,,,original
+lex:freizeit:4,freizeit,verb_phrase,gemeinsam etwas unternehmen,gemeinsam etwas unternehmen,cùng nhau làm một hoạt động,,,,,,original
+lex:freizeit:5,freizeit,noun_verb_connection,in Frage kommen,in Frage kommen,là một phương án khả thi,,,,,,original
+lex:kultur:1,kultur,noun,die Kulturveranstaltung,Kulturveranstaltung,sự kiện văn hóa,die,Kulturveranstaltungen,usual,,,original
+lex:kultur:2,kultur,verb_preposition,sich mit einem Kunstwerk auseinandersetzen,sich mit einem Kunstwerk auseinandersetzen,tìm hiểu và suy ngẫm về một tác phẩm,,,,mit,Dat,original
+lex:kultur:3,kultur,noun_phrase,ein vielfältiges Kulturprogramm,ein vielfältiges Kulturprogramm,chương trình văn hóa đa dạng,,,,,,original
+lex:kultur:4,kultur,verb_phrase,Kultur für alle zugänglich machen,Kultur für alle zugänglich machen,giúp mọi người tiếp cận văn hóa,,,,,,original
+lex:kultur:5,kultur,noun_verb_connection,einen Beitrag leisten,einen Beitrag leisten,đóng góp,,,,,,original
+lex:konsum:1,konsum,noun,die Kaufentscheidung,Kaufentscheidung,quyết định mua hàng,die,Kaufentscheidungen,usual,,,original
+lex:konsum:2,konsum,verb_preposition,sich zwischen zwei Angeboten entscheiden,sich zwischen zwei Angeboten entscheiden,chọn giữa hai ưu đãi,,,,zwischen,Dat,original
+lex:konsum:3,konsum,noun_phrase,ein langlebiges Ersatzteil,ein langlebiges Ersatzteil,linh kiện thay thế bền,,,,,,original
+lex:konsum:4,konsum,verb_phrase,Produkte nach ihrer Haltbarkeit bewerten,Produkte nach ihrer Haltbarkeit bewerten,đánh giá sản phẩm theo độ bền,,,,,,original
+lex:konsum:5,konsum,noun_verb_connection,Anspruch erheben,Anspruch erheben,yêu cầu thực hiện một quyền,,,,,,original
+lex:sport:1,sport,noun,die Überlastung,Überlastung,tình trạng quá tải,die,Überlastungen,usual,,,original
+lex:sport:2,sport,verb_preposition,sich auf einen Wettkampf vorbereiten,sich auf einen Wettkampf vorbereiten,chuẩn bị cho cuộc thi đấu,,,,auf,Akk,original
+lex:sport:3,sport,noun_phrase,ein gelenkschonendes Training,ein gelenkschonendes Training,bài tập ít gây áp lực lên khớp,,,,,,original
+lex:sport:4,sport,verb_phrase,die Intensität schrittweise erhöhen,die Intensität schrittweise erhöhen,tăng dần cường độ,,,,,,original
+lex:sport:5,sport,noun_verb_connection,Fortschritte machen,Fortschritte machen,tiến bộ,,,,,,original
+lex:sprache:1,sprache,noun,die Redewendung,Redewendung,cách nói cố định,die,Redewendungen,usual,,,original
+lex:sprache:2,sprache,verb_preposition,über einen großen Wortschatz verfügen,über einen großen Wortschatz verfügen,có vốn từ phong phú,,,,über,Akk,original
+lex:sprache:3,sprache,noun_phrase,ein missverständlicher Ausdruck,ein missverständlicher Ausdruck,cách diễn đạt dễ gây hiểu nhầm,,,,,,original
+lex:sprache:4,sprache,verb_phrase,eine Aussage höflich umformulieren,eine Aussage höflich umformulieren,diễn đạt lại một phát biểu cho lịch sự,,,,,,original
+lex:sprache:5,sprache,noun_verb_connection,ein Gespräch führen,ein Gespräch führen,tiến hành cuộc trò chuyện,,,,,,original
+lex:politik:1,politik,noun,die Bürgerbeteiligung,Bürgerbeteiligung,sự tham gia của người dân,die,Bürgerbeteiligungen,rare,,,original
+lex:politik:2,politik,verb_preposition,über einen Vorschlag abstimmen,über einen Vorschlag abstimmen,bỏ phiếu về một đề xuất,,,,über,Akk,original
+lex:politik:3,politik,noun_phrase,eine öffentliche Anhörung,eine öffentliche Anhörung,buổi điều trần công khai,,,,,,original
+lex:politik:4,politik,verb_phrase,einen Entwurf öffentlich beraten,einen Entwurf öffentlich beraten,thảo luận công khai một dự thảo,,,,,,original
+lex:politik:5,politik,noun_verb_connection,einen Beschluss fassen,einen Beschluss fassen,thông qua quyết định,,,,,,original
+lex:krankenpflege:1,krankenpflege,noun,die Übergabe,Übergabe,việc bàn giao,die,Übergaben,usual,,,original
+lex:krankenpflege:2,krankenpflege,verb_preposition,mit dem Pflegeteam Rücksprache halten,mit dem Pflegeteam Rücksprache halten,trao đổi với đội điều dưỡng,,,,mit,Dat,original
+lex:krankenpflege:3,krankenpflege,noun_phrase,eine lückenlose Dokumentation,eine lückenlose Dokumentation,"hồ sơ đầy đủ, liền mạch",,,,,,original
+lex:krankenpflege:4,krankenpflege,verb_phrase,Veränderungen zeitnah dokumentieren,Veränderungen zeitnah dokumentieren,ghi nhận kịp thời các thay đổi,,,,,,original
+lex:krankenpflege:5,krankenpflege,noun_verb_connection,Hilfe leisten,Hilfe leisten,trợ giúp,,,,,,original
+lex:koerper:1,koerper,noun,das Schulterblatt,Schulterblatt,xương bả vai,das,Schulterblätter,usual,,,original
+lex:koerper:2,koerper,verb_preposition,unter Verspannungen leiden,unter Verspannungen leiden,bị căng cơ,,,,unter,Dat,original
+lex:koerper:3,koerper,noun_phrase,eine eingeschränkte Beweglichkeit,eine eingeschränkte Beweglichkeit,khả năng vận động bị hạn chế,,,,,,original
+lex:koerper:4,koerper,verb_phrase,die Körperhaltung bewusst verändern,die Körperhaltung bewusst verändern,chủ động thay đổi tư thế,,,,,,original
+lex:koerper:5,koerper,noun_verb_connection,Schmerzen verursachen,Schmerzen verursachen,gây đau,,,,,,original
+lex:notfall:1,notfall,noun,die Einsatzstelle,Einsatzstelle,hiện trường nơi lực lượng ứng cứu làm nhiệm vụ,die,Einsatzstellen,usual,,,original
+lex:notfall:2,notfall,verb_preposition,aus einer Gefahrenzone fliehen,aus einer Gefahrenzone fliehen,thoát khỏi vùng nguy hiểm,,,,aus,Dat,original
+lex:notfall:3,notfall,noun_phrase,eine eindeutige Ortsangabe,eine eindeutige Ortsangabe,mô tả địa điểm rõ ràng,,,,,,original
+lex:notfall:4,notfall,verb_phrase,den Notruf verständlich absetzen,den Notruf verständlich absetzen,gọi khẩn cấp và truyền đạt rõ ràng,,,,,,original
+lex:notfall:5,notfall,noun_verb_connection,Alarm auslösen,Alarm auslösen,kích hoạt báo động,,,,,,original
+lex:person:1,person,noun,die Charaktereigenschaft,Charaktereigenschaft,đặc điểm tính cách,die,Charaktereigenschaften,usual,,,original
+lex:person:2,person,verb_preposition,sich durch Geduld auszeichnen,sich durch Geduld auszeichnen,nổi bật nhờ sự kiên nhẫn,,,,durch,Akk,original
+lex:person:3,person,noun_phrase,eine ausgeprägte Eigeninitiative,eine ausgeprägte Eigeninitiative,tinh thần chủ động rõ rệt,,,,,,original
+lex:person:4,person,verb_phrase,einen Konflikt sachlich ansprechen,einen Konflikt sachlich ansprechen,trao đổi về mâu thuẫn một cách khách quan,,,,,,original
+lex:person:5,person,noun_verb_connection,Selbstvertrauen gewinnen,Selbstvertrauen gewinnen,trở nên tự tin,,,,,,original
+lex:stadtland:1,stadtland,noun,die Nahversorgung,Nahversorgung,mạng lưới dịch vụ thiết yếu gần nơi ở,die,Nahversorgungen,rare,,,original
+lex:stadtland:2,stadtland,verb_preposition,von einer guten Anbindung profitieren,von einer guten Anbindung profitieren,hưởng lợi nhờ kết nối giao thông tốt,,,,von,Dat,original
+lex:stadtland:3,stadtland,noun_phrase,eine dünn besiedelte Region,eine dünn besiedelte Region,vùng thưa dân,,,,,,original
+lex:stadtland:4,stadtland,verb_phrase,leer stehende Gebäude umnutzen,leer stehende Gebäude umnutzen,chuyển đổi công năng các tòa nhà bỏ trống,,,,,,original
+lex:stadtland:5,stadtland,noun_verb_connection,Einfluss nehmen,Einfluss nehmen,tác động,,,,,,original
+lex:ehrenamt:1,ehrenamt,noun,die Aufwandsentschädigung,Aufwandsentschädigung,khoản bù đắp chi phí và công sức,die,Aufwandsentschädigungen,usual,,,original
+lex:ehrenamt:2,ehrenamt,verb_preposition,sich für den Verein engagieren,sich für den Verein engagieren,tích cực đóng góp cho hội,,,,für,Akk,original
+lex:ehrenamt:3,ehrenamt,noun_phrase,eine ehrenamtliche Tätigkeit,eine ehrenamtliche Tätigkeit,hoạt động tình nguyện,,,,,,original
+lex:ehrenamt:4,ehrenamt,verb_phrase,freiwillige Helfer gezielt einarbeiten,freiwillige Helfer gezielt einarbeiten,hướng dẫn tình nguyện viên làm quen với nhiệm vụ,,,,,,original
+lex:ehrenamt:5,ehrenamt,noun_verb_connection,Unterstützung anbieten,Unterstützung anbieten,đề nghị hỗ trợ,,,,,,original
+lex:haustiere:1,haustiere,noun,das Tierheim,Tierheim,trạm cứu hộ động vật,das,Tierheime,usual,,,original
+lex:haustiere:2,haustiere,verb_preposition,für ein Haustier sorgen,für ein Haustier sorgen,chăm sóc thú cưng,,,,für,Akk,original
+lex:haustiere:3,haustiere,noun_phrase,eine artgerechte Haltung,eine artgerechte Haltung,cách nuôi phù hợp tập tính loài,,,,,,original
+lex:haustiere:4,haustiere,verb_phrase,die laufenden Kosten einplanen,die laufenden Kosten einplanen,tính trước chi phí thường xuyên,,,,,,original
+lex:haustiere:5,haustiere,noun_verb_connection,Verantwortung tragen,Verantwortung tragen,chịu trách nhiệm,,,,,,original
+lex:aussehen:1,aussehen,noun,die Kleiderordnung,Kleiderordnung,quy định trang phục,die,Kleiderordnungen,usual,,,original
+lex:aussehen:2,aussehen,verb_preposition,sich an einen Dresscode halten,sich an einen Dresscode halten,tuân thủ quy định trang phục,,,,an,Akk,original
+lex:aussehen:3,aussehen,noun_phrase,ein gepflegtes Erscheinungsbild,ein gepflegtes Erscheinungsbild,vẻ ngoài chỉn chu,,,,,,original
+lex:aussehen:4,aussehen,verb_phrase,Äußeres und Auftreten unterscheiden,Äußeres und Auftreten unterscheiden,phân biệt ngoại hình và phong thái,,,,,,original
+lex:aussehen:5,aussehen,noun_verb_connection,einen Eindruck hinterlassen,einen Eindruck hinterlassen,để lại ấn tượng,,,,,,original
+lex:beziehungen:1,beziehungen,noun,das Missverständnis,Missverständnis,sự hiểu lầm,das,Missverständnisse,usual,,,original
+lex:beziehungen:2,beziehungen,verb_preposition,auf die Bedürfnisse anderer eingehen,auf die Bedürfnisse anderer eingehen,quan tâm và đáp ứng nhu cầu của người khác,,,,auf,Akk,original
+lex:beziehungen:3,beziehungen,noun_phrase,eine tragfähige Freundschaft,eine tragfähige Freundschaft,tình bạn bền vững,,,,,,original
+lex:beziehungen:4,beziehungen,verb_phrase,persönliche Grenzen respektieren,persönliche Grenzen respektieren,tôn trọng ranh giới cá nhân,,,,,,original
+lex:beziehungen:5,beziehungen,noun_verb_connection,einen Kompromiss schließen,einen Kompromiss schließen,đạt được thỏa hiệp,,,,,,original
