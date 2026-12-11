@@ -10,8 +10,8 @@ import RandomTopicButton from "@/components/topics/RandomTopicButton";
 const sections = [
   { id: "home", label: "Hôm nay", icon: House, href: "/", match: ["/hanh-trinh"], links: [{ label: "Việc hôm nay", href: "/" }, { label: "Đổi chủ đề", href: "/hanh-trinh" }] },
   {
-    id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu", "/flashcard", "=/goethe-b2"],
-    links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }, { label: "Flashcard", href: "/flashcard" }, { label: "Kho từ Goethe B2", href: "/goethe-b2" }],
+    id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu", "/flashcard"],
+    links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }, { label: "Flashcard", href: "/flashcard" }],
   },
   {
     id: "grammar", label: "Ngữ pháp", icon: SpellCheck, href: "/goethe-b2/bai-tap", match: ["/goethe-b2/bai-tap"],

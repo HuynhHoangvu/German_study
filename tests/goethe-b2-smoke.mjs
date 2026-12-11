@@ -33,22 +33,14 @@ async function run() {
     await error.getByRole("button", { name: "Đã sửa · ôn sau 7 ngày" }).click();
     assert.equal(await error.count(), 0);
 
-    await page.goto(base + "/goethe-b2");
-    await page.getByRole("heading", { name: "Kho học Goethe B2" }).waitFor();
-    assert.equal(await page.locator("#goethe-topic option").count(), 26);
-    await page.locator("#goethe-topic").selectOption("wissenschaft");
-    await page.getByRole("button", { name: "Sơ đồ lập luận" }).click();
-    await page.getByText("Sollen Forschungsergebnisse leichter zugänglich sein?").waitFor();
-    await page.getByRole("button", { name: "Flashcard & bài tập" }).click();
-    await page.getByLabel("Tìm trong chủ đề").fill("mau khao sat");
-    await page.getByRole("button", { name: "Gõ tiếng Đức" }).click();
-    await page.getByLabel("Đáp án tiếng Đức").fill("die Stichprobe");
-    await page.getByRole("button", { name: "Kiểm tra", exact: true }).click();
-    await page.getByText("Khớp đáp án.").waitFor();
+    await page.goto(base + "/flashcard?chu-de=wissenschaft");
+    await page.getByRole("heading", { name: "Flashcard" }).waitFor();
+    await page.getByRole("button", { name: "Bấm để lật thẻ" }).click();
+    await page.getByText("Đáp án", { exact: true }).waitFor();
     await page.getByRole("button", { name: "Nhớ", exact: true }).click();
-    await page.getByText("Lần ôn tiếp theo:", { exact: false }).waitFor();
+    await page.getByText("2 /", { exact: false }).waitFor();
 
-    await page.getByRole("link", { name: "Luyện đề 4 kỹ năng" }).click();
+    await page.goto(base + "/goethe-b2/de-thi");
     await page.getByRole("listitem").filter({ hasText: "Umwelt und Nachhaltigkeit" }).getByRole("link", { name: "Mở đề" }).click();
     await page.getByRole("heading", { name: "Umwelt und Nachhaltigkeit" }).waitFor();
     await page.getByRole("button", { name: /Prüfungsmodus/ }).click();
@@ -154,7 +146,7 @@ async function run() {
     assert.equal(bank.exams.find((paper) => paper.id === "m01").sprechen[0].roleCards.flatMap((card) => card.options).length, 4);
     assert.equal(bank.themes.flatMap((theme) => theme.subtopics).length, 156);
     assert.equal(new Set(bank.themes.map((theme) => theme.id)).size, 26);
-    assert.deepEqual(bank.exams.map((paper) => paper.id), ["umwelt-01", "digital-02", "arbeit-03", "bildung-04", "gesundheit-05", "gesellschaft-06", "m01"]);
+    assert.deepEqual(bank.exams.map((paper) => paper.id), ["umwelt-01", "digital-02", "arbeit-03", "bildung-04", "gesundheit-05", "gesellschaft-06", "freizeit-07", "wohnen-08", "reisen-09", "konsum-10", "kultur-11", "m01"]);
     const texts = new Set();
     for (const paper of bank.exams) {
       assert.deepEqual(paper.lesen.map((part) => part.questions.length), [9, 6, 6, 6, 3]);

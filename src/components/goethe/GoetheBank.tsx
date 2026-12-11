@@ -65,55 +65,51 @@ export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples">
 
 export function Cards({ entries }: { entries: CardEntry[] }) {
   const [index, setIndex] = useState(0);
-  const [exercise, setExercise] = useState(false);
-  const [shown, setShown] = useState(false);
-  const [answer, setAnswer] = useState("");
+  const [flipped, setFlipped] = useState(false);
+  const [reverse, setReverse] = useState(false);
   const [audioError, setAudioError] = useState(false);
   const { reviews } = useGoetheProgress();
-  const entry = entries[index % Math.max(entries.length, 1)];
+  const entry = entries[index];
   if (!entry) return <p>Không có thẻ phù hợp.</p>;
 
-  function reset(nextIndex: number) {
-    setIndex(nextIndex);
-    setAnswer("");
-    setShown(false);
+  function go(next: number) {
+    setIndex((next + entries.length) % entries.length);
+    setFlipped(false);
     setAudioError(false);
   }
-  const correct = normalize(answer) === normalize(entry.de);
+  function listen() {
+    if (isSpeechSupported()) speakGerman(entry.de);
+    else setAudioError(true);
+  }
+  const showGerman = reverse ? flipped : !flipped;
   return (
-    <div className={panel}>
+    <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
-        <button className={button} type="button" aria-pressed={!exercise} onClick={() => { setExercise(false); reset(index); }}>Đức → Việt</button>
-        <button className={button} type="button" aria-pressed={exercise} onClick={() => { setExercise(true); reset(index); }}>Gõ tiếng Đức</button>
-        <span className="ml-auto">{index + 1}/{entries.length}</span>
+        <button className={button} type="button" aria-pressed={!reverse} onClick={() => { setReverse(false); setFlipped(false); }}>Đức → Việt</button>
+        <button className={button} type="button" aria-pressed={reverse} onClick={() => { setReverse(true); setFlipped(false); }}>Việt → Đức</button>
       </div>
-      <p lang={exercise ? "vi" : "de"} className="my-5 text-2xl font-semibold">{exercise ? entry.vi : entry.de}</p>
-      {exercise && <form onSubmit={(event) => { event.preventDefault(); setShown(true); }} className="flex flex-wrap gap-2">
-        <label className="sr-only" htmlFor="goethe-answer">Đáp án tiếng Đức</label>
-        <input id="goethe-answer" lang="de" autoComplete="off" className={button} value={answer} onChange={(event) => { setAnswer(event.target.value); setShown(false); }} required />
-        <button className={button}>Kiểm tra</button>
-      </form>}
-      <div className="mt-3 flex flex-wrap gap-2">
-        <button className={button} type="button" onClick={() => setShown(!shown)}>{shown ? "Ẩn đáp án" : "Xem đáp án"}</button>
-        {(!exercise || shown) && <button className={button} type="button" onClick={() => {
-          if (isSpeechSupported()) speakGerman(entry.de);
-          else setAudioError(true);
-        }}>Nghe tiếng Đức</button>}
-        <button className={reviews[entry.id] ? "rounded-xl bg-[var(--brand)] px-3 py-2 font-semibold text-white" : button} type="button" onClick={() => reset((index + 1) % entries.length)}>Thẻ tiếp theo</button>
+      <div role="button" tabIndex={0} aria-label="Bấm để lật thẻ" onClick={() => setFlipped(!flipped)}
+        onKeyDown={(event) => { if (event.key === " " || event.key === "Enter") { event.preventDefault(); setFlipped(!flipped); } }}
+        className="flex min-h-72 cursor-pointer flex-col items-center justify-center rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center shadow-sm">
+        <span className="mb-4 rounded-full bg-[var(--brand-soft)] px-3 py-1 text-xs font-bold uppercase tracking-wide">{flipped ? "Đáp án" : "Câu hỏi"}</span>
+        <p lang={showGerman ? "de" : "vi"} className="text-3xl font-bold">{showGerman ? entry.de : entry.vi}</p>
+        {flipped && entry.grammar && <p className="mt-3">{entry.grammar}</p>}
+        {flipped && entry.examples?.[0] && <p lang="de" className="mt-4 border-t border-[var(--border)] pt-3">{entry.examples[0].de}{entry.examples[0].vi ? " — " + entry.examples[0].vi : ""}</p>}
+        <span className="mt-6 text-sm opacity-70">Bấm vào thẻ để lật</span>
       </div>
-      {shown && <div className="mt-4 space-y-1" aria-live="polite">
-        {exercise && answer && <p>{correct ? "Khớp đáp án." : "Đối chiếu với đáp án mẫu. Cách diễn đạt tương đương có thể vẫn đúng."}</p>}
-        <p className="font-bold" lang={exercise ? "de" : "vi"}>{exercise ? entry.de : entry.vi}</p>
-        {entry.grammar && <p>{entry.grammar}</p>}
-        {entry.examples?.[0] && <p lang="de">{entry.examples[0].de}</p>}
-        <div className="mt-3 flex flex-wrap gap-2" aria-label="Lập lịch ôn">
-          {([["Again", "Quên"], ["Hard", "Khó"], ["Good", "Nhớ"], ["Easy", "Dễ"]] as [Rating, string][]).map(([rating, label]) =>
-            <button key={rating} type="button" className={button} onClick={() => rateCard(entry.id, rating)}>{label}</button>
-          )}
-        </div>
-        {reviews[entry.id] && <p role="status">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
+      <div className="flex items-center justify-center gap-3">
+        <button className={button} type="button" aria-label="Thẻ trước" onClick={() => go(index - 1)}>‹</button>
+        <span className="min-w-20 text-center font-semibold">{index + 1} / {entries.length}</span>
+        <button className={button} type="button" aria-label="Thẻ sau" onClick={() => go(index + 1)}>›</button>
+        <button className={button} type="button" onClick={listen}>Nghe</button>
+      </div>
+      {flipped && <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Lập lịch ôn">
+        {([["Again", "Quên"], ["Hard", "Khó"], ["Good", "Nhớ"], ["Easy", "Dễ"]] as [Rating, string][]).map(([rating, label]) =>
+          <button key={rating} type="button" className={button} onClick={() => { rateCard(entry.id, rating); go(index + 1); }}>{label}</button>
+        )}
       </div>}
-      {audioError && <p role="status">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
+      {reviews[entry.id] && <p role="status" className="text-center text-sm">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
+      {audioError && <p role="status" className="text-center">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
     </div>
   );
 }

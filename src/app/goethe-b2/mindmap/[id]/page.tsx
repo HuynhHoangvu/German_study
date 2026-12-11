@@ -14,7 +14,7 @@ export default async function HandoffMapPage({ params }: { params: Promise<{ id:
   const related = relatedHandoffTopics(id);
   const branches = handoff.subtopics.filter((branch) => branch.topic_id === id);
   return <div className="mx-auto max-w-6xl space-y-5 px-4 py-7">
-    <Link href="/goethe-b2" className="underline">Kho kiến thức</Link>
+    <Link href="/goethe-b2" className="underline">Flashcard</Link>
     <h1 className="text-3xl font-bold">{topic.titleVi} · <span lang="de">{topic.title}</span></h1>
     <MindMap key={topic.slug} topic={topic} />
     <details className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">
