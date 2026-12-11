@@ -2,21 +2,22 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { BookOpen, ChartColumn, GraduationCap, House, SpellCheck } from "lucide-react";
+import { BookOpen, ChartColumn, CircleHelp, GraduationCap, House, SpellCheck } from "lucide-react";
+import Tour, { openTourEvent } from "@/components/layout/Tour";
 import RandomTopicButton from "@/components/topics/RandomTopicButton";
 
 const sections = [
-  { label: "Hôm nay", icon: House, href: "/", match: [] as string[], links: [{ label: "Tổng quan", href: "/" }] },
+  { id: "home", label: "Hôm nay", icon: House, href: "/", match: [] as string[], links: [{ label: "Tổng quan", href: "/" }] },
   {
-    label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu"],
+    id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu"],
     links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }],
   },
   {
-    label: "Ngữ pháp", icon: SpellCheck, href: "/goethe-b2/bai-tap", match: ["/goethe-b2/bai-tap"],
+    id: "grammar", label: "Ngữ pháp", icon: SpellCheck, href: "/goethe-b2/bai-tap", match: ["/goethe-b2/bai-tap"],
     links: [{ label: "Bài tập ngữ pháp", href: "/goethe-b2/bai-tap" }],
   },
   {
-    label: "Luyện thi", icon: GraduationCap, href: "/goethe-b2/de-thi", match: ["/goethe-b2/de-thi", "/goethe-b2/sprachcoach", "/de-thi"],
+    id: "exam", label: "Luyện thi", icon: GraduationCap, href: "/goethe-b2/de-thi", match: ["/goethe-b2/de-thi", "/goethe-b2/sprachcoach", "/de-thi"],
     links: [
       { label: "Đề thi Goethe B2", href: "/goethe-b2/de-thi" },
       { label: "Đề thi thử cũ", href: "/de-thi" },
@@ -24,7 +25,7 @@ const sections = [
     ],
   },
   {
-    label: "Tiến độ", icon: ChartColumn, href: "/goethe-b2/lo-trinh", match: ["/goethe-b2/lo-trinh", "/dashboard", "/goethe-b2/mindmap"],
+    id: "progress", label: "Tiến độ", icon: ChartColumn, href: "/goethe-b2/lo-trinh", match: ["/goethe-b2/lo-trinh", "/dashboard", "/goethe-b2/mindmap"],
     links: [{ label: "Lộ trình và sổ lỗi", href: "/goethe-b2/lo-trinh" }, { label: "Tiến độ chủ đề", href: "/dashboard" }],
   },
 ];
@@ -47,6 +48,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
               <div key={section.label}>
                 <Link
                   href={section.href}
+                  data-tour={"nav-" + section.id}
                   className={"flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm font-semibold " + (active ? "bg-[var(--brand-soft)]" : "text-neutral-500 hover:bg-[var(--brand-soft)]")}
                 >
                   <section.icon size={18} strokeWidth={1.75} aria-hidden />
@@ -67,7 +69,13 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
             );
           })}
         </nav>
-        <div className="mt-auto"><RandomTopicButton /></div>
+        <div className="mt-auto flex flex-col gap-2">
+          <button type="button" onClick={() => window.dispatchEvent(new Event(openTourEvent))} className="flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm text-neutral-500 hover:bg-[var(--brand-soft)]">
+            <CircleHelp size={18} strokeWidth={1.75} aria-hidden />
+            Hướng dẫn
+          </button>
+          <RandomTopicButton />
+        </div>
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col pb-16 md:pb-0">
@@ -81,7 +89,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
         {sections.map((section) => {
           const active = isActive(pathname, section);
           return (
-            <Link key={section.label} href={section.href} aria-current={active ? "page" : undefined}
+            <Link key={section.label} href={section.href} data-tour={"nav-" + section.id} aria-current={active ? "page" : undefined}
               className={"flex flex-col items-center gap-0.5 py-2 text-[11px] " + (active ? "font-semibold" : "text-neutral-500")}>
               <section.icon size={22} strokeWidth={active ? 2.25 : 1.5} aria-hidden />
               {section.label}
@@ -89,6 +97,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
           );
         })}
       </nav>
+      <Tour />
     </div>
   );
 }

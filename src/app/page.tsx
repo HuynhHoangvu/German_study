@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { ArrowRight, BookOpen, ChartColumn, GraduationCap, SpellCheck } from "lucide-react";
+import { ArrowRight, CircleHelp, BookOpen, ChartColumn, GraduationCap, SpellCheck } from "lucide-react";
+import { openTourEvent } from "@/components/layout/Tour";
 import { topics, countNodes } from "@/data/topics";
 import { getOverallStats } from "@/lib/progress";
 import { day, daysUntil, useGoetheProgress } from "@/lib/goetheProgress";
@@ -72,6 +73,14 @@ export default function Home() {
           Kết quả gần nhất: {lastResult.skill} {lastResult.points}/{lastResult.total}
         </p>
       )}
+
+      <div className="mt-6 flex flex-wrap gap-4 text-sm">
+        <button type="button" onClick={() => window.dispatchEvent(new Event(openTourEvent))} className="inline-flex items-center gap-1.5 underline">
+          <CircleHelp size={16} aria-hidden />
+          Xem hướng dẫn sử dụng
+        </button>
+        <Link href="/huong-dan" className="underline">Thuật ngữ</Link>
+      </div>
 
       <section aria-label="Các mục" className="mt-8 grid gap-3 sm:grid-cols-2">
         {sections.map((section) => (

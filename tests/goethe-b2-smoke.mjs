@@ -9,6 +9,7 @@ async function run() {
   });
   try {
     const page = await browser.newPage({ viewport: { width: 390, height: 844 }, permissions: ["microphone"] });
+    await page.addInitScript(() => window.localStorage.setItem("german-study:tour:v1", "done"));
     const failures = [];
     page.on("pageerror", (error) => failures.push(error.message));
     await page.goto(base + "/nang-cap-tu");

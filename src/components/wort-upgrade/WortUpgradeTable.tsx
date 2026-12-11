@@ -79,9 +79,27 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
     [gruppen, query, useFilter, onlyMarked, highlights]
   );
 
+  useEffect(() => {
+    if (!selected) return;
+    const onKey = (event: KeyboardEvent) => event.key === "Escape" && setSelected(null);
+    const onPointer = (event: PointerEvent) => {
+      if (!(event.target as Element).closest("[data-wort-popup], td button")) setSelected(null);
+    };
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("pointerdown", onPointer);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("pointerdown", onPointer);
+    };
+  }, [selected]);
+
   const shown = filtered.reduce((sum, g) => sum + g.sections.reduce((n, s) => n + s.rows.length, 0), 0);
 
   function pick(row: WortUpgrade, column: Column) {
+    if (selected?.row === row && selected.column === column) {
+      setSelected(null);
+      return;
+    }
     setSelected({ row, column });
     speakGerman(speakable(row[column]));
   }
@@ -94,7 +112,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
         <button
           onClick={() => pick(row, column)}
           className={`w-full h-full px-3 py-2 cursor-pointer transition-colors hover:bg-[var(--brand-soft)] ${
-            active ? "bg-[var(--brand-soft)] ring-2 ring-inset ring-[#be123c]" : ""
+            active ? "bg-[var(--brand-soft)] ring-2 ring-inset ring-[var(--foreground)]" : ""
           } ${marked && !active ? "bg-yellow-200/80 dark:bg-yellow-400/25" : ""} ${className}`}
         >
           {row[column]}
@@ -110,7 +128,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
           value={query}
           onChange={(e) => setQuery(e.target.value)}
           placeholder="Tìm từ tiếng Đức hoặc nghĩa tiếng Việt…"
-          className="flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm outline-none focus:border-[#be123c]"
+          className="flex-1 rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2 text-sm outline-none focus:border-[var(--foreground)]"
         />
         <div className="flex gap-1.5">
           {(["alle", "Giao tiếp", "Viết"] as UseFilter[]).map((option) => (
@@ -119,7 +137,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
               onClick={() => setUseFilter(option)}
               className={`rounded-full px-3 py-1.5 text-sm font-medium border ${
                 useFilter === option
-                  ? "bg-[#be123c] border-[#be123c] text-white"
+                  ? "bg-[var(--foreground)] border-[var(--foreground)] text-white"
                   : "border-[var(--border)] hover:bg-[var(--brand-soft)]"
               }`}
             >
@@ -146,7 +164,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
                   setOnlyMarked(false);
                 }
               }}
-              className="rounded-full px-2.5 py-1.5 text-xs border border-[var(--border)] text-neutral-500 hover:text-[#be123c]"
+              className="rounded-full px-2.5 py-1.5 text-xs border border-[var(--border)] text-neutral-500 hover:text-[var(--foreground)]"
             >
               Xóa hết
             </button>
@@ -171,7 +189,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
               <thead>
                 <tr className="bg-neutral-100 dark:bg-neutral-900">
                   <th className="border border-neutral-700 px-3 py-2 w-[17%] font-bold">A1/A2</th>
-                  <th className="border border-neutral-700 px-3 py-2 w-[20%] font-bold text-[#be123c]">B2</th>
+                  <th className="border border-neutral-700 px-3 py-2 w-[20%] font-bold text-[var(--foreground)]">B2</th>
                   <th className="border border-neutral-700 px-3 py-2 w-[19%] font-bold">Đồng / trái nghĩa</th>
                   <th className="border border-neutral-700 px-3 py-2 font-bold">Beispielsatz (B2)</th>
                 </tr>
@@ -187,7 +205,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
       ))}
 
       {selected && (
-        <div className="fixed inset-x-2 bottom-2 sm:inset-x-auto sm:right-4 sm:bottom-4 sm:w-[400px] z-50 rounded-2xl border-2 border-[#be123c] bg-[var(--surface)] px-5 py-4 shadow-2xl">
+        <div data-wort-popup className="fixed inset-x-2 bottom-2 sm:inset-x-auto sm:right-4 sm:bottom-4 sm:w-[400px] z-50 rounded-2xl border-2 border-[var(--foreground)] bg-[var(--surface)] px-5 py-4 shadow-2xl">
           <button
             onClick={() => setSelected(null)}
             aria-label="Đóng"
@@ -199,11 +217,11 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
             {COLUMN_LABEL[selected.column]}
           </p>
           <div className="mt-1 flex items-center gap-2 pr-6">
-            <h3 className="text-lg font-bold text-[#be123c]">{selected.row[selected.column]}</h3>
+            <h3 className="text-lg font-bold text-[var(--foreground)]">{selected.row[selected.column]}</h3>
             <button
               onClick={() => speakGerman(speakable(selected.row[selected.column]))}
               aria-label="Nghe phát âm"
-              className="h-7 w-7 shrink-0 rounded-full bg-[#be123c] text-sm text-white"
+              className="h-7 w-7 shrink-0 rounded-full bg-[var(--foreground)] text-sm text-white"
             >
               🔊
             </button>
@@ -214,7 +232,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
           </p>
           <p className="mt-1 text-sm text-neutral-500">
             <span className="font-semibold text-neutral-400">A1/A2 → B2: </span>
-            {selected.row.a2} → <b className="text-[#be123c]">{selected.row.b2}</b>
+            {selected.row.a2} → <b className="text-[var(--foreground)]">{selected.row.b2}</b>
           </p>
           <p className="mt-1 text-sm text-neutral-500">
             <span className="font-semibold text-neutral-400">
@@ -236,7 +254,7 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
             onClick={() => speakGerman(selected.row.ex)}
             className="mt-3 w-full rounded-lg border border-[var(--border)] bg-[var(--brand-soft)] px-3 py-2 text-left text-sm"
           >
-            <span className="text-[10px] font-bold uppercase tracking-wide text-[#be123c]">Beispiel 🔊</span>
+            <span className="text-[10px] font-bold uppercase tracking-wide text-[var(--foreground)]">Beispiel 🔊</span>
             <span className="mt-0.5 block font-medium">{selected.row.ex}</span>
           </button>
         </div>
@@ -257,7 +275,7 @@ function SectionRows({
   return (
     <>
       <tr>
-        <td colSpan={4} className="border border-neutral-700 bg-[#be123c]/10 px-3 py-2">
+        <td colSpan={4} className="border border-neutral-700 bg-[var(--foreground)]/10 px-3 py-2">
           <span className="font-bold">
             {number}. {section.title}
           </span>
@@ -270,7 +288,7 @@ function SectionRows({
       {section.rows.map((row) => (
         <tr key={row.a2 + row.b2}>
           {cell(row, "a2", "text-center font-semibold")}
-          {cell(row, "b2", "text-center font-bold text-[#be123c]")}
+          {cell(row, "b2", "text-center font-bold text-[var(--foreground)]")}
           {cell(row, "rel", "text-center text-neutral-600 dark:text-neutral-300")}
           {cell(row, "ex", "text-left")}
         </tr>
