@@ -5,10 +5,15 @@ import { ArrowRight, Check, Layers } from "lucide-react";
 import { openTourEvent } from "@/components/layout/Tour";
 import { completeStep, useJourney } from "@/lib/journey";
 import { day, useGoetheProgress } from "@/lib/goetheProgress";
+import { useResume } from "@/lib/resume";
+import { useVocabStates } from "@/lib/vocabStatus";
 
 export default function Home() {
   const { unit, index, step } = useJourney();
   const { reviews, errors } = useGoetheProgress();
+  const resume = useResume();
+  const vocabStates = useVocabStates(resume.vocab?.slug ?? "");
+  const knownWords = Object.values(vocabStates).filter((state) => state === "known").length;
   const today = day();
   const dueCards = Object.values(reviews).filter((review) => review.due <= today).length;
   const dueErrors = Object.values(errors).filter((error) => error.due <= today && !error.fixed).length;
@@ -45,6 +50,24 @@ export default function Home() {
         <section className="mt-1">
           <h1 className="text-3xl font-bold tracking-tight">Hoàn thành</h1>
           <p className="mt-2 text-neutral-500">Bạn đã đi hết lộ trình. Vào Chủ đề để học lại.</p>
+        </section>
+      )}
+
+      {(resume.vocab || resume.flashcard) && (
+        <section className="mt-8 space-y-2" aria-label="Tiếp tục học">
+          <h2 className="text-sm font-semibold text-neutral-500">Tiếp tục đang học dở</h2>
+          {resume.vocab && (
+            <Link href={"/topics/" + resume.vocab.slug} className="block rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 hover:bg-[var(--brand-soft)]">
+              <span className="block font-semibold">{resume.vocab.title} · {resume.vocab.groupLabel}</span>
+              <span className="block text-sm text-neutral-500">Từ gần nhất: {resume.vocab.label} · đã thuộc {knownWords}/{resume.vocab.total}</span>
+            </Link>
+          )}
+          {resume.flashcard && (
+            <Link href={"/flashcard?chu-de=" + resume.flashcard.deck} className="block rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 hover:bg-[var(--brand-soft)]">
+              <span className="block font-semibold">Flashcard · {resume.flashcard.deckLabel}</span>
+              <span className="block text-sm text-neutral-500">Đang ở thẻ {resume.flashcard.index + 1}/{resume.flashcard.total}</span>
+            </Link>
+          )}
         </section>
       )}
 

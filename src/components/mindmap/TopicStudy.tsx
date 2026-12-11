@@ -9,6 +9,7 @@ import { Cards, type CardEntry } from "@/components/goethe/GoetheBank";
 import { setVocabState, useVocabStates, type VocabState } from "@/lib/vocabStatus";
 import { markNodeStudied } from "@/lib/progress";
 import { speakGerman } from "@/lib/speech";
+import { setResume, useResume } from "@/lib/resume";
 
 type Mode = "mindmap" | "list" | "cards";
 type Filter = "all" | VocabState;
@@ -38,7 +39,14 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
   const status = useVocabStates(topic.slug);
   const [filter, setFilter] = useState<Filter>("all");
   const [hideMeaning, setHideMeaning] = useState(false);
+  const resume = useResume().vocab;
+  const resumed = resume?.slug === topic.slug ? resume : undefined;
   const [openIds, setOpenIds] = useState<Set<string>>(() => new Set(topic.root.children?.[0] ? [topic.root.children[0].id] : []));
+  const [restored, setRestored] = useState(false);
+  if (resumed && !restored) {
+    setRestored(true);
+    setOpenIds((prev) => new Set(prev).add(resumed.group));
+  }
   const [selected, setSelected] = useState<VocabNode | null>(null);
 
   const all = useMemo(() => leaves(topic.root).filter((node) => node.id !== topic.root.id), [topic]);
@@ -54,14 +62,16 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
   function toggle(id: string) {
     setOpenIds((prev) => { const next = new Set(prev); if (!next.delete(id)) next.add(id); return next; });
   }
-  function open(node: VocabNode) {
+  function open(node: VocabNode, group: VocabNode) {
     setSelected(node);
+    const nextKnown = all.filter((item) => status[item.id] === "known").length;
+    setResume({ vocab: { slug: topic.slug, title: topic.title, group: group.id, groupLabel: group.label, node: node.id, label: node.label, known: nextKnown, total: all.length } });
     markNodeStudied(topic.slug, node.id);
     if (!status[node.id]) setVocabState(topic.slug, node.id, "learning");
     speakGerman(node.label);
   }
 
-  function renderNode(node: VocabNode, depth: number) {
+  function renderNode(node: VocabNode, depth: number, group: VocabNode = node) {
     if (node.children?.length) {
       const items = leaves(node);
       const shown = items.filter(visible);
@@ -78,16 +88,16 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
             </span>
             <span className="text-sm opacity-70">{done}/{items.length}</span>
           </button>
-          {isOpen && <div className="space-y-1 pb-2">{node.children.map((child) => renderNode(child, depth + 1))}</div>}
+          {isOpen && <div className="space-y-1 pb-2">{node.children.map((child) => renderNode(child, depth + 1, group))}</div>}
         </div>
       );
     }
     if (!visible(node)) return null;
     const state = status[node.id] ?? "new";
     return (
-      <button key={node.id} type="button" onClick={() => open(node)}
+      <button key={node.id} type="button" onClick={() => open(node, group)}
         className="flex min-h-11 w-full items-center gap-3 rounded-xl px-3 py-2 text-left hover:bg-[var(--brand-soft)]">
-        <span className={"h-3 w-3 shrink-0 rounded-full " + stateDot[state]} aria-label={states.find(([id]) => id === state)![1]} />
+        <span className={"h-3 w-3 shrink-0 rounded-full " + (resumed?.node === node.id ? "ring-2 ring-[var(--accent)] ring-offset-2 " : "") + stateDot[state]} aria-label={states.find(([id]) => id === state)![1]} />
         <span className="flex-1">
           <span className={"text-base font-semibold " + article(node.label)} lang="de">{node.label}</span>
           {node.meaning && !hideMeaning && <span className="block text-sm opacity-70">{node.meaning}</span>}

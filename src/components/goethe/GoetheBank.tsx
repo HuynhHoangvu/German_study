@@ -5,6 +5,7 @@ import { useState } from "react";
 import { day, rateCard, useGoetheProgress, type Rating } from "@/lib/goetheProgress";
 import type { bank } from "@/data/goethe";
 import { isSpeechSupported, speakGerman } from "@/lib/speech";
+import { setVocabState } from "@/lib/vocabStatus";
 
 type Bank = typeof bank;
 type Props = {
@@ -63,7 +64,7 @@ function LexicalList({ entries }: { entries: Entry[] }) {
 
 export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples">;
 
-export function Cards({ entries, startAt = 0 }: { entries: CardEntry[]; startAt?: number }) {
+export function Cards({ entries, startAt = 0, onPosition }: { entries: CardEntry[]; startAt?: number; onPosition?: (index: number) => void }) {
   const [index, setIndex] = useState(startAt);
   const [flipped, setFlipped] = useState(false);
   const [reverse, setReverse] = useState(false);
@@ -73,7 +74,9 @@ export function Cards({ entries, startAt = 0 }: { entries: CardEntry[]; startAt?
   if (!entry) return <p>Không có thẻ phù hợp.</p>;
 
   function go(next: number) {
-    setIndex((next + entries.length) % entries.length);
+    const target = (next + entries.length) % entries.length;
+    setIndex(target);
+    onPosition?.(target);
     setFlipped(false);
     setAudioError(false);
   }
@@ -105,7 +108,12 @@ export function Cards({ entries, startAt = 0 }: { entries: CardEntry[]; startAt?
       </div>
       {flipped && <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Lập lịch ôn">
         {([["Again", "Quên"], ["Hard", "Khó"], ["Good", "Nhớ"], ["Easy", "Dễ"]] as [Rating, string][]).map(([rating, label]) =>
-          <button key={rating} type="button" className={button} onClick={() => { rateCard(entry.id, rating); go(index + 1); }}>{label}</button>
+          <button key={rating} type="button" className={button} onClick={() => {
+            rateCard(entry.id, rating);
+            const mm = entry.id.match(/^mm:([^:]+):(.+)$/);
+            if (mm) setVocabState(mm[1], mm[2], rating === "Good" || rating === "Easy" ? "known" : "learning");
+            go(index + 1);
+          }}>{label}</button>
         )}
       </div>}
       {reviews[entry.id] && <p role="status" className="text-center text-sm">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}

@@ -3,6 +3,7 @@
 import { useState, useSyncExternalStore } from "react";
 import { Cards, type CardEntry } from "@/components/goethe/GoetheBank";
 import { day, useGoetheProgress } from "@/lib/goetheProgress";
+import { setResume, useResume } from "@/lib/resume";
 
 type Deck = { id: string; vi: string; de: string; entries: CardEntry[] };
 
@@ -14,9 +15,11 @@ export default function FlashcardStudy({ decks, initial }: { decks: Deck[]; init
   const { reviews } = useGoetheProgress();
   const last = useSyncExternalStore(noop, readLast, () => null);
   const [picked, setPicked] = useState<string | null | undefined>(
-    decks.some((deck) => deck.id === initial) ? initial : undefined,
+    decks.some((deck) => deck.id === initial) || initial === "due" ? initial : undefined,
   );
   const choice = picked === undefined ? last : picked;
+  const saved = useResume().flashcard;
+  const ready = useSyncExternalStore(noop, () => true, () => false);
   const today = day();
   const due = decks.flatMap((deck) => deck.entries).filter((entry) => reviews[entry.id]?.due <= today);
   const deck = decks.find((item) => item.id === choice);
@@ -28,8 +31,11 @@ export default function FlashcardStudy({ decks, initial }: { decks: Deck[]; init
     else window.localStorage.removeItem(LAST);
   }
 
+  if (entries && !ready) return <p className="p-4">Đang tải thẻ...</p>;
   if (entries) {
-    const start = Math.max(0, entries.findIndex((entry) => !reviews[entry.id]));
+    const firstNew = Math.max(0, entries.findIndex((entry) => !reviews[entry.id]));
+    const start = saved && saved.deck === choice && saved.index < entries.length ? saved.index : firstNew;
+    const label = deck ? deck.vi : "Thẻ đến hạn hôm nay";
     const done = entries.filter((entry) => reviews[entry.id]).length;
     return <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-3">
@@ -38,7 +44,8 @@ export default function FlashcardStudy({ decks, initial }: { decks: Deck[]; init
       </div>
       {entries.length === 0
         ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Chưa có thẻ đến hạn. Chọn một bộ thẻ khác để học thẻ mới.</p>
-        : <Cards key={choice} entries={entries} startAt={start} />}
+        : <Cards key={choice} entries={entries} startAt={start}
+          onPosition={(index) => setResume({ flashcard: { deck: choice!, deckLabel: label, index, total: entries.length } })} />}
     </div>;
   }
 
