@@ -11,16 +11,16 @@ export default function GoethePage() {
   const { counts } = bank;
   return (
     <div className="mx-auto max-w-6xl space-y-8 px-4 py-8 sm:px-6 sm:py-12">
-      <header className="rounded-3xl bg-[#24205a] p-6 text-white sm:p-10">
-        <p className="font-medium text-indigo-200">Deutsch Mindmap</p>
+      <header className="rounded-3xl bg-[var(--brand)] p-6 text-white sm:p-10">
+        <p className="font-medium text-white/70">Deutsch Mindmap</p>
         <h1 className="mt-2 text-4xl font-bold tracking-tight sm:text-5xl">Kho học Goethe B2</h1>
-        <p className="mt-3 max-w-xl text-indigo-100">Chọn một chủ đề, ôn từ theo ngữ cảnh rồi dùng sơ đồ lập luận để chuẩn bị bài Nói và Viết.</p>
+        <p className="mt-3 max-w-xl text-white/70">Chọn một chủ đề, ôn từ theo ngữ cảnh rồi dùng sơ đồ lập luận để chuẩn bị bài Nói và Viết.</p>
         <div className="mt-6 flex flex-wrap gap-3">
-          <Link href="/goethe-b2/lo-trinh" className="rounded-xl border border-indigo-300 px-4 py-2">Lộ trình và sổ lỗi</Link>
-          <Link href="/goethe-b2/de-thi" className="rounded-xl bg-white px-4 py-2 font-semibold text-indigo-950">Luyện đề 4 kỹ năng</Link>
-          <Link href="/goethe-b2/bai-tap" className="rounded-xl border border-indigo-300 px-4 py-2">Ngữ pháp và bài tập</Link>
-          <a href="/goethe-b2/du-lieu/goethe-b2.json" className="rounded-xl border border-indigo-300 px-4 py-2">Tải dữ liệu JSON</a>
-          <a href="/goethe-b2/du-lieu/flashcards.tsv" className="rounded-xl border border-indigo-300 px-4 py-2">Tải thẻ Anki (TSV)</a>
+          <Link href="/goethe-b2/lo-trinh" className="rounded-xl border border-white/30 px-4 py-2">Lộ trình và sổ lỗi</Link>
+          <Link href="/goethe-b2/de-thi" className="rounded-xl bg-white px-4 py-2 font-semibold text-[var(--foreground)]">Luyện đề 4 kỹ năng</Link>
+          <Link href="/goethe-b2/bai-tap" className="rounded-xl border border-white/30 px-4 py-2">Ngữ pháp và bài tập</Link>
+          <a href="/goethe-b2/du-lieu/goethe-b2.json" className="rounded-xl border border-white/30 px-4 py-2">Tải dữ liệu JSON</a>
+          <a href="/goethe-b2/du-lieu/flashcards.tsv" className="rounded-xl border border-white/30 px-4 py-2">Tải thẻ Anki (TSV)</a>
         </div>
       </header>
       <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">

@@ -119,14 +119,8 @@ export default function MasterDashboard({ plans, topics, placementResources }: {
   while (activity[day(first - streak)] > 0) streak++;
 
   return <div className="space-y-6">
-    <header className="rounded-3xl bg-[#17365d] p-6 text-white sm:p-9">
-      <p className="font-medium text-blue-200">Deutsch Lernsystem</p>
-      <h1 className="mt-2 text-3xl font-bold sm:text-5xl">GOETHE B2 MASTER</h1>
-      <div className="mt-5 flex flex-wrap gap-3">
-        <Link className="rounded-lg bg-white px-4 py-2 font-semibold text-[#17365d]" href="/goethe-b2">Kho kiến thức</Link>
-        <Link className="rounded-lg border border-blue-200 px-4 py-2" href="/goethe-b2/de-thi">Đề luyện B2</Link>
-        <Link className="rounded-lg border border-blue-200 px-4 py-2" href="/goethe-b2/sprachcoach">Sprachcoach</Link>
-      </div>
+    <header>
+      <h1 className="text-3xl font-bold tracking-tight">Lộ trình</h1>
     </header>
     <dl className="grid grid-cols-2 gap-3 sm:grid-cols-4">
       {[

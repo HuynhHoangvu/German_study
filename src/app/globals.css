@@ -7,6 +7,14 @@
   --brand-soft: #f0f0f0;
   --surface: #ffffff;
   --border: #e4e4e7;
+  --accent: #2563eb;
+  --accent-soft: #e8f0fe;
+  --ok: #15803d;
+  --ok-soft: #e7f6ec;
+  --bad: #b91c1c;
+  --bad-soft: #fdecec;
+  --warn: #b45309;
+  --warn-soft: #fef3dc;
 }
 
 @theme inline {
@@ -24,6 +32,14 @@
     --brand-soft: #1c1c1f;
     --surface: #141414;
     --border: #27272a;
+    --accent: #6ea8fe;
+    --accent-soft: #16233f;
+    --ok: #4ade80;
+    --ok-soft: #10261a;
+    --bad: #f87171;
+    --bad-soft: #2d1414;
+    --warn: #fbbf24;
+    --warn-soft: #2b2110;
   }
 }
 
@@ -36,3 +52,43 @@ body {
 .react-flow__attribution {
   display: none;
 }
+
+button[aria-pressed="true"] {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+button.flag[aria-pressed="true"] {
+  background: var(--warn-soft);
+  border-color: var(--warn);
+  color: var(--warn);
+}
+
+.opt {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  min-height: 44px;
+  margin-bottom: 0.4rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  cursor: pointer;
+}
+.opt:hover { background: var(--brand-soft); }
+.opt:has(input:checked) { background: var(--accent-soft); border-color: var(--accent); }
+.opt.ok { background: var(--ok-soft); border-color: var(--ok); }
+.opt.bad { background: var(--bad-soft); border-color: var(--bad); }
+
+.q {
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border);
+  border-left-width: 4px;
+  border-radius: 0.75rem;
+}
+.q.done { border-left-color: var(--accent); }
+.q.flagged { border-left-color: var(--warn); background: var(--warn-soft); }
+
+.res-ok { background: var(--ok-soft); color: var(--ok); }
+.res-bad { background: var(--bad-soft); color: var(--bad); }

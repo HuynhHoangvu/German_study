@@ -1,8 +1,29 @@
 "use client";
 
 import Link from "next/link";
-import { Check } from "lucide-react";
+import { Check, Download, Upload } from "lucide-react";
 import { focusUnit, resetJourney, useJourney } from "@/lib/journey";
+
+const backupKeys = ["german-study:journey:v1", "deutsch-mindmap:goethe-b2:v1", "german-mindmap-progress", "german-mock-exam-results", "wort-upgrade-highlights"];
+
+function exportProgress() {
+  const data = Object.fromEntries(backupKeys.flatMap((key) => { const value = localStorage.getItem(key); return value === null ? [] : [[key, value]]; }));
+  const link = document.createElement("a");
+  link.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: "application/json" }));
+  link.download = "german-study-backup.json";
+  link.click();
+  URL.revokeObjectURL(link.href);
+}
+
+async function importProgress(file: File) {
+  try {
+    const data = JSON.parse(await file.text()) as Record<string, string>;
+    for (const key of backupKeys) if (typeof data[key] === "string") localStorage.setItem(key, data[key]);
+    location.reload();
+  } catch {
+    alert("File sao lưu không hợp lệ.");
+  }
+}
 
 export default function JourneyPage() {
   const { units, unit: current, doneCount } = useJourney();
@@ -29,7 +50,11 @@ export default function JourneyPage() {
           );
         })}
       </ol>
-      <button type="button" onClick={resetJourney} className="mt-6 text-sm text-neutral-500 underline">Bắt đầu lại từ đầu</button>
+      <div className="mt-6 flex flex-wrap items-center gap-5 text-sm">
+        <button type="button" onClick={exportProgress} className="inline-flex items-center gap-1.5 underline"><Download size={15} aria-hidden />Sao lưu tiến độ</button>
+        <label className="inline-flex cursor-pointer items-center gap-1.5 underline"><Upload size={15} aria-hidden />Khôi phục<input type="file" accept="application/json" className="sr-only" onChange={(event) => event.target.files?.[0] && importProgress(event.target.files[0])} /></label>
+        <button type="button" onClick={resetJourney} className="text-neutral-500 underline">Bắt đầu lại từ đầu</button>
+      </div>
     </div>
   );
 }

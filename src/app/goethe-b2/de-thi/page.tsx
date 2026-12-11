@@ -7,8 +7,8 @@ export default function ExamBankPage() {
   return <div className="mx-auto max-w-5xl space-y-6 px-4 py-8 sm:px-6 sm:py-12">
     <header>
       <Link className="underline" href="/goethe-b2/lo-trinh">Lộ trình</Link>
-      <h1 className="mt-4 text-3xl font-bold sm:text-4xl">Ngân hàng đề mô phỏng Goethe B2</h1>
-      <p className="mt-2">Đề tự biên soạn theo dạng Goethe B2 Erwachsene. Mỗi bộ có Đọc, Nghe, Viết và Nói.</p>
+      <h1 className="mt-4 text-3xl font-bold sm:text-4xl">Đề thi</h1>
+      <p className="mt-2 text-neutral-500">Mỗi đề có đủ Đọc, Nghe, Viết, Nói.</p>
     </header>
     <ul className="grid gap-4 sm:grid-cols-2">
       {bank.exams.map((paper) => <li key={paper.id} className="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5">

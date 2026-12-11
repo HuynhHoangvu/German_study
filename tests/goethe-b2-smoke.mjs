@@ -15,7 +15,7 @@ async function run() {
     await page.goto(base + "/nang-cap-tu");
     await page.getByText("566 cặp từ", { exact: false }).first().waitFor();
     await page.goto(base + "/goethe-b2/lo-trinh");
-    await page.getByRole("heading", { name: "GOETHE B2 MASTER" }).waitFor();
+    await page.getByRole("heading", { name: "Lộ trình", exact: true }).waitFor();
     await page.getByLabel("Thời gian ôn").selectOption("7");
     await page.getByLabel("Phút mỗi ngày").selectOption("90");
     await page.getByRole("button", { name: "Lưu lộ trình", exact: true }).click();
@@ -33,7 +33,7 @@ async function run() {
     await error.getByRole("button", { name: "Đã sửa · ôn sau 7 ngày" }).click();
     assert.equal(await error.count(), 0);
 
-    await page.getByRole("link", { name: "Kho kiến thức", exact: true }).click();
+    await page.goto(base + "/goethe-b2");
     await page.getByRole("heading", { name: "Kho học Goethe B2" }).waitFor();
     assert.equal(await page.locator("#goethe-topic option").count(), 26);
     await page.locator("#goethe-topic").selectOption("wissenschaft");

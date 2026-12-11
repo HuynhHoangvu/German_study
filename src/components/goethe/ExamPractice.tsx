@@ -193,23 +193,24 @@ function ObjectiveModule({ parts, skill, examId, strict, active }: {
         <summary className="cursor-pointer font-semibold">Bản chép lời</summary>
         <div lang="de" className="mt-2 space-y-3">{review?.scripts[partIndex]?.map((passage) => <p key={passage} className="whitespace-pre-line">{passage}</p>)}</div>
       </details>}
-      <div lang="de" className="space-y-5">
+      <div lang="de" className="space-y-4">
         {part.questions.map((question, index) => {
           const questionId = answerKeyId(question, partIndex, index);
           const options = question.options ?? part.labels;
           const answerKey = review?.answers[partIndex]?.[index];
           const flagged = attempt.flags?.includes(questionId) ?? false;
-          return <fieldset key={questionId} className="border-t border-[var(--border)] pt-3">
+          const chosen = answers[questionId];
+          return <fieldset key={questionId} className={"q " + (flagged ? "flagged" : chosen !== undefined ? "done" : "")}>
             <legend className="pr-2 font-semibold">{ordered + index + 1}. {question.prompt}</legend>
-            {options.map((option, offset) => <label key={option} className="mb-1 flex items-start gap-2 rounded-lg p-1 hover:bg-[var(--brand-soft)]">
+            {options.map((option, offset) => <label key={option} className={"opt " + (answerKey && submitted ? (offset === answerKey.answer ? "ok" : chosen === optionValue(question, offset) ? "bad" : "") : "")}>
               <input className="mt-1" type="radio" name={group + questionId} checked={answers[questionId] === optionValue(question, offset)} disabled={locked}
                 onChange={() => saveAttempt(id, (previous) => ({ ...previous, answers: { ...previous.answers, [questionId]: optionValue(question, offset) } }))} />
               <span>{option}</span>
             </label>)}
-            {!locked && <button className={button} type="button" aria-pressed={flagged} lang="vi" onClick={() => saveAttempt(id, (previous) => ({
+            {!locked && <button className={button + " flag"} type="button" aria-pressed={flagged} lang="vi" onClick={() => saveAttempt(id, (previous) => ({
               ...previous, flags: flagged ? previous.flags?.filter((flag) => flag !== questionId) : [...previous.flags ?? [], questionId],
             }))}>{flagged ? "Bỏ đánh dấu" : "Đánh dấu xem lại"}</button>}
-            {submitted && answerKey && <p className="mt-2 rounded-lg bg-[var(--brand-soft)] p-2">{answers[questionId] === optionValue(question, answerKey.answer) ? "Richtig" : "Lösung"} · {options[answerKey.answer]}. {answerKey.evidence}</p>}
+            {submitted && answerKey && <p className={"mt-2 rounded-lg p-2 " + (answers[questionId] === optionValue(question, answerKey.answer) ? "res-ok" : "res-bad")}>{answers[questionId] === optionValue(question, answerKey.answer) ? "Richtig" : "Lösung"} · {options[answerKey.answer]}. {answerKey.evidence}</p>}
             {!strict && !submitted && <details className="mt-2" onToggle={(event) => {
               if (event.currentTarget.open && !review) void getReview();
             }}><summary lang="vi" className="cursor-pointer">Giải thích</summary>

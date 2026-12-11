@@ -10,8 +10,8 @@ import RandomTopicButton from "@/components/topics/RandomTopicButton";
 const sections = [
   { id: "home", label: "Hôm nay", icon: House, href: "/", match: ["/hanh-trinh"], links: [{ label: "Việc hôm nay", href: "/" }, { label: "Đổi chủ đề", href: "/hanh-trinh" }] },
   {
-    id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu"],
-    links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }],
+    id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu", "=/goethe-b2"],
+    links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }, { label: "Kho từ Goethe B2", href: "/goethe-b2" }],
   },
   {
     id: "grammar", label: "Ngữ pháp", icon: SpellCheck, href: "/goethe-b2/bai-tap", match: ["/goethe-b2/bai-tap"],
@@ -33,7 +33,7 @@ const sections = [
 
 function isActive(pathname: string, section: (typeof sections)[number]) {
   if (section.href === "/" && pathname === "/") return true;
-  return section.match.some((prefix) => pathname === prefix || pathname.startsWith(prefix + "/"));
+  return section.match.some((prefix) => prefix.startsWith("=") ? pathname === prefix.slice(1) : pathname === prefix || pathname.startsWith(prefix + "/"));
 }
 
 export default function AppShell({ children }: { children: React.ReactNode }) {
