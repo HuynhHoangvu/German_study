@@ -118,6 +118,16 @@ import file116 from "./wohnen-adjektive-lexicon.json";
 import file117 from "./wohnen-collocations.json";
 import file118 from "./wohnen-lexicon.json";
 import file119 from "./wohnen-verben-lexicon.json";
+import file120 from "./wortliste-b1-001.json";
+import file121 from "./wortliste-b1-002.json";
+import file122 from "./wortliste-b1-003.json";
+import file123 from "./wortliste-b1-004.json";
+import file124 from "./wortliste-b1-005.json";
+import file125 from "./wortliste-b1-006.json";
+import file126 from "./wortliste-b1-007.json";
+import file127 from "./wortliste-b1-008.json";
+import file128 from "./wortliste-b1-009.json";
+import file129 from "./wortliste-b1-010.json";
 
 export type ExpansionRow = Record<string, string | null | undefined>;
 
@@ -236,6 +246,16 @@ export const expansionEntries: ExpansionRow[] = [
   ...(file117 as ExpansionRow[]),
   ...(file118 as ExpansionRow[]),
   ...(file119 as ExpansionRow[]),
+  ...(file120 as ExpansionRow[]),
+  ...(file121 as ExpansionRow[]),
+  ...(file122 as ExpansionRow[]),
+  ...(file123 as ExpansionRow[]),
+  ...(file124 as ExpansionRow[]),
+  ...(file125 as ExpansionRow[]),
+  ...(file126 as ExpansionRow[]),
+  ...(file127 as ExpansionRow[]),
+  ...(file128 as ExpansionRow[]),
+  ...(file129 as ExpansionRow[]),
 ];
 
 export const expansionRedemittel: ExpansionRow[] = [

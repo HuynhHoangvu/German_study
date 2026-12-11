@@ -117,5 +117,12 @@
     "url": "https://www.goethe.de/prj/mwd/de/idl/mes.html",
     "checked_on": "2026-12-11",
     "use_vi": "Đa ngữ trong gia đình. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-b1-wortliste",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf",
+    "checked_on": "2026-12-11",
+    "use_vi": "Danh sách từ vựng Goethe-Zertifikat B1. Đối chiếu với bản PDF lưu trong dự án."
   }
 ]
