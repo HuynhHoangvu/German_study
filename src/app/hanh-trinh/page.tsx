@@ -4,7 +4,7 @@ import Link from "next/link";
 import { Check, Download, Upload } from "lucide-react";
 import { focusUnit, resetJourney, useJourney } from "@/lib/journey";
 
-const backupKeys = ["german-study:journey:v1", "deutsch-mindmap:goethe-b2:v1", "german-mindmap-progress", "german-mock-exam-results", "wort-upgrade-highlights", "german-study:vocab-status:v1", "german-study:resume:v1", "german-study:flashcard-last:v1"];
+const backupKeys = ["german-study:journey:v1", "deutsch-mindmap:goethe-b2:v1", "german-mindmap-progress", "german-mock-exam-results", "wort-upgrade-highlights", "german-study:vocab-status:v1", "german-study:resume:v1", "german-study:flashcard-last:v1", "german-study:grammar:v1", "german-study:mindmap-open:v1"];
 
 function exportProgress() {
   const data = Object.fromEntries(backupKeys.flatMap((key) => { const value = localStorage.getItem(key); return value === null ? [] : [[key, value]]; }));

@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { day, rateCard, useGoetheProgress, type Rating } from "@/lib/goetheProgress";
+import { day, rateCard, trackWordMistake, useGoetheProgress, type Rating } from "@/lib/goetheProgress";
 import type { bank } from "@/data/goethe";
 import { isSpeechSupported, speakGerman } from "@/lib/speech";
 
@@ -109,6 +109,7 @@ export function Cards({ entries, startAt = 0, onPosition }: { entries: CardEntry
         {([["Again", "Quên"], ["Hard", "Khó"], ["Good", "Nhớ"], ["Easy", "Dễ"]] as [Rating, string][]).map(([rating, label]) =>
           <button key={rating} type="button" className={button} onClick={() => {
             rateCard(entry.id, rating);
+            trackWordMistake(entry.id, entry, rating === "Good" || rating === "Easy");
             go(index + 1);
           }}>{label}</button>
         )}

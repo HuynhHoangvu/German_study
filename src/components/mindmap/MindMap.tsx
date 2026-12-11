@@ -63,6 +63,28 @@ export default function MindMap({ topic }: { topic: Topic }) {
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => getDefaultCollapsed(topic.root));
+  const restored = useRef(false);
+  const openKey = "german-study:mindmap-open:v1";
+
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => {
+      try {
+        const saved = JSON.parse(window.localStorage.getItem(openKey) ?? "{}")[topic.slug];
+        if (Array.isArray(saved)) setCollapsedIds(new Set(saved as string[]));
+      } catch {}
+      restored.current = true;
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [topic.slug]);
+
+  useEffect(() => {
+    if (!restored.current) return;
+    try {
+      const all = JSON.parse(window.localStorage.getItem(openKey) ?? "{}");
+      all[topic.slug] = [...collapsedIds];
+      window.localStorage.setItem(openKey, JSON.stringify(all));
+    } catch {}
+  }, [collapsedIds, topic.slug]);
 
   useEffect(() => {
     const timer = setTimeout(() => {

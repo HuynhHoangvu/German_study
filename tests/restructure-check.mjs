@@ -1,0 +1,48 @@
+import assert from "node:assert/strict";
+import { chromium } from "playwright";
+
+const base = process.env.GOETHE_BASE_URL ?? "http://localhost:3100";
+const browser = await chromium.launch({ executablePath: process.env.GOETHE_BROWSER });
+const errors = [];
+const context = await browser.newContext({ viewport: { width: 390, height: 800 } });
+await context.addInitScript(() => {
+  localStorage.setItem("german-study:tour:v1", "done");
+  if (!localStorage.getItem("seeded")) {
+    localStorage.setItem("seeded", "1");
+    localStorage.setItem("german-study:vocab-status:v1", JSON.stringify({ gesundheit: { "bewegungsmangel": "known" } }));
+  }
+});
+const page = await context.newPage();
+page.on("pageerror", (error) => errors.push(error.message));
+page.on("console", (message) => message.type() === "error" && errors.push(message.text()));
+
+try {
+  await page.goto(base + "/topics/gesundheit");
+  await page.getByRole("button", { name: /Schlechte Gewohnheiten/ }).first().waitFor();
+  const reviews = await page.evaluate(() => JSON.parse(localStorage.getItem("deutsch-mindmap:goethe-b2:v1") ?? "{}").reviews ?? {});
+  assert.ok(Object.keys(reviews).some((id) => id.startsWith("gesundheit:")), "migration của trạng thái từ cũ phải tạo lịch ôn");
+
+  await page.getByRole("button", { name: /Học riêng nhóm này/ }).first().click();
+  await page.getByRole("button", { name: "Bấm để lật thẻ" }).click();
+  await page.getByRole("button", { name: "Quên", exact: true }).click();
+  const errorNotebook = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("deutsch-mindmap:goethe-b2:v1")).errors));
+  assert.ok(errorNotebook.some((id) => id.startsWith("vocab:gesundheit:")), "chấm Quên phải vào sổ lỗi");
+
+  await page.goto(base + "/goethe-b2/bai-tap?topic=umwelt");
+  await page.getByRole("button", { name: "Câu tiếp theo" }).click();
+  await page.reload();
+  assert.match(await page.getByText(/^Câu \d+\/\d+$/).innerText(), /^Câu 2\//, "vị trí bài tập phải được nhớ sau khi tải lại");
+
+  await page.setViewportSize({ width: 1280, height: 800 });
+  await page.goto(base + "/topics/gesundheit");
+  await page.getByRole("button", { name: "Mindmap", exact: true }).click();
+  await page.getByRole("button", { name: "Mở rộng tất cả" }).click();
+  await page.reload();
+  await page.getByRole("button", { name: "Mindmap", exact: true }).click();
+  await page.getByRole("button", { name: "Thu gọn tất cả" }).waitFor();
+
+  assert.deepEqual(errors, [], "không được có lỗi console");
+  console.log("PASS · migration, sổ lỗi từ vựng, nhớ vị trí bài tập, nhớ trạng thái mở nhánh mindmap.");
+} finally {
+  await browser.close();
+}

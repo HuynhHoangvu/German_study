@@ -184,6 +184,23 @@ export function reviewError(id: string, fixed: boolean) {
   });
 }
 
+export function trackWordMistake(id: string, word: { de: string; vi: string }, remembered: boolean) {
+  const errorId = "vocab:" + id;
+  if (remembered) {
+    if (snapshot().errors[errorId]) reviewError(errorId, true);
+    return;
+  }
+  update((progress) => ({
+    ...progress, errors: {
+      ...progress.errors,
+      [errorId]: {
+        id: errorId, kind: "Từ vựng", prompt: word.vi, solution: word.de, explanation: "Thẻ Flashcard bạn chấm Quên hoặc Khó.",
+        count: (progress.errors[errorId]?.count ?? 0) + 1, due: day(), fixed: false,
+      },
+    },
+  }));
+}
+
 export function saveAttempt(id: string, change: (previous: Attempt) => Attempt) {
   update((progress) => ({
     ...progress, attempts: {
