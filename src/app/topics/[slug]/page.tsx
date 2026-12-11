@@ -1,8 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getTopic, topics, countNodes } from "@/data/topics";
-import MindMap from "@/components/MindMap";
-import VisitTracker from "@/components/VisitTracker";
+import MindMap from "@/components/mindmap/MindMap";
+import VisitTracker from "@/components/topics/VisitTracker";
 import { createElement } from "react";
 import { getTopicIcon } from "@/lib/icons";
 

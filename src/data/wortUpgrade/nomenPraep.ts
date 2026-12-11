@@ -1,9 +1,5 @@
 import { section } from "./section";
 
-/**
- * Nouns with a fixed preposition. Column 1 is the simple A1/A2 way to say
- * it (usually a verb), column 2 the B2 noun phrase with its case.
- */
 export const nomenPraepSections = [
   section("auf + Akkusativ", "danh từ + auf", "Giao tiếp & Viết", [
     ["hoffen auf", "die Hoffnung auf + Akk.", "niềm hy vọng vào", "↔ die Verzweiflung", "Die Hoffnung auf eine schnelle Lösung ist gering."],

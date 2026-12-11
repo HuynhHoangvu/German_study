@@ -4,7 +4,6 @@ import { useEffect, useMemo, useState } from "react";
 import { WortGruppe, WortSection, WortUpgrade } from "@/data/wortUpgrade";
 import { speakGerman } from "@/lib/speech";
 
-/** Drops the ≈ / ↔ markers and "(…)" hints so only the German word is read aloud. */
 function speakable(text: string) {
   return text.replace(/^[≈↔]\s*/, "").replace(/\s*\([^)]*\)/g, "").replace(/\s*\/\s*/g, ", ");
 }

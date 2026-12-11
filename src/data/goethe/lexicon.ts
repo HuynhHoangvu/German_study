@@ -1,4 +1,3 @@
-// Curated entries supplement the vocabulary imported from the original mindmaps.
 export const lexicalRows = [
   ["umwelt", "verb", "einsparen", "tiết kiệm, cắt giảm", "Durch eine bessere Dämmung lassen sich Heizkosten einsparen."],
   ["umwelt", "nounPhrase", "der sparsame Umgang mit Wasser", "việc sử dụng nước tiết kiệm", "Der sparsame Umgang mit Wasser wird im Sommer besonders wichtig."],

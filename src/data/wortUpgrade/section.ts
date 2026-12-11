@@ -1,6 +1,5 @@
-import type { WortRow, WortSection } from "../wortUpgrade";
+import type { WortRow, WortSection } from "./index";
 
-/** Turns compact [a2, b2, vi, rel, ex] rows into a section. */
 export function section(
   title: string,
   titleVi: string,

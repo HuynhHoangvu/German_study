@@ -1,8 +1,3 @@
-/**
- * Strips the notation we show on screen but don't want read aloud:
- * a leading list number ("1. achten auf") and the case marker that
- * follows a preposition ("achten auf + Akk." → "achten auf").
- */
 export function cleanForSpeech(text: string) {
   return text
     .replace(/^\s*\d+\.\s*/, "")

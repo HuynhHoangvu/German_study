@@ -6,10 +6,6 @@ import { ChevronRight, ChevronDown } from "lucide-react";
 import { FlowNodeData } from "@/lib/layout";
 import { getBranchIcon } from "@/lib/icons";
 
-/**
- * In the radial layout an edge can arrive from any direction, so every node
- * offers a handle on all four sides; the layout picks the matching one.
- */
 function RadialHandles({ color }: { color: string }) {
   const sides = [
     ["top", Position.Top],
@@ -51,7 +47,6 @@ export default function VocabNodeComponent({ data, selected }: NodeProps<FlowNod
 
   const text = vocab.label;
 
-  // Radial root: the big circle in the middle of the poster-style mindmap.
   if (circle) {
     return (
       <div

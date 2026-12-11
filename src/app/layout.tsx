@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import Link from "next/link";
-import RandomTopicButton from "@/components/RandomTopicButton";
+import RandomTopicButton from "@/components/topics/RandomTopicButton";
 import "./globals.css";
 
 const geistSans = Geist({

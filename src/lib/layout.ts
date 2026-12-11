@@ -33,18 +33,10 @@ export type FlowNodeData = {
   childCount: number;
   collapsed: boolean;
   onToggleCollapse?: () => void;
-  /** True when the node is drawn in the radial (circular) layout. */
   radial?: boolean;
-  /** The radial root is drawn as a big circle in the centre. */
   circle?: boolean;
 };
 
-/**
- * Nodes with children, at this depth or deeper, that should start
- * collapsed by default — keeps the root and top-level branches visible
- * (the classic mindmap fan-out) while hiding deeper detail (Trend-Themen
- * sub-branches, Wortschatz-nach-Wortart groups, etc.) until expanded.
- */
 const DEFAULT_COLLAPSE_MIN_DEPTH = 2;
 
 export function getDefaultCollapsed(root: VocabNode): Set<string> {
@@ -59,7 +51,6 @@ export function getDefaultCollapsed(root: VocabNode): Set<string> {
   return ids;
 }
 
-/** All node ids in the tree that have children (i.e. can be collapsed). */
 export function getAllCollapsibleIds(root: VocabNode): Set<string> {
   const ids = new Set<string>();
   function walk(vocab: VocabNode) {
@@ -72,7 +63,6 @@ export function getAllCollapsibleIds(root: VocabNode): Set<string> {
 
 const RADIAL_ROOT_SIZE = { width: 240, height: 240 };
 
-/** Minimum arc length (px) reserved for each leaf on the outer ring. */
 const RADIAL_MIN_ARC = 215;
 
 function radialSizeForDepth(depth: number) {
@@ -90,7 +80,6 @@ const OPPOSITE_SIDE: Record<RadialSide, RadialSide> = {
   right: "left",
 };
 
-/** Which side of a node faces the given direction. */
 function sideForDirection(dx: number, dy: number): RadialSide {
   if (Math.abs(dx) >= Math.abs(dy)) return dx >= 0 ? "right" : "left";
   return dy >= 0 ? "bottom" : "top";
@@ -105,16 +94,9 @@ type RadialTreeNode = {
   collapsed: boolean;
   hasChildren: boolean;
   children: RadialTreeNode[];
-  /** Number of visible leaves below this node — drives its angular share. */
   leafCount: number;
 };
 
-/**
- * Radial mind-map layout, matching the classic "preposition in a circle,
- * verbs radiating outwards" poster style: the root sits in the centre as a
- * circle, and every branch gets an angular sector sized by how many leaves
- * it contains, so the outer ring is evenly spaced.
- */
 export function buildRadialFlow(
   root: VocabNode,
   color: string,
@@ -156,7 +138,6 @@ export function buildRadialFlow(
 
   const nodes: Node<FlowNodeData>[] = [];
   const edges: Edge[] = [];
-  /** Centre point of each laid-out node, used to aim the connecting arrows. */
   const centers = new Map<string, { x: number; y: number }>();
 
   function place(node: RadialTreeNode, startAngle: number, endAngle: number) {
@@ -185,8 +166,6 @@ export function buildRadialFlow(
       type: "vocab",
       width: size.width,
       height: size.height,
-      // The centre node must stay a perfect circle, so its size is fixed
-      // on the wrapper instead of being derived from the label length.
       ...(node.depth === 0 ? { style: { width: size.width, height: size.height } } : {}),
     });
 
@@ -207,7 +186,6 @@ export function buildRadialFlow(
       });
     }
 
-    // Split this node's angular sector among its children, proportionally.
     let cursor = startAngle;
     for (const child of node.children) {
       const share = ((endAngle - startAngle) * child.leafCount) / node.leafCount;
@@ -216,22 +194,12 @@ export function buildRadialFlow(
     }
   }
 
-  // Start at the top of the circle so the first branch sits at 12 o'clock.
   const start = -Math.PI / 2;
   place(tree, start, start + 2 * Math.PI);
 
   return { nodes, edges };
 }
 
-/**
- * Classic horizontal mind-map layout: root centered vertically on the far
- * left, branches fanning out to the right stacked vertically, each
- * branch's own children fanning further right — matching a traditional
- * hand-drawn mindmap (root -> branch -> leaf, left to right).
- *
- * Nodes listed in `collapsedIds` are rendered but their children are not
- * walked/laid out, so deep sub-trees can be hidden until expanded.
- */
 export function buildFlow(
   root: VocabNode,
   color: string,
@@ -299,9 +267,6 @@ export function buildFlow(
 
   dagre.layout(g);
 
-  // Vertically center the root between the vertical extent of its
-  // direct branches (dagre otherwise biases it toward the median rank,
-  // which can look lopsided when branches have very different sizes).
   const branchYs = (root.children ?? []).map((c) => g.node(c.id).y);
   if (branchYs.length > 0) {
     const centeredY = (Math.min(...branchYs) + Math.max(...branchYs)) / 2;

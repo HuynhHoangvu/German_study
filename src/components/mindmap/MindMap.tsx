@@ -20,8 +20,8 @@ import {
   getDefaultCollapsed,
   getAllCollapsibleIds,
 } from "@/lib/layout";
-import VocabNodeComponent from "@/components/VocabNode";
-import NodeDetailPanel from "@/components/NodeDetailPanel";
+import VocabNodeComponent from "@/components/mindmap/VocabNode";
+import NodeDetailPanel from "@/components/mindmap/NodeDetailPanel";
 import { markNodeStudied } from "@/lib/progress";
 import { speakGerman } from "@/lib/speech";
 
@@ -64,9 +64,6 @@ export default function MindMap({ topic }: { topic: Topic }) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => getDefaultCollapsed(topic.root));
 
-  // React Flow's initial `fitView` runs before the nodes have been measured,
-  // which leaves the wide radial maps overflowing the frame — refit once the
-  // first render has settled.
   useEffect(() => {
     const timer = setTimeout(() => {
       reactFlowInstance.current?.fitView({ padding: 0.12, duration: 300 });

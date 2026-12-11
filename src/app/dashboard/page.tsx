@@ -5,8 +5,8 @@ import Link from "next/link";
 import { BookOpen, Headphones, PenLine, Mic } from "lucide-react";
 import { topics, countNodes } from "@/data/topics";
 import { getTopicIcon } from "@/lib/icons";
-import RandomTopicButton from "@/components/RandomTopicButton";
-import SuggestionCard from "@/components/SuggestionCard";
+import RandomTopicButton from "@/components/topics/RandomTopicButton";
+import SuggestionCard from "@/components/topics/SuggestionCard";
 import {
   getAllTopicsProgress,
   getOverallStats,

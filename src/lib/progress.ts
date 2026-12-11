@@ -4,7 +4,6 @@ const STORAGE_KEY = "german-mindmap-progress";
 
 type ProgressStore = {
   [topicSlug: string]: {
-    /** Ids of the vocabulary nodes the learner has opened. */
     visitedNodes?: string[];
     lastVisitedAt?: number;
   };
@@ -25,7 +24,6 @@ function writeStore(store: ProgressStore) {
   window.localStorage.setItem(STORAGE_KEY, JSON.stringify(store));
 }
 
-/** Records that the learner has opened (studied) one vocabulary node. */
 export function markNodeStudied(topicSlug: string, nodeId: string) {
   const store = readStore();
   const entry = store[topicSlug] ?? {};

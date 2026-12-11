@@ -1,5 +1,5 @@
 import { themaTopics, grammatikTopics, praepositionTopics, countNodes } from "@/data/topics";
-import TopicCard from "@/components/TopicCard";
+import TopicCard from "@/components/topics/TopicCard";
 import Link from "next/link";
 
 export default function Home() {

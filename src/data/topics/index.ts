@@ -98,7 +98,6 @@ export const topics: Topic[] = [
   praepAus,
 ];
 
-/** Topics grouped for the home page: vocabulary themes, grammar, preposition mindmaps. */
 export const themaTopics: Topic[] = topics.filter((t) => (t.category ?? "thema") === "thema");
 export const grammatikTopics: Topic[] = topics.filter((t) => t.category === "grammatik");
 export const praepositionTopics: Topic[] = topics.filter((t) => t.category === "praeposition");

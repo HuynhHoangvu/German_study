@@ -1,5 +1,5 @@
 import { wortGruppen, countRows } from "@/data/wortUpgrade";
-import WortUpgradeTable from "@/components/WortUpgradeTable";
+import WortUpgradeTable from "@/components/wort-upgrade/WortUpgradeTable";
 import Link from "next/link";
 
 export const metadata = {

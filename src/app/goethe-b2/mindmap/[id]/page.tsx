@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import MindMap from "@/components/MindMap";
+import MindMap from "@/components/mindmap/MindMap";
 import { handoff, handoffMindmap, relatedHandoffTopics } from "@/data/goethe/handoff";
 
 export function generateStaticParams() {

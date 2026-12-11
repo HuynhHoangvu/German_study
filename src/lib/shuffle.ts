@@ -9,11 +9,6 @@ function shuffle<T>(arr: T[]): T[] {
   return copy;
 }
 
-/**
- * Returns the next topic slug to study, drawing from a shuffled queue
- * of all topics. Once every topic has been visited, the queue reshuffles
- * and starts a new round (never repeats a topic within the same round).
- */
 export function getNextRandomTopicSlug(allSlugs: string[], currentSlug?: string): string {
   if (typeof window === "undefined" || allSlugs.length === 0) return allSlugs[0] ?? "";
 

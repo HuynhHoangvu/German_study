@@ -46,4 +46,4 @@ Với máy chủ bản build đang chạy: cài Chromium bằng `npx playwright 
 
 Trên Vercel, dùng preset Next.js, thư mục gốc của repository và lệnh build mặc định. Tạo Preview từ nhánh `codex/goethe-b2-master`, thử làm đề, ghi âm, tải JSON/TSV, rồi đưa lên production theo quy trình của dự án. Bản hiện tại không cần cơ sở dữ liệu hoặc API key.
 
-Xem [trạng thái](PROJECT_STATUS.md), [kiểm kê nội dung](CONTENT_INVENTORY.md) và [kiểm thử](TEST_REPORT.md).
+Xem [trạng thái](docs/PROJECT_STATUS.md), [kiểm kê nội dung](docs/CONTENT_INVENTORY.md) và [kiểm thử](docs/TEST_REPORT.md).

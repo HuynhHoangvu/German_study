@@ -1,4 +1,3 @@
-/* Run against npm run start. Playwright browser: npx playwright install chromium. */
 import assert from "node:assert/strict";
 import { chromium } from "playwright";
 const base = process.env.GOETHE_BASE_URL || "http://localhost:3000";
@@ -82,7 +81,6 @@ async function run() {
     await page.getByRole("button", { name: "Schreiben", exact: true }).click();
     assert.equal(await page.getByLabel("Bài viết của bạn").first().inputValue(), "Ich lerne gern hier.");
 
-    // Expire a saved mock attempt without a 65-minute test.
     await page.evaluate(() => {
       const key = "deutsch-mindmap:goethe-b2:v1";
       const progress = JSON.parse(localStorage.getItem(key));

@@ -81,7 +81,6 @@ export const topicIcons: Record<string, LucideIcon> = {
   redemittel: MessagesSquare,
 };
 
-/** Every per-preposition mindmap shares the same radial-mindmap icon. */
 const praepositionIcon: LucideIcon = Waypoints;
 
 export function getTopicIcon(slug: string): LucideIcon {
