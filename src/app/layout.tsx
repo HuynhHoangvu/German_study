@@ -48,6 +48,9 @@ export default function RootLayout({
               <Link href="/de-thi" className="hover:text-[var(--brand)] transition-colors">
                 Đề thi thử
               </Link>
+              <Link href="/goethe-b2" className="hover:text-[var(--brand)] transition-colors font-semibold">
+                Goethe B2
+              </Link>
               <Link href="/nang-cap-tu" className="hover:text-[var(--brand)] transition-colors">
                 A2 → B2
               </Link>
