@@ -1,0 +1,461 @@
+[
+  {
+    "id": "exp:sprechen-2-redemittel:001",
+    "function_de": "Diskussion eröffnen",
+    "function_vi": "Mở đầu thảo luận",
+    "form_de": "Wie stehen Sie grundsätzlich zu dem Vorschlag, dass …?",
+    "meaning_vi": "Về cơ bản, bạn nghĩ sao về đề xuất …?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:002",
+    "function_de": "Diskussion eröffnen",
+    "function_vi": "Mở đầu thảo luận",
+    "form_de": "Sollen wir zunächst darüber sprechen, welche Ziele man damit verfolgen würde?",
+    "meaning_vi": "Chúng ta bàn trước về những mục tiêu có thể theo đuổi bằng cách đó nhé?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:003",
+    "function_de": "Diskussion eröffnen",
+    "function_vi": "Mở đầu thảo luận",
+    "form_de": "Bevor wir ins Detail gehen: Welche Seite der Frage erscheint Ihnen besonders wichtig?",
+    "meaning_vi": "Trước khi đi vào chi tiết, khía cạnh nào của vấn đề đặc biệt quan trọng với bạn?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:004",
+    "function_de": "Position nennen",
+    "function_vi": "Nêu lập trường",
+    "form_de": "Ich neige dazu, … zu befürworten, vor allem wegen …",
+    "meaning_vi": "Tôi nghiêng về việc ủng hộ …, chủ yếu vì …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:005",
+    "function_de": "Position nennen",
+    "function_vi": "Nêu lập trường",
+    "form_de": "Ich stehe dem Vorschlag eher skeptisch gegenüber, solange …",
+    "meaning_vi": "Tôi khá dè dặt với đề xuất này chừng nào …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:006",
+    "function_de": "Position nennen",
+    "function_vi": "Nêu lập trường",
+    "form_de": "Unter der Voraussetzung, dass …, könnte ich mich damit anfreunden.",
+    "meaning_vi": "Với điều kiện …, tôi có thể dần chấp nhận phương án này.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:007",
+    "function_de": "Argument erfragen",
+    "function_vi": "Hỏi về lập luận",
+    "form_de": "Was ist für Sie das stärkste Argument für diese Lösung?",
+    "meaning_vi": "Với bạn, lý lẽ nào thuyết phục nhất để chọn giải pháp này?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:008",
+    "function_de": "Argument erfragen",
+    "function_vi": "Hỏi về lập luận",
+    "form_de": "Was genau spricht aus Ihrer Sicht gegen diese Möglichkeit?",
+    "meaning_vi": "Theo bạn, cụ thể điều gì khiến phương án này bất lợi?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:009",
+    "function_de": "Argument erfragen",
+    "function_vi": "Hỏi về lập luận",
+    "form_de": "Welchen Zusammenhang sehen Sie zwischen … und …?",
+    "meaning_vi": "Bạn thấy … và … có liên hệ gì?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:010",
+    "function_de": "Beispiel erfragen",
+    "function_vi": "Hỏi ví dụ",
+    "form_de": "Könnten Sie eine Situation nennen, in der das besonders deutlich wird?",
+    "meaning_vi": "Bạn có thể nêu một tình huống cho thấy rõ điều đó không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:011",
+    "function_de": "Beispiel erfragen",
+    "function_vi": "Hỏi ví dụ",
+    "form_de": "Wie würde das zum Beispiel bei … aussehen?",
+    "meaning_vi": "Chẳng hạn trong trường hợp … thì việc đó sẽ diễn ra thế nào?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:012",
+    "function_de": "Bezug nehmen",
+    "function_vi": "Nối ý với lời đối phương",
+    "form_de": "Sie haben gerade … erwähnt. Darauf würde ich gern eingehen.",
+    "meaning_vi": "Bạn vừa nhắc đến … Tôi muốn bàn thêm về điểm đó.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:013",
+    "function_de": "Bezug nehmen",
+    "function_vi": "Nối ý với lời đối phương",
+    "form_de": "Ich möchte an Ihren Gedanken zu … anknüpfen.",
+    "meaning_vi": "Tôi muốn tiếp nối ý của bạn về …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:014",
+    "function_de": "Bezug nehmen",
+    "function_vi": "Nối ý với lời đối phương",
+    "form_de": "Wenn ich Ihr Beispiel auf … übertrage, stellt sich für mich eine weitere Frage.",
+    "meaning_vi": "Khi áp dụng ví dụ của bạn vào …, tôi có thêm một câu hỏi.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:015",
+    "function_de": "Zustimmen",
+    "function_vi": "Đồng ý",
+    "form_de": "In diesem Punkt teile ich Ihre Einschätzung.",
+    "meaning_vi": "Về điểm này, tôi có cùng nhận định với bạn.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:016",
+    "function_de": "Zustimmen",
+    "function_vi": "Đồng ý",
+    "form_de": "Das leuchtet mir ein, gerade wenn man … berücksichtigt.",
+    "meaning_vi": "Điều đó có lý, nhất là khi tính đến …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:017",
+    "function_de": "Zustimmen",
+    "function_vi": "Đồng ý",
+    "form_de": "Ihr Argument überzeugt mich besonders für den Fall, dass …",
+    "meaning_vi": "Lập luận của bạn đặc biệt thuyết phục tôi trong trường hợp …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:018",
+    "function_de": "Teilweise zustimmen",
+    "function_vi": "Đồng ý một phần",
+    "form_de": "Was … angeht, stimme ich Ihnen zu. Bei … habe ich allerdings Bedenken.",
+    "meaning_vi": "Về …, tôi đồng ý với bạn. Tuy nhiên tôi vẫn băn khoăn về …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:019",
+    "function_de": "Teilweise zustimmen",
+    "function_vi": "Đồng ý một phần",
+    "form_de": "Für … mag das zutreffen. Ob es auch für … gilt, ist für mich noch offen.",
+    "meaning_vi": "Điều đó có thể đúng với … Còn có đúng với … hay không thì tôi vẫn chưa rõ.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:020",
+    "function_de": "Teilweise zustimmen",
+    "function_vi": "Đồng ý một phần",
+    "form_de": "Den Ausgangspunkt sehe ich ähnlich. Bei der Umsetzung würde ich jedoch … berücksichtigen.",
+    "meaning_vi": "Tôi có cách nhìn tương tự về xuất phát điểm. Khi thực hiện tôi sẽ tính thêm đến …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:021",
+    "function_de": "Widersprechen",
+    "function_vi": "Phản đối",
+    "form_de": "An dieser Stelle komme ich zu einer anderen Einschätzung, weil …",
+    "meaning_vi": "Ở điểm này tôi có nhận định khác vì …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:022",
+    "function_de": "Widersprechen",
+    "function_vi": "Phản đối",
+    "form_de": "Ich bezweifle, dass dieser Vorschlag im Alltag unter allen Umständen funktioniert.",
+    "meaning_vi": "Tôi nghi ngờ đề xuất này có hiệu quả trong mọi hoàn cảnh thực tế.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:023",
+    "function_de": "Widersprechen",
+    "function_vi": "Phản đối",
+    "form_de": "Da würde ich gern zu bedenken geben, dass …",
+    "meaning_vi": "Ở điểm đó tôi muốn lưu ý rằng …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:024",
+    "function_de": "Einen Einwand konkretisieren",
+    "function_vi": "Cụ thể hóa ý phản đối",
+    "form_de": "Meine Bedenken betreffen vor allem die Frage, wer … übernehmen soll.",
+    "meaning_vi": "Tôi chủ yếu băn khoăn về việc ai sẽ đảm nhận …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:025",
+    "function_de": "Einen Einwand konkretisieren",
+    "function_vi": "Cụ thể hóa ý phản đối",
+    "form_de": "Das Risiko sehe ich darin, dass … übersehen werden könnte.",
+    "meaning_vi": "Tôi thấy rủi ro ở chỗ … có thể bị bỏ sót.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:026",
+    "function_de": "Einen Einwand konkretisieren",
+    "function_vi": "Cụ thể hóa ý phản đối",
+    "form_de": "Die Schwierigkeit liegt für mich darin, den Aufwand für … verlässlich abzuschätzen.",
+    "meaning_vi": "Theo tôi, khó khăn nằm ở việc ước lượng đáng tin cậy nguồn lực cần cho …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:027",
+    "function_de": "Folgen hinterfragen",
+    "function_vi": "Đặt câu hỏi về hệ quả",
+    "form_de": "Was würde passieren, wenn sich nur ein Teil der Beteiligten daran hält?",
+    "meaning_vi": "Điều gì sẽ xảy ra nếu chỉ một bộ phận người tham gia tuân thủ?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:028",
+    "function_de": "Folgen hinterfragen",
+    "function_vi": "Đặt câu hỏi về hệ quả",
+    "form_de": "Wen würde die Änderung am stärksten betreffen?",
+    "meaning_vi": "Thay đổi này sẽ ảnh hưởng nhiều nhất đến ai?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:029",
+    "function_de": "Folgen hinterfragen",
+    "function_vi": "Đặt câu hỏi về hệ quả",
+    "form_de": "Könnte die Maßnahme auch unbeabsichtigte Folgen für … haben?",
+    "meaning_vi": "Biện pháp này liệu có thể gây hệ quả ngoài mong muốn cho … không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:030",
+    "function_de": "Voraussetzung prüfen",
+    "function_vi": "Xem xét điều kiện",
+    "form_de": "Woran könnten wir erkennen, dass diese Voraussetzung erfüllt ist?",
+    "meaning_vi": "Dựa vào đâu chúng ta có thể biết điều kiện đó đã được đáp ứng?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:031",
+    "function_de": "Voraussetzung prüfen",
+    "function_vi": "Xem xét điều kiện",
+    "form_de": "Wäre für Sie dasselbe vertretbar, wenn … wegfiele?",
+    "meaning_vi": "Bạn có thấy phương án đó vẫn chấp nhận được nếu thiếu … không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:032",
+    "function_de": "Missverständnis klären",
+    "function_vi": "Làm rõ hiểu lầm",
+    "form_de": "Ich glaube, wir verwenden … gerade in zwei unterschiedlichen Bedeutungen.",
+    "meaning_vi": "Tôi nghĩ chúng ta đang dùng … theo hai nghĩa khác nhau.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:033",
+    "function_de": "Missverständnis klären",
+    "function_vi": "Làm rõ hiểu lầm",
+    "form_de": "Mein Beispiel bezog sich auf … Ich meinte damit den Fall, dass …",
+    "meaning_vi": "Ví dụ của tôi liên quan đến … Ý tôi là trường hợp …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:034",
+    "function_de": "Gespräch lenken",
+    "function_vi": "Điều hướng thảo luận",
+    "form_de": "Darf ich kurz auf den Ausgangspunkt unserer Diskussion zurückkommen?",
+    "meaning_vi": "Tôi có thể quay lại điểm khởi đầu của cuộc thảo luận một chút không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:035",
+    "function_de": "Gespräch lenken",
+    "function_vi": "Điều hướng thảo luận",
+    "form_de": "Wir haben die Vorteile ausführlich besprochen. Welche Schwierigkeiten sehen Sie noch?",
+    "meaning_vi": "Chúng ta đã bàn kỹ các ưu điểm. Bạn còn thấy những khó khăn nào?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:036",
+    "function_de": "Gespräch lenken",
+    "function_vi": "Điều hướng thảo luận",
+    "form_de": "Ich würde gern noch den Punkt … aufgreifen, bevor wir zum Fazit kommen.",
+    "meaning_vi": "Tôi muốn bàn thêm điểm … trước khi đi đến kết luận.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:037",
+    "function_de": "Abwägung vorschlagen",
+    "function_vi": "Đề nghị cân nhắc",
+    "form_de": "Lassen Sie uns überlegen, welcher Nachteil in diesem Fall stärker ins Gewicht fällt.",
+    "meaning_vi": "Chúng ta thử cân nhắc xem trong trường hợp này nhược điểm nào đáng kể hơn.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:038",
+    "function_de": "Abwägung vorschlagen",
+    "function_vi": "Đề nghị cân nhắc",
+    "form_de": "Vielleicht hilft es, Aufwand und erwarteten Nutzen getrennt zu betrachten.",
+    "meaning_vi": "Có lẽ nên xem xét riêng công sức bỏ ra và lợi ích dự kiến.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:039",
+    "function_de": "Gemeinsamkeit benennen",
+    "function_vi": "Nêu điểm chung",
+    "form_de": "Einig sind wir uns offenbar darin, dass … gewährleistet sein muss.",
+    "meaning_vi": "Có vẻ chúng ta cùng đồng ý rằng phải bảo đảm …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:040",
+    "function_de": "Gemeinsamkeit benennen",
+    "function_vi": "Nêu điểm chung",
+    "form_de": "Wir gehen beide davon aus, dass … im Mittelpunkt stehen sollte.",
+    "meaning_vi": "Cả hai chúng ta đều cho rằng … nên là trọng tâm.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:041",
+    "function_de": "Kompromiss aushandeln",
+    "function_vi": "Thương lượng phương án dung hòa",
+    "form_de": "Wäre es für Sie vorstellbar, … zunächst nur in begrenztem Umfang einzuführen?",
+    "meaning_vi": "Bạn có thể chấp nhận triển khai … trước ở quy mô hạn chế không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:042",
+    "function_de": "Kompromiss aushandeln",
+    "function_vi": "Thương lượng phương án dung hòa",
+    "form_de": "Wir könnten Ihren Vorschlag mit der Bedingung verbinden, dass …",
+    "meaning_vi": "Chúng ta có thể gắn đề xuất của bạn với điều kiện …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:043",
+    "function_de": "Kompromiss aushandeln",
+    "function_vi": "Thương lượng phương án dung hòa",
+    "form_de": "Wenn wir … verbindlich regeln, könnte ich Ihrem Vorschlag zustimmen.",
+    "meaning_vi": "Nếu chúng ta thống nhất quy định bắt buộc về …, tôi có thể đồng ý với đề xuất của bạn.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:044",
+    "function_de": "Offenen Punkt festhalten",
+    "function_vi": "Ghi nhận điểm chưa thống nhất",
+    "form_de": "Offen ist für mich weiterhin, wie … konkret organisiert werden soll.",
+    "meaning_vi": "Điều tôi vẫn chưa rõ là … sẽ được tổ chức cụ thể ra sao.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:045",
+    "function_de": "Offenen Punkt festhalten",
+    "function_vi": "Ghi nhận điểm chưa thống nhất",
+    "form_de": "Bei … liegen unsere Einschätzungen noch auseinander.",
+    "meaning_vi": "Về …, nhận định của chúng ta vẫn khác nhau.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:046",
+    "function_de": "Standpunkt revidieren",
+    "function_vi": "Điều chỉnh lập trường",
+    "form_de": "Nach Ihrem Hinweis auf … würde ich meine ursprüngliche Einschätzung etwas ändern.",
+    "meaning_vi": "Sau khi bạn nhắc đến …, tôi sẽ điều chỉnh phần nào nhận định ban đầu.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:047",
+    "function_de": "Standpunkt revidieren",
+    "function_vi": "Điều chỉnh lập trường",
+    "form_de": "Sie haben mich darin überzeugt, dass man … stärker berücksichtigen sollte.",
+    "meaning_vi": "Bạn đã thuyết phục tôi rằng cần tính đến … nhiều hơn.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:048",
+    "function_de": "Diskussion zusammenfassen",
+    "function_vi": "Tóm tắt thảo luận",
+    "form_de": "Wenn ich unser Gespräch zusammenfasse, sind wir bei … einer Meinung und bewerten … unterschiedlich.",
+    "meaning_vi": "Tóm lại, chúng ta đồng ý về … và đánh giá … khác nhau.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:049",
+    "function_de": "Diskussion zusammenfassen",
+    "function_vi": "Tóm tắt thảo luận",
+    "form_de": "Als gemeinsames Ergebnis können wir festhalten, dass … unter diesen Bedingungen möglich wäre.",
+    "meaning_vi": "Chúng ta có thể cùng kết luận rằng … có thể thực hiện được trong các điều kiện này.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:050",
+    "function_de": "Diskussion abschließen",
+    "function_vi": "Kết thúc thảo luận",
+    "form_de": "Ich bleibe bei meiner Einschätzung, sehe aber jetzt deutlicher, warum … für Sie wichtig ist.",
+    "meaning_vi": "Tôi vẫn giữ nhận định của mình nhưng giờ hiểu rõ hơn vì sao … quan trọng với bạn.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-redemittel:051",
+    "function_de": "Diskussion abschließen",
+    "function_vi": "Kết thúc thảo luận",
+    "form_de": "Damit haben wir die wichtigsten Argumente abgewogen. Für mich überwiegen weiterhin die Gründe für …",
+    "meaning_vi": "Vậy là chúng ta đã cân nhắc các lập luận chính. Theo tôi, các lý do ủng hộ … vẫn trội hơn.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  }
+]

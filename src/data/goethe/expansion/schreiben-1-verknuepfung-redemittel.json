@@ -1,0 +1,119 @@
+[
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:001",
+    "function_de": "Zusammenhang herstellen",
+    "function_vi": "Liên kết nguyên nhân và hệ quả",
+    "form_de": "Je leichter sich … in den Alltag integrieren lässt, desto eher wird …",
+    "meaning_vi": "Càng dễ đưa … vào sinh hoạt hằng ngày thì … càng dễ xảy ra.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:002",
+    "function_de": "Wechselwirkung beschreiben",
+    "function_vi": "Mô tả tác động qua lại",
+    "form_de": "Eine Veränderung bei … wirkt sich auf … aus, was wiederum … beeinflusst.",
+    "meaning_vi": "Thay đổi ở … tác động đến …, và điều đó lại ảnh hưởng đến …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:003",
+    "function_de": "Bedingung formulieren",
+    "function_vi": "Nêu điều kiện",
+    "form_de": "Sofern sich … mit vertretbarem Aufwand umsetzen lässt, könnte …",
+    "meaning_vi": "Miễn là có thể thực hiện … với công sức hợp lý thì …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:004",
+    "function_de": "Ausnahme formulieren",
+    "function_vi": "Nêu ngoại lệ",
+    "form_de": "In der Regel trifft das zu, es sei denn, …",
+    "meaning_vi": "Thông thường điều đó đúng, trừ khi …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:005",
+    "function_de": "Zweck erläutern",
+    "function_vi": "Giải thích mục đích",
+    "form_de": "Um … zu ermöglichen, müssten zunächst die Voraussetzungen für … geschaffen werden.",
+    "meaning_vi": "Để tạo điều kiện cho …, trước tiên cần thiết lập các điều kiện cho …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:006",
+    "function_de": "Mittel erläutern",
+    "function_vi": "Giải thích phương thức",
+    "form_de": "Indem man … frühzeitig einbezieht, lässt sich … vermeiden.",
+    "meaning_vi": "Bằng cách đưa … vào từ sớm, có thể tránh được …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:007",
+    "function_de": "Zwei Aspekte gewichten",
+    "function_vi": "Cân nhắc hai khía cạnh",
+    "form_de": "So wichtig … auch sein mag, für die Umsetzung kommt es vor allem auf … an.",
+    "meaning_vi": "Dù … có thể rất quan trọng, việc triển khai chủ yếu phụ thuộc vào …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:008",
+    "function_de": "Wirkung abstufen",
+    "function_vi": "Diễn đạt mức độ tác động",
+    "form_de": "… trägt zwar zur Lösung bei, reicht für sich genommen jedoch kaum aus.",
+    "meaning_vi": "… có góp phần giải quyết vấn đề, nhưng nếu dùng riêng thì khó đủ.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:009",
+    "function_de": "Vorteil und Aufwand abwägen",
+    "function_vi": "Cân nhắc lợi ích và công sức",
+    "form_de": "Dem Vorteil, dass …, steht ein erheblicher Aufwand bei … gegenüber.",
+    "meaning_vi": "Bên cạnh lợi ích là …, còn cần bỏ ra nhiều công sức cho …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:010",
+    "function_de": "Zeitliche Entwicklung darstellen",
+    "function_vi": "Trình bày diễn biến theo thời gian",
+    "form_de": "Während anfangs vor allem … im Vordergrund stand, gewinnt inzwischen … an Bedeutung.",
+    "meaning_vi": "Ban đầu trọng tâm chủ yếu là …, còn hiện nay … ngày càng quan trọng.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:011",
+    "function_de": "Folgerung einschränken",
+    "function_vi": "Giới hạn kết luận",
+    "form_de": "Daraus lässt sich zunächst nur ableiten, dass … unter den beschriebenen Bedingungen möglich ist.",
+    "meaning_vi": "Từ đó, trước mắt chỉ có thể kết luận rằng … khả thi trong những điều kiện đã mô tả.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:012",
+    "function_de": "Alternative bedingt empfehlen",
+    "function_vi": "Đề xuất phương án kèm điều kiện",
+    "form_de": "Sollte sich … als zu aufwendig erweisen, wäre … eine mögliche Ausweichlösung.",
+    "meaning_vi": "Nếu … tỏ ra quá tốn công thì … có thể là một giải pháp thay thế.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-verknuepfung-redemittel:013",
+    "function_de": "Unterschied erklären",
+    "function_vi": "Giải thích điểm khác nhau",
+    "form_de": "Der Unterschied zwischen den beiden Ansätzen besteht vor allem darin, wie …",
+    "meaning_vi": "Điểm khác biệt chính giữa hai cách là cách thức …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  }
+]

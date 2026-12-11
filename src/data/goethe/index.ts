@@ -1,3 +1,4 @@
+import { expansionEntries, expansionRedemittel } from "./expansion";
 import { topics, getTopic } from "../topics";
 import type { VocabNode } from "../../types/topic";
 import { wortGruppen } from "../wortUpgrade";
@@ -27,6 +28,7 @@ export const categories = {
   verbPreposition: "Động từ + giới từ",
   nounVerb: "Nomen-Verb-Verbindung",
   adjective: "Tính từ",
+  adverb: "Trạng từ",
   inherited: "Từ/cụm từ từ mindmap",
 };
 
@@ -46,6 +48,7 @@ type Entry = {
   plural?: string | null;
   preposition?: string | null;
   governedCase?: string | null;
+  status?: "attested" | "unverified";
 };
 
 function bilingual(text: string) {
@@ -89,11 +92,35 @@ const redemittel = unique([
     id: item.id, skill: "Schreiben & Sprechen", function: item.function_vi,
     de: item.form_de, vi: item.meaning_vi, source: "handoff-v1/redemittel",
   })),
+  ...expansionRedemittel.map((row) => ({
+    id: row.id!, skill: expansionSkill(row.id!), function: row.function_vi ?? "", de: row.form_de!, vi: row.meaning_vi!, source: "expansion/" + row.source_id,
+    status: row.verification_status === "attested" ? "attested" as const : "unverified" as const,
+  })),
   ...addedRedemittel.map(([skill, purpose, de, vi], index) => ({
     id: "redemittel:new-" + (index + 1), skill, function: purpose, de, vi, source: "goethe/lexicon",
   })),
   ...importedRedemittel,
 ], (row) => row.de);
+
+const expansionKinds: Record<string, Entry["kind"]> = {
+  noun: "noun", noun_phrase: "nounPhrase", verb: "verb", verb_phrase: "verbPhrase", verb_preposition: "verbPreposition",
+  noun_verb_connection: "nounVerb", adjective: "adjective", adverb: "adverb",
+};
+
+function expansionFor(topicId: string): Entry[] {
+  return expansionEntries.filter((row) => row.topic_id === topicId).map((row): Entry => ({
+    id: row.id!, de: row.display_de!, vi: row.vi!, kind: expansionKinds[row.kind!] ?? "inherited",
+    source: "expansion/" + row.source_id, article: row.article, plural: row.plural_de,
+    preposition: row.preposition_de, governedCase: row.governed_case,
+    grammar: [row.plural_de && "Plural: " + row.plural_de, row.preposition_de && row.preposition_de + " + " + row.governed_case].filter(Boolean).join(" · "),
+    status: row.verification_status === "attested" ? "attested" : "unverified",
+  }));
+}
+
+function expansionSkill(id: string) {
+  const [, skill, part] = /^exp:(schreiben|sprechen)-(\d)/.exec(id) ?? [];
+  return skill ? (skill === "schreiben" ? "Schreiben" : "Sprechen") + " Teil " + part : "Schreiben & Sprechen";
+}
 
 const themes = themeRows.split("\n").map((row) => {
   const [id, de, vi, subtopicText, collocation, question, pro, con, solution] = row.split("|");
@@ -119,6 +146,7 @@ const themes = themeRows.split("\n").map((row) => {
   const entries = unique([
     ...example,
     ...imported,
+    ...expansionFor(id),
     { id: id + ":collocation", kind: "verbPhrase" as const, ...bilingual(collocation), source: "goethe/themes" },
     ...inherited(id).filter((entry) => !entry.path?.includes("Aktuelle Trend-Themen")),
   ], (entry) => entry.de);

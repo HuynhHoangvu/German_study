@@ -10,7 +10,7 @@ export default function JourneyBar() {
   const { unit, index, step } = useJourney();
   if (!unit || !step || pathname === "/" || pathname === "/hanh-trinh") return null;
   return (
-    <div className="sticky top-0 z-20 flex items-center gap-3 border-b border-[var(--border)] bg-[var(--surface)]/95 px-4 py-2 text-sm backdrop-blur">
+    <div className="z-20 flex items-center gap-3 md:sticky md:top-0 border-b border-[var(--border)] bg-[var(--surface)]/95 px-4 py-2 text-sm backdrop-blur">
       <Link href="/hanh-trinh" className="min-w-0 truncate font-semibold">
         {unit.title} · {index + 1}/{unit.steps.length}
       </Link>

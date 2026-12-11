@@ -1,0 +1,452 @@
+[
+  {
+    "id": "exp:sprechen-1-redemittel:001",
+    "function_de": "Vortrag eröffnen",
+    "function_vi": "Mở đầu bài nói",
+    "form_de": "Ich möchte heute der Frage nachgehen, welche Rolle … spielt.",
+    "meaning_vi": "Hôm nay tôi muốn tìm hiểu … đóng vai trò gì.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:002",
+    "function_de": "Vortrag eröffnen",
+    "function_vi": "Mở đầu bài nói",
+    "form_de": "Ausgangspunkt meines Vortrags ist eine Frage aus dem Alltag: Wie lässt sich …?",
+    "meaning_vi": "Bài nói của tôi bắt đầu từ một câu hỏi thực tế. Làm thế nào để …?",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:003",
+    "function_de": "Vortrag eröffnen",
+    "function_vi": "Mở đầu bài nói",
+    "form_de": "Über … wird viel gesprochen. Ich möchte zeigen, welche Möglichkeiten es konkret gibt.",
+    "meaning_vi": "Có nhiều ý kiến về … Tôi muốn trình bày những phương án cụ thể hiện có.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:004",
+    "function_de": "Vortrag eröffnen",
+    "function_vi": "Mở đầu bài nói",
+    "form_de": "Für viele Menschen stellt sich irgendwann die Frage, wie sie … können.",
+    "meaning_vi": "Đến một lúc nào đó, nhiều người sẽ tự hỏi làm thế nào để …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:005",
+    "function_de": "Gliederung ankündigen",
+    "function_vi": "Giới thiệu bố cục",
+    "form_de": "Ich gehe zunächst auf … ein und komme anschließend zu …",
+    "meaning_vi": "Trước tiên tôi sẽ nói về …, sau đó chuyển sang …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:006",
+    "function_de": "Gliederung ankündigen",
+    "function_vi": "Giới thiệu bố cục",
+    "form_de": "Nach einem kurzen Überblick erläutere ich eine Möglichkeit etwas ausführlicher.",
+    "meaning_vi": "Sau phần tổng quan ngắn, tôi sẽ giải thích một phương án kỹ hơn.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:007",
+    "function_de": "Gliederung ankündigen",
+    "function_vi": "Giới thiệu bố cục",
+    "form_de": "Im Mittelpunkt stehen drei Möglichkeiten, die sich in … unterscheiden.",
+    "meaning_vi": "Bài nói tập trung vào ba phương án khác nhau về …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:008",
+    "function_de": "Gliederung ankündigen",
+    "function_vi": "Giới thiệu bố cục",
+    "form_de": "Zum Schluss möchte ich einschätzen, für wen welche Lösung besonders sinnvoll wäre.",
+    "meaning_vi": "Cuối cùng tôi muốn đánh giá giải pháp nào đặc biệt phù hợp với ai.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:009",
+    "function_de": "Begriff klären",
+    "function_vi": "Làm rõ khái niệm",
+    "form_de": "Wenn ich von … spreche, meine ich damit vor allem …",
+    "meaning_vi": "Khi nói đến …, tôi chủ yếu muốn nói đến …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:010",
+    "function_de": "Begriff klären",
+    "function_vi": "Làm rõ khái niệm",
+    "form_de": "Zur Einordnung möchte ich kurz erklären, was man unter … versteht.",
+    "meaning_vi": "Để dễ hình dung, tôi muốn giải thích ngắn gọn … được hiểu là gì.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:011",
+    "function_de": "Aspekt hinzufügen",
+    "function_vi": "Bổ sung khía cạnh",
+    "form_de": "Zu diesem Punkt kommt noch ein weiterer Gesichtspunkt hinzu.",
+    "meaning_vi": "Ngoài điểm này còn một khía cạnh khác.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:012",
+    "function_de": "Aspekt hinzufügen",
+    "function_vi": "Bổ sung khía cạnh",
+    "form_de": "Neben den Kosten lohnt sich auch ein Blick auf den zeitlichen Aufwand.",
+    "meaning_vi": "Bên cạnh chi phí, công sức về mặt thời gian cũng đáng xem xét.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:013",
+    "function_de": "Thema wechseln",
+    "function_vi": "Chuyển ý",
+    "form_de": "Soweit zu den Voraussetzungen. Ich komme nun zu den möglichen Folgen.",
+    "meaning_vi": "Trên đây là các điều kiện. Bây giờ tôi chuyển sang những hệ quả có thể xảy ra.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:014",
+    "function_de": "Thema wechseln",
+    "function_vi": "Chuyển ý",
+    "form_de": "Damit komme ich zu dem Aspekt, der im Alltag besonders wichtig ist.",
+    "meaning_vi": "Từ đây tôi chuyển sang khía cạnh đặc biệt quan trọng trong đời sống.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:015",
+    "function_de": "Thema wechseln",
+    "function_vi": "Chuyển ý",
+    "form_de": "Nachdem ich die erste Möglichkeit beschrieben habe, möchte ich die zweite damit vergleichen.",
+    "meaning_vi": "Sau khi trình bày phương án đầu tiên, tôi muốn so sánh nó với phương án thứ hai.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:016",
+    "function_de": "Beispiel geben",
+    "function_vi": "Đưa ví dụ",
+    "form_de": "Stellen wir uns dazu den folgenden Fall vor: …",
+    "meaning_vi": "Hãy hình dung trường hợp sau đây …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:017",
+    "function_de": "Beispiel geben",
+    "function_vi": "Đưa ví dụ",
+    "form_de": "Wie das praktisch aussehen kann, lässt sich an … zeigen.",
+    "meaning_vi": "Có thể dùng … để minh họa cách thực hiện trong thực tế.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:018",
+    "function_de": "Beispiel geben",
+    "function_vi": "Đưa ví dụ",
+    "form_de": "Ein Beispiel aus meinem Umfeld macht deutlich, warum …",
+    "meaning_vi": "Một ví dụ từ những người xung quanh tôi cho thấy vì sao …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:019",
+    "function_de": "Ablauf beschreiben",
+    "function_vi": "Mô tả quy trình",
+    "form_de": "Am Anfang steht …, bevor im nächsten Schritt …",
+    "meaning_vi": "Trước hết là … rồi bước tiếp theo mới …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:020",
+    "function_de": "Ablauf beschreiben",
+    "function_vi": "Mô tả quy trình",
+    "form_de": "Sobald … geklärt ist, kann man sich der Frage widmen, wie …",
+    "meaning_vi": "Khi … đã được làm rõ, ta có thể xem xét cách …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:021",
+    "function_de": "Ablauf beschreiben",
+    "function_vi": "Mô tả quy trình",
+    "form_de": "In der Praxis läuft es oft so ab, dass zuerst … und erst anschließend …",
+    "meaning_vi": "Trong thực tế thường diễn ra theo trình tự trước hết … rồi mới …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:022",
+    "function_de": "Alternative vergleichen",
+    "function_vi": "So sánh phương án",
+    "form_de": "Bei der ersten Variante liegt der Schwerpunkt auf …, bei der zweiten auf …",
+    "meaning_vi": "Phương án đầu tập trung vào …, phương án thứ hai tập trung vào …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:023",
+    "function_de": "Alternative vergleichen",
+    "function_vi": "So sánh phương án",
+    "form_de": "Anders als bei … fallen hier regelmäßig Kosten für … an.",
+    "meaning_vi": "Khác với …, phương án này đều đặn phát sinh chi phí cho …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:024",
+    "function_de": "Alternative vergleichen",
+    "function_vi": "So sánh phương án",
+    "form_de": "Welche Variante besser passt, richtet sich vor allem nach …",
+    "meaning_vi": "Phương án nào phù hợp hơn chủ yếu tùy vào …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:025",
+    "function_de": "Vorteil erläutern",
+    "function_vi": "Giải thích ưu điểm",
+    "form_de": "Diese Variante hat den Vorteil, dass man auch dann … kann, wenn …",
+    "meaning_vi": "Phương án này có ưu điểm là vẫn có thể … ngay cả khi …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:026",
+    "function_de": "Vorteil erläutern",
+    "function_vi": "Giải thích ưu điểm",
+    "form_de": "Der praktische Nutzen zeigt sich besonders daran, dass …",
+    "meaning_vi": "Lợi ích thiết thực thể hiện rõ nhất qua việc …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:027",
+    "function_de": "Nachteil erläutern",
+    "function_vi": "Giải thích nhược điểm",
+    "form_de": "Schwierig wird es bei dieser Lösung vor allem dann, wenn …",
+    "meaning_vi": "Giải pháp này trở nên khó thực hiện, nhất là khi …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:028",
+    "function_de": "Nachteil erläutern",
+    "function_vi": "Giải thích nhược điểm",
+    "form_de": "Als Nachteil kommt hinzu, dass … im Voraus geklärt werden muss.",
+    "meaning_vi": "Một nhược điểm nữa là … cần được làm rõ từ trước.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:029",
+    "function_de": "Bedingung erläutern",
+    "function_vi": "Giải thích điều kiện",
+    "form_de": "Die Lösung setzt voraus, dass wenigstens … vorhanden ist.",
+    "meaning_vi": "Giải pháp này đòi hỏi ít nhất phải có …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:030",
+    "function_de": "Bedingung erläutern",
+    "function_vi": "Giải thích điều kiện",
+    "form_de": "Die Möglichkeit eignet sich vor allem für Menschen, die …",
+    "meaning_vi": "Cách này đặc biệt phù hợp với những người …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:031",
+    "function_de": "Bewertung begründen",
+    "function_vi": "Giải thích đánh giá",
+    "form_de": "Ich halte dieses Modell für alltagstauglich, weil …",
+    "meaning_vi": "Tôi cho rằng mô hình này phù hợp với thực tế hằng ngày vì …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:032",
+    "function_de": "Bewertung begründen",
+    "function_vi": "Giải thích đánh giá",
+    "form_de": "Bei meiner Einschätzung gewichte ich … stärker als …",
+    "meaning_vi": "Khi đánh giá, tôi coi trọng … hơn …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:033",
+    "function_de": "Bewertung begründen",
+    "function_vi": "Giải thích đánh giá",
+    "form_de": "Den anfänglichen Aufwand würde ich in Kauf nehmen, sofern …",
+    "meaning_vi": "Tôi sẽ chấp nhận công sức ban đầu, miễn là …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:034",
+    "function_de": "Zwischenbilanz ziehen",
+    "function_vi": "Tóm tắt giữa bài",
+    "form_de": "Bis hierher lässt sich festhalten, dass beide Wege … ermöglichen.",
+    "meaning_vi": "Đến đây có thể thấy cả hai cách đều giúp …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:035",
+    "function_de": "Zwischenbilanz ziehen",
+    "function_vi": "Tóm tắt giữa bài",
+    "form_de": "Für den bisherigen Vergleich ist besonders wichtig, dass …",
+    "meaning_vi": "Với phần so sánh vừa rồi, điểm đặc biệt quan trọng là …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:036",
+    "function_de": "Details wiedergeben",
+    "function_vi": "Diễn đạt chi tiết đã nêu",
+    "form_de": "Damit meine ich konkret Situationen, in denen …",
+    "meaning_vi": "Cụ thể, tôi muốn nói đến những tình huống mà …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:037",
+    "function_de": "Details wiedergeben",
+    "function_vi": "Diễn đạt chi tiết đã nêu",
+    "form_de": "Mit anderen Worten: Man ist darauf angewiesen, dass …",
+    "meaning_vi": "Nói cách khác, người ta phụ thuộc vào việc …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:038",
+    "function_de": "Schluss einleiten",
+    "function_vi": "Mở đầu phần kết",
+    "form_de": "Abschließend möchte ich auf die Frage vom Anfang zurückkommen.",
+    "meaning_vi": "Để kết thúc, tôi muốn quay lại câu hỏi ban đầu.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:039",
+    "function_de": "Schluss einleiten",
+    "function_vi": "Mở đầu phần kết",
+    "form_de": "Wenn ich die Möglichkeiten gegeneinander abwäge, spricht für mich am meisten für …",
+    "meaning_vi": "Khi cân nhắc các phương án, tôi thấy có nhiều lý do nhất để chọn …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:040",
+    "function_de": "Schluss einleiten",
+    "function_vi": "Mở đầu phần kết",
+    "form_de": "Als Fazit nehme ich aus dem Vergleich mit, dass …",
+    "meaning_vi": "Kết luận tôi rút ra từ sự so sánh này là …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:041",
+    "function_de": "Ausblick geben",
+    "function_vi": "Nêu hướng tiếp theo",
+    "form_de": "Offen bleibt dabei, wie sich … in den nächsten Jahren entwickelt.",
+    "meaning_vi": "Vẫn còn câu hỏi … sẽ phát triển ra sao trong những năm tới.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:042",
+    "function_de": "Ausblick geben",
+    "function_vi": "Nêu hướng tiếp theo",
+    "form_de": "Langfristig dürfte auch die Frage an Bedeutung gewinnen, ob …",
+    "meaning_vi": "Về lâu dài, câu hỏi liệu … có lẽ cũng sẽ ngày càng quan trọng.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:043",
+    "function_de": "Zu Fragen überleiten",
+    "function_vi": "Chuyển sang hỏi đáp",
+    "form_de": "Damit bin ich am Ende meines Vortrags und gehe gern auf Ihre Fragen ein.",
+    "meaning_vi": "Đến đây tôi xin kết thúc bài nói và sẵn sàng trả lời câu hỏi của quý vị.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:044",
+    "function_de": "Zu Fragen überleiten",
+    "function_vi": "Chuyển sang hỏi đáp",
+    "form_de": "Gibt es einen Punkt, den ich noch genauer erläutern soll?",
+    "meaning_vi": "Có điểm nào quý vị muốn tôi giải thích kỹ hơn không?",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:045",
+    "function_de": "Rückfrage präzisieren",
+    "function_vi": "Làm rõ câu hỏi",
+    "form_de": "Bezieht sich Ihre Frage eher auf … oder auf …?",
+    "meaning_vi": "Câu hỏi của quý vị chủ yếu liên quan đến … hay …?",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:046",
+    "function_de": "Rückfrage präzisieren",
+    "function_vi": "Làm rõ câu hỏi",
+    "form_de": "Meinen Sie damit den Fall, dass …?",
+    "meaning_vi": "Ý quý vị là trường hợp … phải không?",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:047",
+    "function_de": "Rückfrage beantworten",
+    "function_vi": "Trả lời câu hỏi thêm",
+    "form_de": "Dazu kann ich ergänzen, dass … gerade bei … eine Rolle spielt.",
+    "meaning_vi": "Về điểm đó, tôi có thể bổ sung rằng … đóng vai trò rõ nhất khi …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:048",
+    "function_de": "Rückfrage beantworten",
+    "function_vi": "Trả lời câu hỏi thêm",
+    "form_de": "Für dieses Beispiel würde ich davon ausgehen, dass …",
+    "meaning_vi": "Với ví dụ này, tôi sẽ giả định rằng …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:049",
+    "function_de": "Rückfrage beantworten",
+    "function_vi": "Trả lời câu hỏi thêm",
+    "form_de": "Eine genaue Zahl habe ich dazu nicht. Entscheidend wäre für mich, ob …",
+    "meaning_vi": "Tôi không có con số chính xác về việc đó. Với tôi, điều quyết định là liệu …",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-1-redemittel:050",
+    "function_de": "Perspektive ergänzen",
+    "function_vi": "Bổ sung góc nhìn",
+    "form_de": "Wer … aus der Sicht von … betrachtet, kommt möglicherweise zu einem anderen Ergebnis.",
+    "meaning_vi": "Nếu xem xét … từ góc nhìn của …, có thể đi đến kết quả khác.",
+    "source_id": "goethe-modellsatz-sprechen-1",
+    "verification_status": "unverified"
+  }
+]

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "goethe-mwd-arbeitsaufnahme",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/aau.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Bắt đầu làm việc và hợp đồng lao động. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-mwd-wohnen",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/woh.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Tìm nhà, hợp đồng thuê và bàn giao nhà. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-modellsatz-schreiben-1",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=24",
+    "checked_on": "2026-12-11",
+    "use_vi": "Schreiben Teil 1, bài diễn đàn về bao bì. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-modellsatz-schreiben-2",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=24",
+    "checked_on": "2026-12-11",
+    "use_vi": "Schreiben Teil 2, thư trình bày vấn đề và đề xuất. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-modellsatz-sprechen-1",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=26",
+    "checked_on": "2026-12-11",
+    "use_vi": "Sprechen Teil 1, thuyết trình và trả lời câu hỏi. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-modellsatz-sprechen-2",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=27",
+    "checked_on": "2026-12-11",
+    "use_vi": "Sprechen Teil 2, trao đổi lập trường và tóm tắt. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-modellsatz-lesen-2",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=10",
+    "checked_on": "2026-12-11",
+    "use_vi": "Lesen Teil 2, trang 10–11, lịch sử và tác động của du lịch. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-modellsatz-lesen-3",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=12",
+    "checked_on": "2026-12-11",
+    "use_vi": "Lesen Teil 3, trang 12–13, thông tin sức khỏe trên mạng. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-modellsatz-lesen-4",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=14",
+    "checked_on": "2026-12-11",
+    "use_vi": "Lesen Teil 4, trang 14–15, lối sống làm việc từ xa. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-mwd-mobilitaet",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/mob.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Giao thông công cộng và phương tiện cá nhân. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-mwd-einkaufen",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/ein.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Mua sắm và đặt hàng qua mạng. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-deutschstunde-fake-news",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/fake_news_erkennen",
+    "checked_on": "2026-12-11",
+    "use_vi": "Nhận biết và kiểm chứng thông tin sai lệch. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-mwd-kinderbetreuung",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/kib.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Lựa chọn hình thức trông trẻ. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-deutschstunde-essen",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/reihe/wie_gut_ist_lecker_nachhaltiges_essen",
+    "checked_on": "2026-12-11",
+    "use_vi": "Thực phẩm và dinh dưỡng bền vững. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-deutschstunde-forschung",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/blick_in_die_zukunft_trends_und_forschung_aus_deutschland",
+    "checked_on": "2026-12-11",
+    "use_vi": "Khoa học, nghiên cứu và xu hướng tương lai. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-deutschstunde-kultur",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/kultur_erleben_in_deutschland_vorschlaege_fuer_den_deutschunterricht",
+    "checked_on": "2026-12-11",
+    "use_vi": "Văn hóa, điện ảnh, sân khấu và nghệ thuật. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  },
+  {
+    "id": "goethe-mwd-mehrsprachigkeit",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/mes.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Đa ngữ trong gia đình. Mục attested có dạng từ hoặc cách dùng được đối chiếu. Mục unverified tham chiếu chủ đề hoặc dạng bài."
+  }
+]

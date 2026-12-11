@@ -1,0 +1,362 @@
+[
+  {
+    "id": "exp:schreiben-1-redemittel:001",
+    "function_de": "Thema eingrenzen",
+    "function_vi": "Giới hạn chủ đề",
+    "form_de": "Im Folgenden geht es vor allem um die Frage, inwiefern …",
+    "meaning_vi": "Phần sau chủ yếu bàn về câu hỏi … đến mức nào.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:002",
+    "function_de": "Thema eingrenzen",
+    "function_vi": "Giới hạn chủ đề",
+    "form_de": "Für die Beurteilung dieser Frage kommt es vor allem darauf an, ob …",
+    "meaning_vi": "Để đánh giá vấn đề này, điều quan trọng nhất là liệu …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:003",
+    "function_de": "Anlass nennen",
+    "function_vi": "Nêu lý do bàn luận",
+    "form_de": "Die Debatte über … nehme ich zum Anlass, auch über … nachzudenken.",
+    "meaning_vi": "Cuộc tranh luận về … khiến tôi suy nghĩ thêm về …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:004",
+    "function_de": "Anlass nennen",
+    "function_vi": "Nêu lý do bàn luận",
+    "form_de": "Dass über … so kontrovers diskutiert wird, hängt auch damit zusammen, dass …",
+    "meaning_vi": "Việc … gây nhiều tranh cãi cũng có liên quan đến chuyện …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:005",
+    "function_de": "Position vertreten",
+    "function_vi": "Nêu lập trường",
+    "form_de": "Ich befürworte … insofern, als dadurch …",
+    "meaning_vi": "Tôi ủng hộ … ở chỗ điều đó giúp …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:006",
+    "function_de": "Position vertreten",
+    "function_vi": "Nêu lập trường",
+    "form_de": "Für mich ist … nur dann überzeugend, wenn auch … berücksichtigt wird.",
+    "meaning_vi": "Với tôi, … chỉ thuyết phục khi … cũng được tính đến.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:007",
+    "function_de": "Schwerpunkt setzen",
+    "function_vi": "Nhấn mạnh trọng tâm",
+    "form_de": "Ausschlaggebend ist für mich dabei, dass …",
+    "meaning_vi": "Yếu tố quyết định với tôi ở đây là …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:008",
+    "function_de": "Schwerpunkt setzen",
+    "function_vi": "Nhấn mạnh trọng tâm",
+    "form_de": "Besondere Aufmerksamkeit verdient in diesem Zusammenhang …",
+    "meaning_vi": "Trong mối liên hệ này, … đặc biệt đáng được quan tâm.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:009",
+    "function_de": "Ursache erklären",
+    "function_vi": "Giải thích nguyên nhân",
+    "form_de": "Die weite Verbreitung von … lässt sich unter anderem dadurch erklären, dass …",
+    "meaning_vi": "Sở dĩ … phổ biến rộng rãi một phần là vì …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:010",
+    "function_de": "Ursache erklären",
+    "function_vi": "Giải thích nguyên nhân",
+    "form_de": "Dass … so häufig vorkommt, dürfte mit … zusammenhängen.",
+    "meaning_vi": "Việc … xảy ra thường xuyên có lẽ liên quan đến …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:011",
+    "function_de": "Ursachen unterscheiden",
+    "function_vi": "Phân biệt các nguyên nhân",
+    "form_de": "Neben … spielt offenbar auch … eine Rolle.",
+    "meaning_vi": "Bên cạnh …, có vẻ … cũng đóng một vai trò.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:012",
+    "function_de": "Ursachen unterscheiden",
+    "function_vi": "Phân biệt các nguyên nhân",
+    "form_de": "Welcher Grund überwiegt, hängt davon ab, ob …",
+    "meaning_vi": "Nguyên nhân nào chiếm ưu thế còn tùy vào việc liệu …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:013",
+    "function_de": "Beispiel einführen",
+    "function_vi": "Đưa ví dụ",
+    "form_de": "Anschaulich wird das am Beispiel von …",
+    "meaning_vi": "Có thể thấy rõ điều đó qua ví dụ về …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:014",
+    "function_de": "Beispiel auswerten",
+    "function_vi": "Phân tích ví dụ",
+    "form_de": "An diesem Beispiel lässt sich erkennen, unter welchen Umständen …",
+    "meaning_vi": "Ví dụ này cho thấy trong những hoàn cảnh nào …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:015",
+    "function_de": "Erfahrung einordnen",
+    "function_vi": "Đặt trải nghiệm vào bối cảnh",
+    "form_de": "Aus eigener Erfahrung kann ich ergänzen, dass …",
+    "meaning_vi": "Từ trải nghiệm của mình, tôi có thể bổ sung rằng …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:016",
+    "function_de": "Erfahrung einordnen",
+    "function_vi": "Đặt trải nghiệm vào bối cảnh",
+    "form_de": "Meine Erfahrung mit … zeigt zumindest, dass …",
+    "meaning_vi": "Trải nghiệm của tôi với … ít nhất cho thấy rằng …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:017",
+    "function_de": "Alternative vorstellen",
+    "function_vi": "Giới thiệu phương án khác",
+    "form_de": "Als praktikable Alternative bietet sich … an.",
+    "meaning_vi": "Một phương án thay thế khả thi là …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:018",
+    "function_de": "Alternative begründen",
+    "function_vi": "Giải thích lý do chọn phương án khác",
+    "form_de": "Für … spricht vor allem, dass sich damit …",
+    "meaning_vi": "Điều có lợi cho … trước hết là nhờ đó có thể …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:019",
+    "function_de": "Voraussetzung benennen",
+    "function_vi": "Nêu điều kiện",
+    "form_de": "Damit diese Lösung im Alltag greift, braucht es …",
+    "meaning_vi": "Để giải pháp này có hiệu quả trong đời sống, cần …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:020",
+    "function_de": "Voraussetzung benennen",
+    "function_vi": "Nêu điều kiện",
+    "form_de": "Umsetzen ließe sich das vor allem dort, wo …",
+    "meaning_vi": "Phương án này có thể thực hiện được nhất ở những nơi …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:021",
+    "function_de": "Einwand aufnehmen",
+    "function_vi": "Tiếp thu ý kiến phản đối",
+    "form_de": "Der Einwand, dass …, ist nachvollziehbar. Dennoch bleibt offen, ob …",
+    "meaning_vi": "Ý kiến phản đối cho rằng … là dễ hiểu. Tuy vậy, vẫn còn câu hỏi liệu …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:022",
+    "function_de": "Einwand aufnehmen",
+    "function_vi": "Tiếp thu ý kiến phản đối",
+    "form_de": "Auch wenn … auf den ersten Blick wenig attraktiv wirkt, spricht … dafür.",
+    "meaning_vi": "Dù thoạt nhìn … có vẻ ít hấp dẫn, … vẫn là một điểm có lợi.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:023",
+    "function_de": "Reichweite begrenzen",
+    "function_vi": "Giới hạn phạm vi lập luận",
+    "form_de": "Dieses Argument greift vor allem in Fällen, in denen …",
+    "meaning_vi": "Lập luận này chủ yếu có sức thuyết phục trong những trường hợp …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:024",
+    "function_de": "Reichweite begrenzen",
+    "function_vi": "Giới hạn phạm vi lập luận",
+    "form_de": "Wie stark sich dieser Effekt bemerkbar macht, ist von … abhängig.",
+    "meaning_vi": "Mức độ thấy rõ của tác động này phụ thuộc vào …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:025",
+    "function_de": "Folge ableiten",
+    "function_vi": "Rút ra hệ quả",
+    "form_de": "Wenn sich … durchsetzt, dürfte das Folgen für … haben.",
+    "meaning_vi": "Nếu … trở nên phổ biến, điều đó có thể ảnh hưởng đến …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:026",
+    "function_de": "Folge ableiten",
+    "function_vi": "Rút ra hệ quả",
+    "form_de": "Eine unmittelbare Folge wäre, dass … künftig … müsste.",
+    "meaning_vi": "Một hệ quả trực tiếp là … sau này sẽ phải …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:027",
+    "function_de": "Wirkung einschränken",
+    "function_vi": "Giới hạn tác dụng",
+    "form_de": "Allein dadurch ließe sich das Problem nur teilweise lösen.",
+    "meaning_vi": "Chỉ bằng cách đó thì vấn đề mới được giải quyết một phần.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:028",
+    "function_de": "Vorteile gewichten",
+    "function_vi": "Cân nhắc mức độ lợi ích",
+    "form_de": "Besonders viel bringt die Maßnahme dort, wo …",
+    "meaning_vi": "Biện pháp này đặc biệt có ích ở những nơi …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:029",
+    "function_de": "Perspektive wechseln",
+    "function_vi": "Đổi góc nhìn",
+    "form_de": "Aus der Sicht der Betroffenen stellt sich vor allem die Frage, ob …",
+    "meaning_vi": "Từ góc nhìn của người chịu ảnh hưởng, câu hỏi chính là liệu …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:030",
+    "function_de": "Perspektive wechseln",
+    "function_vi": "Đổi góc nhìn",
+    "form_de": "Für Personen, die regelmäßig …, ist besonders relevant, dass …",
+    "meaning_vi": "Đối với những người thường xuyên …, điều đặc biệt quan trọng là …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:031",
+    "function_de": "Vergleich anstellen",
+    "function_vi": "So sánh",
+    "form_de": "Beide Ansätze erleichtern …, unterscheiden sich aber beim Aufwand.",
+    "meaning_vi": "Cả hai cách đều giúp … dễ hơn, song khác nhau về công sức bỏ ra.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:032",
+    "function_de": "Vergleich anstellen",
+    "function_vi": "So sánh",
+    "form_de": "Gemessen an … schneidet diese Lösung besser ab.",
+    "meaning_vi": "Xét theo …, giải pháp này cho kết quả tốt hơn.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:033",
+    "function_de": "Kompromiss vorschlagen",
+    "function_vi": "Đề xuất phương án dung hòa",
+    "form_de": "Ein vertretbarer Mittelweg bestünde darin, zunächst …",
+    "meaning_vi": "Một cách dung hòa có thể chấp nhận được là trước tiên …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:034",
+    "function_de": "Kompromiss vorschlagen",
+    "function_vi": "Đề xuất phương án dung hòa",
+    "form_de": "Eine Kombination aus … und … könnte unterschiedliche Bedürfnisse berücksichtigen.",
+    "meaning_vi": "Kết hợp … với … có thể đáp ứng những nhu cầu khác nhau.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:035",
+    "function_de": "Schlussfolgerung ziehen",
+    "function_vi": "Rút ra kết luận",
+    "form_de": "Aus diesen Überlegungen ergibt sich für mich, dass …",
+    "meaning_vi": "Từ những cân nhắc này, tôi rút ra rằng …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:036",
+    "function_de": "Schlussfolgerung ziehen",
+    "function_vi": "Rút ra kết luận",
+    "form_de": "Unter den genannten Möglichkeiten erscheint mir … am ehesten umsetzbar.",
+    "meaning_vi": "Trong các phương án đã nêu, tôi thấy … có khả năng thực hiện cao nhất.",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:037",
+    "function_de": "Ausblick geben",
+    "function_vi": "Nêu hướng tiếp theo",
+    "form_de": "Ob sich … langfristig bewährt, wird vor allem davon abhängen, wie …",
+    "meaning_vi": "Việc … có hiệu quả lâu dài hay không chủ yếu tùy cách …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:038",
+    "function_de": "Ausblick geben",
+    "function_vi": "Nêu hướng tiếp theo",
+    "form_de": "Ein sinnvoller nächster Schritt wäre, die Wirkung von … zu überprüfen.",
+    "meaning_vi": "Một bước tiếp theo hợp lý là kiểm tra tác dụng của …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:039",
+    "function_de": "Zur Diskussion einladen",
+    "function_vi": "Mời góp ý",
+    "form_de": "Mich würde interessieren, welche Erfahrungen andere mit … gemacht haben.",
+    "meaning_vi": "Tôi muốn biết những người khác đã có trải nghiệm thế nào với …",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-1-redemittel:040",
+    "function_de": "Zur Diskussion einladen",
+    "function_vi": "Mời góp ý",
+    "form_de": "Welche der genannten Möglichkeiten wäre für Ihren Alltag am ehesten geeignet?",
+    "meaning_vi": "Cách nào trong số những cách đã nêu phù hợp nhất với sinh hoạt hằng ngày của bạn?",
+    "source_id": "goethe-modellsatz-schreiben-1",
+    "verification_status": "unverified"
+  }
+]

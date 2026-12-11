@@ -1,0 +1,308 @@
+[
+  {
+    "id": "exp:schreiben-2-redemittel:001",
+    "function_de": "Anliegen einleiten",
+    "function_vi": "Mở đầu thư nêu việc cần trao đổi",
+    "form_de": "Ich möchte Sie frühzeitig darüber informieren, dass …",
+    "meaning_vi": "Tôi muốn báo sớm với quý vị rằng …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:002",
+    "function_de": "Anliegen einleiten",
+    "function_vi": "Mở đầu thư nêu việc cần trao đổi",
+    "form_de": "Zu unserer Vereinbarung vom … hätte ich eine Bitte.",
+    "meaning_vi": "Về thỏa thuận ngày … của chúng ta, tôi có một việc muốn nhờ.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:003",
+    "function_de": "Anliegen einleiten",
+    "function_vi": "Mở đầu thư nêu việc cần trao đổi",
+    "form_de": "Wegen einer kurzfristigen Änderung möchte ich … mit Ihnen abstimmen.",
+    "meaning_vi": "Vì có thay đổi sát thời điểm dự kiến, tôi muốn trao đổi với quý vị về …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:004",
+    "function_de": "Arbeitsstand schildern",
+    "function_vi": "Trình bày tiến độ",
+    "form_de": "Die Vorbereitungen für … sind abgeschlossen. Offen ist derzeit noch …",
+    "meaning_vi": "Phần chuẩn bị cho … đã xong. Hiện còn dang dở …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:005",
+    "function_de": "Arbeitsstand schildern",
+    "function_vi": "Trình bày tiến độ",
+    "form_de": "Als Nächstes steht … an, wofür ich voraussichtlich … benötige.",
+    "meaning_vi": "Tiếp theo cần làm …, việc này dự kiến sẽ cần …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:006",
+    "function_de": "Arbeitsstand schildern",
+    "function_vi": "Trình bày tiến độ",
+    "form_de": "Bislang konnte ich … erledigen. Für … fehlt mir noch …",
+    "meaning_vi": "Đến nay tôi đã làm xong … Với …, tôi vẫn còn thiếu …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:007",
+    "function_de": "Kapazität erklären",
+    "function_vi": "Giải thích giới hạn thời gian hoặc nguồn lực",
+    "form_de": "Da beide Aufgaben bis … fällig sind, kann ich … erst anschließend bearbeiten.",
+    "meaning_vi": "Vì cả hai việc đều đến hạn vào …, tôi chỉ có thể xử lý … sau đó.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:008",
+    "function_de": "Kapazität erklären",
+    "function_vi": "Giải thích giới hạn thời gian hoặc nguồn lực",
+    "form_de": "Mit den derzeitigen Mitteln kann ich nur einen Teil von … fristgerecht abschließen.",
+    "meaning_vi": "Với nguồn lực hiện có, tôi chỉ có thể hoàn thành đúng hạn một phần của …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:009",
+    "function_de": "Kapazität erklären",
+    "function_vi": "Giải thích giới hạn thời gian hoặc nguồn lực",
+    "form_de": "Ich hatte mit weniger Aufwand gerechnet und benötige nun zusätzliche Zeit für …",
+    "meaning_vi": "Tôi đã dự tính cần ít công sức hơn và giờ cần thêm thời gian cho …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:010",
+    "function_de": "Verständnis zeigen",
+    "function_vi": "Bày tỏ sự thông cảm",
+    "form_de": "Mir ist bewusst, dass die Änderung Ihre Planung erschwert.",
+    "meaning_vi": "Tôi hiểu thay đổi này khiến việc lên kế hoạch của quý vị khó hơn.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:011",
+    "function_de": "Verständnis zeigen",
+    "function_vi": "Bày tỏ sự thông cảm",
+    "form_de": "Ich kann gut nachvollziehen, dass … für Ihr Team Vorrang hat.",
+    "meaning_vi": "Tôi hiểu vì sao … được ưu tiên đối với nhóm của quý vị.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:012",
+    "function_de": "Verständnis zeigen",
+    "function_vi": "Bày tỏ sự thông cảm",
+    "form_de": "Bei der Suche nach einer Lösung möchte ich die Abläufe in Ihrer Abteilung berücksichtigen.",
+    "meaning_vi": "Khi tìm cách giải quyết, tôi muốn tính đến quy trình làm việc của bộ phận quý vị.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:013",
+    "function_de": "Um Verständnis bitten",
+    "function_vi": "Xin thông cảm",
+    "form_de": "Ich hoffe auf Ihr Verständnis dafür, dass ich unter diesen Umständen … verschieben muss.",
+    "meaning_vi": "Tôi mong quý vị thông cảm vì trong hoàn cảnh này tôi phải dời …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:014",
+    "function_de": "Um Verständnis bitten",
+    "function_vi": "Xin thông cảm",
+    "form_de": "Da sich … kurzfristig geändert hat, wäre ich Ihnen für etwas mehr Spielraum dankbar.",
+    "meaning_vi": "Vì … đã đột ngột thay đổi, tôi rất biết ơn nếu quý vị có thể linh động thêm một chút.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:015",
+    "function_de": "Sich entschuldigen",
+    "function_vi": "Xin lỗi trong thư",
+    "form_de": "Bitte entschuldigen Sie die Verzögerung bei der Bearbeitung von …",
+    "meaning_vi": "Mong quý vị thứ lỗi vì chậm xử lý …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:016",
+    "function_de": "Sich entschuldigen",
+    "function_vi": "Xin lỗi trong thư",
+    "form_de": "Ich bedauere, dass sich meine Änderung so kurzfristig auf Ihre Planung auswirkt.",
+    "meaning_vi": "Tôi rất tiếc vì thay đổi của tôi ảnh hưởng đến kế hoạch của quý vị vào phút chót.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:017",
+    "function_de": "Prioritäten klären",
+    "function_vi": "Làm rõ ưu tiên",
+    "form_de": "Könnten Sie mir sagen, welche der Aufgaben ich zuerst bearbeiten soll?",
+    "meaning_vi": "Quý vị có thể cho tôi biết nên xử lý việc nào trước không?",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:018",
+    "function_de": "Prioritäten klären",
+    "function_vi": "Làm rõ ưu tiên",
+    "form_de": "Wäre es aus Ihrer Sicht sinnvoll, … vorzuziehen und … später zu bearbeiten?",
+    "meaning_vi": "Theo quý vị, đẩy … lên trước và xử lý … sau có hợp lý không?",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:019",
+    "function_de": "Unterstützung erbitten",
+    "function_vi": "Xin hỗ trợ",
+    "form_de": "Könnte mich jemand aus dem Team vorübergehend bei … unterstützen?",
+    "meaning_vi": "Có ai trong nhóm có thể tạm thời hỗ trợ tôi về … không?",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:020",
+    "function_de": "Unterstützung erbitten",
+    "function_vi": "Xin hỗ trợ",
+    "form_de": "Für … bräuchte ich noch eine kurze Einweisung. Wäre das bis … möglich?",
+    "meaning_vi": "Với …, tôi còn cần được hướng dẫn ngắn. Quý vị có thể sắp xếp trước … được không?",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:021",
+    "function_de": "Zwischenlösung anbieten",
+    "function_vi": "Đề xuất giải pháp tạm thời",
+    "form_de": "Ich könnte Ihnen bis … einen Entwurf schicken und die Endfassung am … nachreichen.",
+    "meaning_vi": "Tôi có thể gửi bản nháp trước … và gửi bổ sung bản cuối vào …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:022",
+    "function_de": "Zwischenlösung anbieten",
+    "function_vi": "Đề xuất giải pháp tạm thời",
+    "form_de": "Bis die Frage geklärt ist, kann ich zumindest … vorbereiten.",
+    "meaning_vi": "Trong lúc chờ làm rõ vấn đề, ít nhất tôi có thể chuẩn bị …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:023",
+    "function_de": "Termin neu vereinbaren",
+    "function_vi": "Hẹn lại lịch",
+    "form_de": "Käme für Sie ein Ersatztermin am … infrage?",
+    "meaning_vi": "Lịch thay thế vào … có phù hợp với quý vị không?",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:024",
+    "function_de": "Termin neu vereinbaren",
+    "function_vi": "Hẹn lại lịch",
+    "form_de": "Für ein kurzes Gespräch wäre ich am … zwischen … und … erreichbar.",
+    "meaning_vi": "Để trao đổi ngắn, quý vị có thể liên hệ tôi vào …, từ … đến …",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:025",
+    "function_de": "Zustimmung erbitten",
+    "function_vi": "Xin chấp thuận",
+    "form_de": "Wenn Sie einverstanden sind, würde ich zunächst … und Sie danach über den Stand informieren.",
+    "meaning_vi": "Nếu quý vị đồng ý, tôi sẽ … trước rồi báo lại tiến độ.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:026",
+    "function_de": "Zustimmung erbitten",
+    "function_vi": "Xin chấp thuận",
+    "form_de": "Darf ich die Unterlagen auf diesem Weg einreichen?",
+    "meaning_vi": "Tôi có thể nộp giấy tờ theo cách này được không?",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:027",
+    "function_de": "Unterlagen ankündigen",
+    "function_vi": "Thông báo gửi giấy tờ",
+    "form_de": "Eine Übersicht der noch offenen Punkte füge ich dieser Nachricht bei.",
+    "meaning_vi": "Tôi gửi kèm bản tổng hợp những việc còn dang dở.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:028",
+    "function_de": "Unterlagen ankündigen",
+    "function_vi": "Thông báo gửi giấy tờ",
+    "form_de": "Die fehlende Bestätigung reiche ich nach, sobald sie mir vorliegt.",
+    "meaning_vi": "Tôi sẽ nộp bổ sung giấy xác nhận còn thiếu ngay khi nhận được.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:029",
+    "function_de": "Rückmeldung erbitten",
+    "function_vi": "Xin phản hồi",
+    "form_de": "Über eine kurze Rückmeldung zu meinem Vorschlag würde ich mich freuen.",
+    "meaning_vi": "Tôi rất mong nhận được phản hồi ngắn về đề xuất của mình.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:030",
+    "function_de": "Rückmeldung erbitten",
+    "function_vi": "Xin phản hồi",
+    "form_de": "Bitte geben Sie mir Bescheid, falls ich den Ablauf anders planen soll.",
+    "meaning_vi": "Xin báo cho tôi nếu tôi cần sắp xếp lại quy trình.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:031",
+    "function_de": "Gespräch anbieten",
+    "function_vi": "Đề nghị trao đổi",
+    "form_de": "Bei Bedarf können wir die Einzelheiten gern in einem kurzen Gespräch klären.",
+    "meaning_vi": "Nếu cần, chúng ta có thể trao đổi ngắn để làm rõ các chi tiết.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:032",
+    "function_de": "Stand mitteilen",
+    "function_vi": "Cập nhật tình hình",
+    "form_de": "Ich melde mich bis … mit einem aktualisierten Zeitplan.",
+    "meaning_vi": "Tôi sẽ liên hệ lại trước … với lịch trình cập nhật.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:033",
+    "function_de": "Dank ausdrücken",
+    "function_vi": "Bày tỏ lời cảm ơn",
+    "form_de": "Vielen Dank, dass Sie sich die Zeit nehmen, meinen Vorschlag zu prüfen.",
+    "meaning_vi": "Cảm ơn quý vị đã dành thời gian xem xét đề xuất của tôi.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:schreiben-2-redemittel:034",
+    "function_de": "Dank ausdrücken",
+    "function_vi": "Bày tỏ lời cảm ơn",
+    "form_de": "Für Ihre Unterstützung bei der Abstimmung danke ich Ihnen im Voraus.",
+    "meaning_vi": "Tôi xin cảm ơn trước vì quý vị hỗ trợ việc sắp xếp này.",
+    "source_id": "goethe-modellsatz-schreiben-2",
+    "verification_status": "unverified"
+  }
+]

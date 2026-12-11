@@ -18,7 +18,7 @@ type Entry = Bank["grammar"][number];
 const categories: Record<Entry["kind"], string> = {
   noun: "Danh từ", nounPhrase: "Cụm danh từ", verb: "Động từ", verbPhrase: "Cụm động từ",
   verbPreposition: "Động từ + giới từ", nounVerb: "Nomen-Verb-Verbindung",
-  adjective: "Tính từ", inherited: "Từ/cụm từ từ mindmap",
+  adjective: "Tính từ", adverb: "Trạng từ", inherited: "Từ/cụm từ từ mindmap",
 };
 
 const sections = [
@@ -31,13 +31,20 @@ const panel = "rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4
 const normalize = (value: string) => value.normalize("NFC").toLocaleLowerCase("de").trim().replace(/\s+/g, " ");
 const searchKey = (value: string) => normalize(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replaceAll("đ", "d");
 
+function Status({ status }: { status?: "attested" | "unverified" }) {
+  if (!status) return null;
+  return status === "attested"
+    ? <span className="ml-2 rounded-full bg-[var(--ok-soft)] px-2 py-0.5 text-xs font-semibold text-[var(--ok)]">Có nguồn</span>
+    : <span className="ml-2 rounded-full bg-[var(--warn-soft)] px-2 py-0.5 text-xs font-semibold text-[var(--warn)]">Chưa kiểm</span>;
+}
+
 function LexicalList({ entries }: { entries: Entry[] }) {
   return (
     <ul className="grid gap-3 sm:grid-cols-2">
       {entries.map((entry) => (
-        <li key={entry.id} className={panel}>
+        <li key={entry.id} className={panel + " min-w-0 [overflow-wrap:anywhere]"}>
           <p className="text-sm font-medium text-[var(--brand)]">{categories[entry.kind]}</p>
-          <p lang="de" className="mt-1 font-bold">{entry.de}</p>
+          <p lang="de" className="mt-1 font-bold">{entry.de}<Status status={entry.status} /></p>
           <p>{entry.vi}</p>
           {entry.grammar && <p className="mt-2 text-sm">{entry.grammar}</p>}
           {entry.examples?.map((example, index) => (
@@ -196,7 +203,7 @@ export default function GoetheBank({ themes, grammar, redemittel, chains }: Prop
       {section === "redemittel" && <ul className="grid gap-3 sm:grid-cols-2">
         {redemittel.map((item) => <li className={panel} key={item.id}>
           <p className="text-sm font-semibold text-[var(--brand)]">{item.skill}</p>
-          <p lang="de" className="mt-1 font-bold">{item.de}</p><p>{item.vi}</p>
+          <p lang="de" className="mt-1 font-bold">{item.de}<Status status={(item as { status?: "attested" | "unverified" }).status} /></p><p>{item.vi}</p>
           {item.function && <p className="mt-2 text-sm">{item.function}</p>}
         </li>)}
       </ul>}

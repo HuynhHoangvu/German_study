@@ -1,0 +1,110 @@
+[
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:001",
+    "function_de": "Um das Wort bitten",
+    "function_vi": "Xin lượt nói",
+    "form_de": "Darf ich an dieser Stelle einen Gedanken ergänzen?",
+    "meaning_vi": "Tôi có thể bổ sung một ý ở chỗ này không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:002",
+    "function_de": "Das Wort übergeben",
+    "function_vi": "Mời người kia nói",
+    "form_de": "Mich interessiert, wie Sie diesen Punkt einschätzen.",
+    "meaning_vi": "Tôi muốn nghe bạn đánh giá thế nào về điểm này.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:003",
+    "function_de": "Aussage überprüfen",
+    "function_vi": "Xác nhận lại lời vừa nghe",
+    "form_de": "Wenn ich Sie richtig verstehe, wäre … für Sie erst dann sinnvoll, wenn …",
+    "meaning_vi": "Nếu tôi hiểu đúng, với bạn … chỉ hợp lý khi …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:004",
+    "function_de": "Nach einem Maßstab fragen",
+    "function_vi": "Hỏi tiêu chí đánh giá",
+    "form_de": "Woran würden Sie festmachen, ob die Maßnahme erfolgreich ist?",
+    "meaning_vi": "Bạn sẽ dựa vào tiêu chí nào để đánh giá biện pháp có thành công không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:005",
+    "function_de": "Vorschlag konkretisieren",
+    "function_vi": "Cụ thể hóa đề xuất",
+    "form_de": "Wie wäre es, wenn wir zuerst … erproben und danach gemeinsam entscheiden, ob …?",
+    "meaning_vi": "Hay là chúng ta thử … trước rồi cùng quyết định xem có … không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:006",
+    "function_de": "Gedankenexperiment anbieten",
+    "function_vi": "Mời xét một giả định",
+    "form_de": "Nehmen wir einmal an, dass … bereits umgesetzt wäre. Was würde sich für … ändern?",
+    "meaning_vi": "Giả sử … đã được thực hiện. Điều gì sẽ thay đổi đối với …?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:007",
+    "function_de": "Gewichtung klären",
+    "function_vi": "Làm rõ ưu tiên",
+    "form_de": "Würden Sie … auch dann höher gewichten, wenn die Kosten dafür steigen?",
+    "meaning_vi": "Bạn vẫn sẽ coi trọng … hơn nếu chi phí cho việc đó tăng lên chứ?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:008",
+    "function_de": "Einwand einordnen",
+    "function_vi": "Đặt ý phản đối vào bối cảnh",
+    "form_de": "Ich würde diesen Einwand vor allem auf Situationen beziehen, in denen …",
+    "meaning_vi": "Tôi sẽ áp dụng ý phản đối này chủ yếu cho những tình huống …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:009",
+    "function_de": "Wortmeldung aufgreifen",
+    "function_vi": "Tiếp nối ý vừa nêu",
+    "form_de": "Der Punkt, den Sie gerade angesprochen haben, spricht dafür, auch … einzubeziehen.",
+    "meaning_vi": "Điểm bạn vừa nêu cho thấy cũng nên tính đến …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:010",
+    "function_de": "Entscheidung vertagen",
+    "function_vi": "Hoãn quyết định",
+    "form_de": "Bevor wir uns festlegen, sollten wir klären, wie viel Aufwand … tatsächlich verursacht.",
+    "meaning_vi": "Trước khi quyết định, chúng ta nên làm rõ … thực tế tốn bao nhiêu công sức.",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:011",
+    "function_de": "Alternative zurückstellen",
+    "function_vi": "Tạm gác một phương án",
+    "form_de": "Dann könnten wir … zunächst zurückstellen und uns auf … konzentrieren.",
+    "meaning_vi": "Vậy ta có thể tạm gác … và tập trung vào …",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:sprechen-2-interaktion-redemittel:012",
+    "function_de": "Ergebnis bestätigen",
+    "function_vi": "Xác nhận kết quả thảo luận",
+    "form_de": "Können wir als Ergebnis festhalten, dass wir zunächst … befürworten?",
+    "meaning_vi": "Chúng ta có thể kết luận rằng trước mắt cả hai ủng hộ … không?",
+    "source_id": "goethe-modellsatz-sprechen-2",
+    "verification_status": "unverified"
+  }
+]
