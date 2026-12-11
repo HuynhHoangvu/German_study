@@ -109,6 +109,8 @@ function ObjectiveModule({ parts, skill, examId, strict, active }: {
   const expired = strict && seconds === 0 && !submitted;
   const locked = submitted || (strict && (!deadline || expired));
   const part = parts[partIndex];
+  const reading = skill === "lesen";
+  const [sheet, setSheet] = useState(false);
   const total = parts.reduce((sum, item) => sum + item.questions.length, 0);
   const perPart = parts.map((item, index) => item.questions.filter((question, offset) => {
     const key = review?.answers[index]?.[offset];
@@ -184,15 +186,24 @@ function ObjectiveModule({ parts, skill, examId, strict, active }: {
       {skill === "hoeren" && active && (!strict || !submitted) && <AudioTrack key={partIndex}
         countTracks={part.trackCount} scripts={review?.scripts[partIndex] ?? []} attempt={attempt}
         id={id} examId={examId} partIndex={partIndex} expected={part.plays ?? 1} strict={strict} locked={locked} />}
-      {skill === "lesen" && <div lang="de" className="mb-5 space-y-3 rounded-xl bg-[var(--brand-soft)] p-4">
-        {part.texts.map((passage) => <p key={passage} className="whitespace-pre-line">{passage}</p>)}
-      </div>}
       {skill === "hoeren" && (!strict || submitted) && <details className="my-4" onToggle={(event) => {
         if (event.currentTarget.open && !review) void getReview();
       }}>
         <summary className="cursor-pointer font-semibold">Bản chép lời</summary>
         <div lang="de" className="mt-2 space-y-3">{review?.scripts[partIndex]?.map((passage) => <p key={passage} className="whitespace-pre-line">{passage}</p>)}</div>
       </details>}
+      <div className={reading ? "lg:grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start lg:gap-6" : ""}>
+      {reading && <aside lang="de" aria-label="Bài đọc" className="hidden space-y-3 rounded-xl bg-[var(--brand-soft)] p-4 lg:sticky lg:top-14 lg:block lg:max-h-[calc(100vh-5rem)] lg:overflow-y-auto">
+        {part.texts.map((passage) => <p key={passage} className="whitespace-pre-line">{passage}</p>)}
+      </aside>}
+      <div className="min-w-0">
+      <nav aria-label="Bảng số câu" className="sticky top-0 z-10 -mx-1 mb-3 flex flex-wrap gap-1.5 bg-[var(--surface)] px-1 py-2 md:top-11">
+        {part.questions.map((question, index) => {
+          const questionId = answerKeyId(question, partIndex, index);
+          const tone = attempt.flags?.includes(questionId) ? "border-[var(--warn)] bg-[var(--warn-soft)] text-[var(--warn)]" : answers[questionId] !== undefined ? "border-[var(--accent)] bg-[var(--accent-soft)] text-[var(--accent)]" : "border-[var(--border)]";
+          return <a key={questionId} href={"#q-" + questionId} className={"flex h-9 min-w-9 items-center justify-center rounded-lg border px-1 text-sm font-semibold " + tone}>{ordered + index + 1}</a>;
+        })}
+      </nav>
       <div lang="de" className="space-y-4">
         {part.questions.map((question, index) => {
           const questionId = answerKeyId(question, partIndex, index);
@@ -200,7 +211,7 @@ function ObjectiveModule({ parts, skill, examId, strict, active }: {
           const answerKey = review?.answers[partIndex]?.[index];
           const flagged = attempt.flags?.includes(questionId) ?? false;
           const chosen = answers[questionId];
-          return <fieldset key={questionId} className={"q " + (flagged ? "flagged" : chosen !== undefined ? "done" : "")}>
+          return <fieldset id={"q-" + questionId} key={questionId} className={"scroll-mt-24 q " + (flagged ? "flagged" : chosen !== undefined ? "done" : "")}>
             <legend className="pr-2 font-semibold">{ordered + index + 1}. {question.prompt}</legend>
             {options.map((option, offset) => <label key={option} className={"opt " + (answerKey && submitted ? (offset === answerKey.answer ? "ok" : chosen === optionValue(question, offset) ? "bad" : "") : "")}>
               <input className="mt-1" type="radio" name={group + questionId} checked={answers[questionId] === optionValue(question, offset)} disabled={locked}
@@ -219,7 +230,16 @@ function ObjectiveModule({ parts, skill, examId, strict, active }: {
           </fieldset>;
         })}
       </div>
+      </div>
+      </div>
     </article>}
+    {reading && <>
+      <button type="button" onClick={() => setSheet(!sheet)} aria-expanded={sheet}
+        className={"fixed right-4 z-40 rounded-full " + (sheet ? "bottom-[calc(55vh+4.5rem)]" : "bottom-20") + " bg-[var(--brand)] px-4 py-2.5 text-sm font-semibold text-white shadow-lg lg:hidden"}>{sheet ? "Đóng bài đọc" : "Xem bài đọc"}</button>
+      {sheet && <aside lang="de" aria-label="Bài đọc" className="fixed inset-x-0 bottom-16 z-30 h-[55vh] space-y-3 overflow-y-auto rounded-t-2xl border-t border-[var(--border)] bg-[var(--surface)] p-4 pb-16 shadow-2xl lg:hidden">
+        {part.texts.map((passage) => <p key={passage} className="whitespace-pre-line">{passage}</p>)}
+      </aside>}
+    </>}
     <div className="flex flex-wrap items-center gap-3">
       {partIndex + 1 < parts.length && (!strict || deadline) && <button type="button" className={button} onClick={() => setPartIndex(partIndex + 1)}>Phần tiếp theo</button>}
       {error && <p role="status">{error} <button type="button" className={button} onClick={() => submitted ? void getReview() : expired ? void grade() : setError("")}>Thử lại</button></p>}

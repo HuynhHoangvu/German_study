@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exp:wissenschaft-verben-lexicon:001",
+    "topic_id": "wissenschaft",
+    "kind": "verb",
+    "display_de": "forschen",
+    "lemma_de": "forschen",
+    "vi": "nghiên cứu",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-hoeren-2",
+    "verification_status": "attested"
+  },
+  {
+    "id": "exp:wissenschaft-verben-lexicon:002",
+    "topic_id": "wissenschaft",
+    "kind": "verb",
+    "display_de": "replizieren",
+    "lemma_de": "replizieren",
+    "vi": "lặp lại nghiên cứu để kiểm chứng",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-deutschstunde-forschung",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:wissenschaft-verben-lexicon:003",
+    "topic_id": "wissenschaft",
+    "kind": "verb",
+    "display_de": "quantifizieren",
+    "lemma_de": "quantifizieren",
+    "vi": "định lượng",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-deutschstunde-forschung",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:wissenschaft-verben-lexicon:004",
+    "topic_id": "wissenschaft",
+    "kind": "verb",
+    "display_de": "herleiten",
+    "lemma_de": "herleiten",
+    "vi": "suy ra từ căn cứ đã biết",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-deutschstunde-forschung",
+    "verification_status": "unverified"
+  }
+]

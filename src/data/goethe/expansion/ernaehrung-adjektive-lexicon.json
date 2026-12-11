@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exp:ernaehrung-adjektive-lexicon:001",
+    "topic_id": "ernaehrung",
+    "kind": "adjective",
+    "display_de": "genussvoll",
+    "lemma_de": "genussvoll",
+    "vi": "đầy thích thú khi thưởng thức",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "attested"
+  },
+  {
+    "id": "exp:ernaehrung-adjektive-lexicon:002",
+    "topic_id": "ernaehrung",
+    "kind": "adjective",
+    "display_de": "ballaststoffreich",
+    "lemma_de": "ballaststoffreich",
+    "vi": "giàu chất xơ",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:ernaehrung-adjektive-lexicon:003",
+    "topic_id": "ernaehrung",
+    "kind": "adverb",
+    "display_de": "zwischendurch",
+    "lemma_de": "zwischendurch",
+    "vi": "vào lúc xen giữa các hoạt động hoặc bữa ăn",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:ernaehrung-adjektive-lexicon:004",
+    "topic_id": "ernaehrung",
+    "kind": "adverb",
+    "display_de": "größtenteils",
+    "lemma_de": "größtenteils",
+    "vi": "phần lớn",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  }
+]

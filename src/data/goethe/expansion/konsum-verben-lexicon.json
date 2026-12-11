@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exp:konsum-verben-lexicon:001",
+    "topic_id": "konsum",
+    "kind": "verb",
+    "display_de": "konsumieren",
+    "lemma_de": "konsumieren",
+    "vi": "tiêu dùng",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "attested"
+  },
+  {
+    "id": "exp:konsum-verben-lexicon:002",
+    "topic_id": "konsum",
+    "kind": "verb",
+    "display_de": "bevorzugen",
+    "lemma_de": "bevorzugen",
+    "vi": "ưa chuộng hơn",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "attested"
+  },
+  {
+    "id": "exp:konsum-verben-lexicon:003",
+    "topic_id": "konsum",
+    "kind": "verb",
+    "display_de": "reklamieren",
+    "lemma_de": "reklamieren",
+    "vi": "khiếu nại về hàng hóa hoặc dịch vụ",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:konsum-verben-lexicon:004",
+    "topic_id": "konsum",
+    "kind": "verb",
+    "display_de": "abbuchen",
+    "lemma_de": "abbuchen",
+    "vi": "trích tiền khỏi tài khoản",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  }
+]

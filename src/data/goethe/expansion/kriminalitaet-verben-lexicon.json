@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exp:kriminalitaet-verben-lexicon:001",
+    "topic_id": "kriminalitaet",
+    "kind": "verb",
+    "display_de": "klauen",
+    "lemma_de": "klauen",
+    "vi": "ăn cắp, cách nói thân mật",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-notfall",
+    "verification_status": "attested"
+  },
+  {
+    "id": "exp:kriminalitaet-verben-lexicon:002",
+    "topic_id": "kriminalitaet",
+    "kind": "verb",
+    "display_de": "festnehmen",
+    "lemma_de": "festnehmen",
+    "vi": "bắt giữ",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-sicherheit",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:kriminalitaet-verben-lexicon:003",
+    "topic_id": "kriminalitaet",
+    "kind": "verb",
+    "display_de": "vernehmen",
+    "lemma_de": "vernehmen",
+    "vi": "thẩm vấn",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-sicherheit",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:kriminalitaet-verben-lexicon:004",
+    "topic_id": "kriminalitaet",
+    "kind": "verb",
+    "display_de": "freisprechen",
+    "lemma_de": "freisprechen",
+    "vi": "tuyên vô tội",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-sicherheit",
+    "verification_status": "unverified"
+  }
+]

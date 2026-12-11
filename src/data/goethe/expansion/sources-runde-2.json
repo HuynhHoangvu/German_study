@@ -1,0 +1,205 @@
+[
+  {
+    "id": "goethe-2-demokratie",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/miteinander_reden",
+    "checked_on": "2026-12-11",
+    "use_vi": "Quyền cơ bản, thiểu số và thảo luận chính trị."
+  },
+  {
+    "id": "goethe-2-mindestlohn",
+    "kind": "official_editorial",
+    "url": "https://www.goethe.de/ins/fr/de/kultur-alt-nicht-loeschen/soc/jip/23146047.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Bài viết về lương tối thiểu, giá cả và sức mua."
+  },
+  {
+    "id": "goethe-2-helfen",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdownload&file_ID=3382&tlm_ID=1609#page=2",
+    "checked_on": "2026-12-11",
+    "use_vi": "Phiếu học Freizeit / Helfen về hoạt động tình nguyện."
+  },
+  {
+    "id": "goethe-2-freizeit",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/fre.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Đời sống thành thị, nông thôn và các hoạt động giải trí."
+  },
+  {
+    "id": "goethe-2-freundschaft-pdf",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/resources/files/pdf276/goethe_geschichten_3_handreichung-fuer-lehrkraefte-v1.pdf#page=1",
+    "checked_on": "2026-12-11",
+    "use_vi": "Tài liệu hướng dẫn thảo luận về tình bạn."
+  },
+  {
+    "id": "goethe-2-mode",
+    "kind": "official_editorial",
+    "url": "https://www.goethe.de/prj/zei/de/art/23583032.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Bài viết về thời trang tái chế, phong cách và phụ kiện."
+  },
+  {
+    "id": "goethe-2-sport-podcast",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/ins/in/de/unt/afs/ges.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Podcast kèm chú giải từ vựng về bóng đá."
+  },
+  {
+    "id": "goethe-2-tierheim",
+    "kind": "official_editorial",
+    "url": "https://www.goethe.de/prj/jad/de/umw/25860761.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Bài phỏng vấn về nơi tiếp nhận và chăm sóc động vật."
+  },
+  {
+    "id": "goethe-2-sicherheit",
+    "kind": "official_information",
+    "url": "https://www.goethe.de/ins/de/de/kur/srd/run/inf.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Mục Sicherheit về an ninh công cộng và thông tin khẩn cấp."
+  },
+  {
+    "id": "goethe-2-pflege-szenario",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/magazin-sprache/22146863.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Tình huống giao tiếp trong công việc điều dưỡng."
+  },
+  {
+    "id": "goethe-2-gesundheit",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/ges.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Từ vựng về sức khỏe, khám và phòng bệnh."
+  },
+  {
+    "id": "goethe-2-notfall",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/mwd/de/idl/not.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Từ vựng về tình huống khẩn cấp."
+  },
+  {
+    "id": "goethe-2-lesen-1",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=9",
+    "checked_on": "2026-12-11",
+    "use_vi": "Modellsatz Erwachsene, Lesen Teil 1 về lối sống tối giản."
+  },
+  {
+    "id": "goethe-2-lesen-5",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=16",
+    "checked_on": "2026-12-11",
+    "use_vi": "Modellsatz Erwachsene, Lesen Teil 5 về quy chế đào tạo đại học."
+  },
+  {
+    "id": "goethe-2-hoeren-1",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=38",
+    "checked_on": "2026-12-11",
+    "use_vi": "Modellsatz Erwachsene, bản chép lời Hören Teil 1."
+  },
+  {
+    "id": "goethe-2-freundschaft-ponder",
+    "kind": "official_editorial",
+    "url": "https://www.goethe.de/prj/tbp/en/rbb/udf.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Bài giới thiệu podcast về tình bạn và biểu hiện tình cảm."
+  },
+  {
+    "id": "goethe-2-netzwerk",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/de/spr/sbp/k26/net.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Học liệu Netzwerk và duy trì tình bạn."
+  },
+  {
+    "id": "goethe-2-deutschlandheft",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/resources/files/pdf352/goethe-institut_mein-deutschlandheft-v1.pdf#page=77",
+    "checked_on": "2026-12-11",
+    "use_vi": "Mein Deutschlandheft, từ vựng trong cuộc gọi khẩn cấp."
+  },
+  {
+    "id": "goethe-2-freizeit-unterricht",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/freizeit_in_deutschland_zwoelf_vorschlaege_fuer_den_unterricht",
+    "checked_on": "2026-12-11",
+    "use_vi": "Học liệu về cách dành thời gian rảnh."
+  },
+  {
+    "id": "goethe-2-fussball",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/stg/de/mat/mfu.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Học liệu bóng đá của Step into German."
+  },
+  {
+    "id": "goethe-2-jugendpolitik",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/de/unterrichtsmaterial/reihe/jugendliche_und/politik_fuer_die_jugend",
+    "checked_on": "2026-12-11",
+    "use_vi": "Học liệu về sự tham gia chính trị."
+  },
+  {
+    "id": "goethe-2-mode-arbeitsblatt",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/prj/dlp/dlapi/v1/index.cfm?endpoint=%2Ftlm%2Fdownload&file_ID=14626&tlm_ID=619#page=7",
+    "checked_on": "2026-12-11",
+    "use_vi": "Phiếu bài tập về cách ăn mặc và ngoại hình."
+  },
+  {
+    "id": "goethe-2-arbeit-beruf",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/ins/hon/de/spr/ueb/aub.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Học liệu nghề nghiệp và giới thiệu nội dung từ các đài truyền thông công."
+  },
+  {
+    "id": "goethe-2-niveaustufen",
+    "kind": "official_information",
+    "url": "https://www.goethe.de/ins/de/de/m/spr/kur/stu.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Mô tả khả năng giao tiếp bằng tiếng Đức theo CEFR."
+  },
+  {
+    "id": "goethe-2-pflege-curriculum",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/pro/relaunch/prf/en/Curriculum_DaF_Pflegeberufe.pdf#page=19",
+    "checked_on": "2026-12-11",
+    "use_vi": "Khung học tiếng Đức chuyên ngành điều dưỡng."
+  },
+  {
+    "id": "goethe-2-pflege-kurs",
+    "kind": "official_learning_material",
+    "url": "https://www.goethe.de/ins/de/de/m/kur/dfb/dfp.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Mô tả khóa học tiếng Đức điều dưỡng."
+  },
+  {
+    "id": "goethe-2-hoeren-2",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=39",
+    "checked_on": "2026-12-11",
+    "use_vi": "Modellsatz Erwachsene, Hören Teil 2 về nghiên cứu và nông nghiệp."
+  },
+  {
+    "id": "goethe-2-hoeren-3",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=40",
+    "checked_on": "2026-12-11",
+    "use_vi": "Modellsatz Erwachsene, Hören Teil 3 về các hình thức sống chung."
+  },
+  {
+    "id": "goethe-2-hoeren-4",
+    "kind": "official_exam_sample",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf#page=41",
+    "checked_on": "2026-12-11",
+    "use_vi": "Modellsatz Erwachsene, Hören Teil 4 về phương pháp làm việc."
+  }
+]

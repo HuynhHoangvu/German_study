@@ -1,0 +1,62 @@
+[
+  {
+    "id": "exp:konsum-adjektive-lexicon:001",
+    "topic_id": "konsum",
+    "kind": "adjective",
+    "display_de": "kostengünstig",
+    "lemma_de": "kostengünstig",
+    "vi": "ít tốn kém",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "attested"
+  },
+  {
+    "id": "exp:konsum-adjektive-lexicon:002",
+    "topic_id": "konsum",
+    "kind": "adjective",
+    "display_de": "umtauschbar",
+    "lemma_de": "umtauschbar",
+    "vi": "có thể đổi trả",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:konsum-adjektive-lexicon:003",
+    "topic_id": "konsum",
+    "kind": "adverb",
+    "display_de": "probeweise",
+    "lemma_de": "probeweise",
+    "vi": "để dùng thử",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  },
+  {
+    "id": "exp:konsum-adjektive-lexicon:004",
+    "topic_id": "konsum",
+    "kind": "adverb",
+    "display_de": "vergleichsweise",
+    "lemma_de": "vergleichsweise",
+    "vi": "tương đối khi so sánh",
+    "article": null,
+    "plural_de": null,
+    "plural_status": null,
+    "preposition_de": null,
+    "governed_case": null,
+    "source_id": "goethe-2-lesen-1",
+    "verification_status": "unverified"
+  }
+]

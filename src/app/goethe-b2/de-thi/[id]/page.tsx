@@ -13,7 +13,7 @@ export default async function GoetheExamPage({ params }: { params: Promise<{ id:
   const paper = bank.exams.find((item) => item.id === id);
   if (!paper) notFound();
   return (
-    <div className="mx-auto max-w-4xl space-y-6 px-4 py-8 sm:px-6 sm:py-12">
+    <div className="mx-auto max-w-6xl space-y-6 px-4 py-8 sm:px-6 sm:py-12">
       <header>
         <Link href="/goethe-b2/de-thi" className="underline">Ngân hàng đề</Link>
         <p className="mt-5 font-semibold text-[var(--brand)]">{id === "m01" ? "M01 · Bộ đề bàn giao" : "Modelltest " + id.split("-").at(-1)} · Đề tự biên soạn</p>
