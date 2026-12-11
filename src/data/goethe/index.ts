@@ -6,6 +6,11 @@ import { themeRows } from "./themes";
 import { lexicalRows, upgradeChains, addedRedemittel } from "./lexicon";
 import { exam } from "./exam";
 import { environment } from "./environment";
+import { freizeit } from "./freizeit";
+import { konsum } from "./konsum";
+import { kultur } from "./kultur";
+import { reisen } from "./reisen";
+import { wohnen } from "./wohnen";
 import { digital } from "./digital";
 import { workPaper } from "./work";
 import { health } from "./health";
@@ -176,7 +181,7 @@ const flashcards = unique([...themes.flatMap((t) => t.entries), ...grammar], (en
 const collocations = unique(themes.flatMap((theme) => theme.entries).filter((item) =>
   item.kind === "verbPhrase" || item.kind === "nounVerb"), (entry) => entry.de);
 
-const exams = [environment, digital, workPaper, exam, health, mobility, importedExam];
+const exams = [environment, digital, workPaper, exam, health, mobility, freizeit, wohnen, reisen, konsum, kultur, importedExam];
 
 export const bank = {
   schemaVersion: 1,
