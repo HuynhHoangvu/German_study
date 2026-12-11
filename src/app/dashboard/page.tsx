@@ -181,7 +181,7 @@ export default function DashboardPage() {
         </div>
 
         <Link
-          href="/de-thi"
+          href="/goethe-b2/de-thi"
           className="flex items-center justify-between rounded-2xl border border-[var(--border)] bg-[var(--brand)] text-white p-4 sm:p-5 mb-6 hover:opacity-90 transition-opacity"
         >
           <div>

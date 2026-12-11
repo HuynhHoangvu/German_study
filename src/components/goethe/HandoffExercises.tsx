@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { handoff } from "@/data/goethe/handoff";
 import { saveResults } from "@/lib/goetheProgress";
 
@@ -14,13 +14,17 @@ const fields = [
   ["preposition_de", "Giới từ"], ["governed_case", "Cách"], ["accepted_de", "Đáp án"],
 ] as const;
 
-function Drill({ exercise }: { exercise: Exercise }) {
+type Judge = "yes" | "no";
+
+function Drill({ exercise, judged, onJudge }: { exercise: Exercise; judged?: Judge; onJudge: (result: Judge) => void }) {
   const [values, setValues] = useState<Record<string, string>>({});
-  const [judge, setJudge] = useState<"yes" | "no" | null>(null);
+  const [edited, setEdited] = useState<Judge | null | undefined>(undefined);
+  const judge = edited === undefined ? judged ?? null : edited;
+  const setJudge = (result: Judge | null) => { setEdited(result); if (result) onJudge(result); };
   const answer = exercise.answer;
   if (!answer) return <article id={exercise.id} className={panel + " scroll-mt-28"}>
     <h3 lang="de" className="font-semibold">{exercise.prompt_de}</h3><p>{exercise.prompt_vi}</p>
-    <details className="mt-2">
+    <details className="mt-2" onToggle={(event) => event.currentTarget.open && !judged && onJudge("yes")}>
       <summary className="cursor-pointer">Gợi ý và tiêu chí</summary>
       <p lang="de">{exercise.cues_de?.join(" · ")}</p><p>{exercise.feedback_vi}</p>
     </details>
@@ -55,7 +59,7 @@ function Drill({ exercise }: { exercise: Exercise }) {
       </label>)}
       <button className={button}>Kiểm tra đáp án</button>
     </form>
-    {judge && <p className="mt-2" role="status">
+    {judge && <p className={"mt-3 rounded-lg p-3 " + (judge === "yes" ? "res-ok" : "res-bad")} role="status">
       {judge === "yes" ? "Đúng" : "Xem lại chính tả, chữ hoa hoặc cấu trúc"} · <b lang="de">{keys.map(([key]) => {
         const solution = answer[key];
         return Array.isArray(solution) ? solution.join(" / ") : solution;
@@ -68,24 +72,61 @@ export default function HandoffExercises({ exercises, grammar, topics, initial }
   exercises: typeof handoff.exercises; grammar: typeof handoff.grammar; topics: typeof handoff.topics; initial?: string;
 }) {
   const [topic, setTopic] = useState(initial ?? "umwelt");
+  const [index, setIndex] = useState(0);
+  const [judged, setJudged] = useState<Record<string, Judge>>({});
+  const next = useRef<HTMLButtonElement>(null);
   const related = exercises.filter((exercise) => topic === "grammar" ? exercise.topic_id === null : exercise.topic_id === topic);
-  return <section className="space-y-5">
+  const finished = index >= related.length;
+  const exercise = related[index];
+  const lesson = exercise && grammar.find((item) => item.id === exercise.ref_id);
+  const right = related.filter((item) => judged[item.id] === "yes").length;
+  const wrong = related.filter((item) => judged[item.id] === "no");
+  const go = (to: number) => { setIndex(Math.max(0, Math.min(to, related.length))); window.scrollTo({ top: 0 }); };
+  const answered = exercise && judged[exercise.id];
+
+  useEffect(() => { if (answered) next.current?.focus(); }, [answered]);
+
+  return <section className="space-y-4">
     <label className="block font-semibold">Nội dung
-      <select className={button + " mt-2 block w-full"} value={topic} onChange={(event) => setTopic(event.target.value)}>
+      <select className={button + " mt-2 block w-full"} value={topic} onChange={(event) => { setTopic(event.target.value); setIndex(0); }}>
         <option value="grammar">Ngữ pháp B2 · 12 bài</option>
         {topics.map((item) => <option key={item.id} value={item.id}>{item.vi} · {item.de}</option>)}
       </select>
     </label>
-    {related.map((exercise) => {
-      const lesson = grammar.find((item) => item.id === exercise.ref_id);
-      return <div key={exercise.id} className="space-y-2">
+
+    <nav aria-label="Danh sách câu" className="flex gap-2 overflow-x-auto pb-1">
+      {related.map((item, number) => {
+        const state = judged[item.id];
+        const tone = state === "yes" ? "border-[var(--ok)] bg-[var(--ok-soft)] text-[var(--ok)]" : state === "no" ? "border-[var(--bad)] bg-[var(--bad-soft)] text-[var(--bad)]" : "border-[var(--border)]";
+        return <button key={item.id} type="button" onClick={() => go(number)} aria-current={number === index ? "step" : undefined}
+          className={"h-10 w-10 shrink-0 rounded-lg border text-sm font-semibold " + tone + (number === index ? " ring-2 ring-[var(--accent)]" : "")}>{number + 1}</button>;
+      })}
+    </nav>
+
+    {finished ? <div className={panel + " space-y-3"}>
+      <h2 className="text-xl font-bold">Xong {related.length} câu</h2>
+      <p>Đúng {right} · Sai {wrong.length} · Chưa làm {related.length - right - wrong.length}</p>
+      <div className="flex flex-wrap gap-2">
+        {wrong.length > 0 && <button type="button" className={button} onClick={() => go(related.indexOf(wrong[0]))}>Làm lại câu sai đầu tiên</button>}
+        <button type="button" className={button} onClick={() => { setJudged({}); go(0); }}>Làm lại từ đầu</button>
+        <Link className={button} href="/goethe-b2/lo-trinh#so-loi">Mở Fehlerbuch</Link>
+      </div>
+    </div> : <>
+      <p className="text-sm text-neutral-500">Câu {index + 1}/{related.length}</p>
+      <div key={exercise.id} className="space-y-2">
         {lesson && <details id={lesson.id} className={panel + " scroll-mt-28"} open>
           <summary className="cursor-pointer font-semibold">{lesson.vi} · <span lang="de">{lesson.de}</span></summary>
           <p className="mt-2">{lesson.rule_vi}</p><p lang="de">{lesson.example_de}</p><p>{lesson.example_vi}</p>
         </details>}
-        <Drill exercise={exercise} />
-      </div>;
-    })}
-    <Link className="underline" href="/goethe-b2/lo-trinh#so-loi">Mở Fehlerbuch</Link>
+        <Drill exercise={exercise} judged={judged[exercise.id]} onJudge={(result) => setJudged((previous) => ({ ...previous, [exercise.id]: result }))} />
+      </div>
+      <div className="flex items-center gap-2">
+        <button type="button" className={button} disabled={index === 0} onClick={() => go(index - 1)}>Câu trước</button>
+        <button ref={next} type="button" onClick={() => go(index + 1)}
+          className={"ml-auto rounded-lg px-4 py-2 font-semibold " + (answered ? "bg-[var(--brand)] text-white" : "border border-[var(--border)] bg-[var(--surface)]")}>
+          {index + 1 === related.length ? "Xem kết quả" : "Câu tiếp theo"}
+        </button>
+      </div>
+    </>}
   </section>;
 }

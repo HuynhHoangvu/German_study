@@ -18,11 +18,9 @@ const sections = [
     links: [{ label: "Bài tập ngữ pháp", href: "/goethe-b2/bai-tap" }],
   },
   {
-    id: "exam", label: "Luyện thi", icon: GraduationCap, href: "/goethe-b2/de-thi", match: ["/goethe-b2/de-thi", "/goethe-b2/sprachcoach", "/de-thi"],
+    id: "exam", label: "Luyện thi", icon: GraduationCap, href: "/goethe-b2/de-thi", match: ["/goethe-b2/de-thi"],
     links: [
       { label: "Đề thi Goethe B2", href: "/goethe-b2/de-thi" },
-      { label: "Đề thi thử cũ", href: "/de-thi" },
-      { label: "Sprachcoach", href: "/goethe-b2/sprachcoach" },
     ],
   },
   {

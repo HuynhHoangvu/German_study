@@ -115,6 +115,7 @@ async function run() {
     await page.goto(base + "/goethe-b2/bai-tap?topic=grammar");
     await page.getByText("Nhượng bộ ·", { exact: false }).waitFor();
     const grammar = page.locator("article").filter({ hasText: "Obwohl die Miete ___, bleiben wir." });
+    for (let step = 0; step < 12 && !(await grammar.count()); step++) await page.getByRole("button", { name: /Câu tiếp theo|Xem kết quả/ }).click();
     await grammar.getByLabel("Đáp án", { exact: true }).fill("steigt");
     await grammar.getByRole("button", { name: "Kiểm tra đáp án" }).click();
     await grammar.getByRole("status").filter({ hasText: "Đúng" }).waitFor();

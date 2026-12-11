@@ -22,7 +22,6 @@ const glossary = [
   ["Akkusativ / Dativ", "Hai cách ngữ pháp thường gặp nhất, quyết định đuôi của mạo từ."],
   ["Thẻ ôn ngắt quãng", "Thẻ nhắc lại từ theo khoảng cách tăng dần: nhớ tốt thì lâu mới gặp lại, quên thì gặp lại sớm."],
   ["Sổ lỗi (Fehlerbuch)", "Danh sách câu bạn làm sai, kèm đáp án và giải thích, để ôn lại đến khi đúng."],
-  ["Sprachcoach", "Công cụ sửa lỗi câu tiếng Đức theo quy tắc, chưa dùng AI."],
   ["A2 → B2", "Bảng thay từ đơn giản (A2) bằng từ chính xác hơn (B2) để bài viết và bài nói đạt điểm cao hơn."],
 ];
 
