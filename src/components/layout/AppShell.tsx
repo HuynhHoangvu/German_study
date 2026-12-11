@@ -1,0 +1,94 @@
+"use client";
+
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { BookOpen, ChartColumn, GraduationCap, House, SpellCheck } from "lucide-react";
+import RandomTopicButton from "@/components/topics/RandomTopicButton";
+
+const sections = [
+  { label: "Hôm nay", icon: House, href: "/", match: [] as string[], links: [{ label: "Tổng quan", href: "/" }] },
+  {
+    label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu"],
+    links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }],
+  },
+  {
+    label: "Ngữ pháp", icon: SpellCheck, href: "/goethe-b2/bai-tap", match: ["/goethe-b2/bai-tap"],
+    links: [{ label: "Bài tập ngữ pháp", href: "/goethe-b2/bai-tap" }],
+  },
+  {
+    label: "Luyện thi", icon: GraduationCap, href: "/goethe-b2/de-thi", match: ["/goethe-b2/de-thi", "/goethe-b2/sprachcoach", "/de-thi"],
+    links: [
+      { label: "Đề thi Goethe B2", href: "/goethe-b2/de-thi" },
+      { label: "Đề thi thử cũ", href: "/de-thi" },
+      { label: "Sprachcoach", href: "/goethe-b2/sprachcoach" },
+    ],
+  },
+  {
+    label: "Tiến độ", icon: ChartColumn, href: "/goethe-b2/lo-trinh", match: ["/goethe-b2/lo-trinh", "/dashboard", "/goethe-b2/mindmap"],
+    links: [{ label: "Lộ trình và sổ lỗi", href: "/goethe-b2/lo-trinh" }, { label: "Tiến độ chủ đề", href: "/dashboard" }],
+  },
+];
+
+function isActive(pathname: string, section: (typeof sections)[number]) {
+  if (section.href === "/") return pathname === "/";
+  return section.match.some((prefix) => pathname === prefix || pathname.startsWith(prefix + "/"));
+}
+
+export default function AppShell({ children }: { children: React.ReactNode }) {
+  const pathname = usePathname();
+  return (
+    <div className="flex min-h-screen">
+      <aside className="sticky top-0 hidden h-screen w-60 shrink-0 flex-col gap-6 overflow-y-auto border-r border-[var(--border)] bg-[var(--surface)] p-4 md:flex">
+        <Link href="/" className="px-2 text-lg font-bold tracking-tight">German Study</Link>
+        <nav aria-label="Điều hướng chính" className="flex flex-col gap-4">
+          {sections.map((section) => {
+            const active = isActive(pathname, section);
+            return (
+              <div key={section.label}>
+                <Link
+                  href={section.href}
+                  className={"flex items-center gap-2 rounded-lg px-2 py-1.5 text-sm font-semibold " + (active ? "bg-[var(--brand-soft)]" : "text-neutral-500 hover:bg-[var(--brand-soft)]")}
+                >
+                  <section.icon size={18} strokeWidth={1.75} aria-hidden />
+                  {section.label}
+                </Link>
+                {active && section.links.length > 1 && (
+                  <ul className="ml-4 mt-1 border-l border-[var(--border)] pl-3">
+                    {section.links.map((link) => (
+                      <li key={link.href}>
+                        <Link href={link.href} className={"block py-1 text-sm " + (pathname === link.href ? "font-semibold" : "text-neutral-500 hover:text-[var(--foreground)]")}>
+                          {link.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                )}
+              </div>
+            );
+          })}
+        </nav>
+        <div className="mt-auto"><RandomTopicButton /></div>
+      </aside>
+
+      <div className="flex min-w-0 flex-1 flex-col pb-16 md:pb-0">
+        <main className="flex-1">{children}</main>
+        <footer className="border-t border-[var(--border)] py-6 text-center text-xs text-neutral-400">
+          German Study · Tài liệu tự tổng hợp phục vụ ôn luyện tiếng Đức B2
+        </footer>
+      </div>
+
+      <nav aria-label="Điều hướng chính" className="fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t border-[var(--border)] bg-[var(--surface)] pb-[env(safe-area-inset-bottom)] md:hidden">
+        {sections.map((section) => {
+          const active = isActive(pathname, section);
+          return (
+            <Link key={section.label} href={section.href} aria-current={active ? "page" : undefined}
+              className={"flex flex-col items-center gap-0.5 py-2 text-[11px] " + (active ? "font-semibold" : "text-neutral-500")}>
+              <section.icon size={22} strokeWidth={active ? 2.25 : 1.5} aria-hidden />
+              {section.label}
+            </Link>
+          );
+        })}
+      </nav>
+    </div>
+  );
+}

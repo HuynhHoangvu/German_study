@@ -24,7 +24,7 @@ export default async function TopicPage({
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-5 py-6 sm:py-8">
       <VisitTracker topicSlug={topic.slug} />
-      <Link href="/" className="text-sm text-neutral-400 hover:text-[var(--brand)]">
+      <Link href="/chu-de" className="text-sm text-neutral-400 hover:text-[var(--brand)]">
         ← Tất cả chủ đề
       </Link>
 

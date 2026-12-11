@@ -207,7 +207,7 @@ export default function DashboardPage() {
       <section>
         <div className="flex items-center justify-between mb-4">
           <h2 className="text-lg font-semibold">Toàn cảnh tiến độ</h2>
-          <Link href="/" className="text-sm text-[var(--brand)] hover:underline">
+          <Link href="/chu-de" className="text-sm text-[var(--brand)] hover:underline">
             Xem tất cả chủ đề →
           </Link>
         </div>

@@ -134,7 +134,7 @@ async function run() {
     }
     await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
     await page.goto(base + "/goethe-b2");
-    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--background").trim()), "#0b0b12");
+    assert.equal(await page.evaluate(() => getComputedStyle(document.documentElement).getPropertyValue("--background").trim()), "#0a0a0a");
     assert.deepEqual(failures, []);
 
     const response = await fetch(base + "/goethe-b2/du-lieu/goethe-b2.json");

@@ -1,65 +1,88 @@
-import { themaTopics, grammatikTopics, praepositionTopics, countNodes } from "@/data/topics";
-import TopicCard from "@/components/topics/TopicCard";
+"use client";
+
 import Link from "next/link";
+import { useEffect, useState } from "react";
+import { ArrowRight, BookOpen, ChartColumn, GraduationCap, SpellCheck } from "lucide-react";
+import { topics, countNodes } from "@/data/topics";
+import { getOverallStats } from "@/lib/progress";
+import { day, daysUntil, useGoetheProgress } from "@/lib/goetheProgress";
+
+const sections = [
+  { title: "Từ vựng", text: "Mindmap chủ đề, 566 cặp A2 → B2.", href: "/chu-de", icon: BookOpen },
+  { title: "Ngữ pháp", text: "Điểm ngữ pháp B2 và bài tập.", href: "/goethe-b2/bai-tap", icon: SpellCheck },
+  { title: "Luyện thi", text: "Đề 4 kỹ năng, Sprachcoach.", href: "/goethe-b2/de-thi", icon: GraduationCap },
+  { title: "Tiến độ", text: "Lộ trình, thẻ đến hạn, sổ lỗi.", href: "/goethe-b2/lo-trinh", icon: ChartColumn },
+];
+
+const tile = "rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4";
 
 export default function Home() {
+  const { plan, reviews, errors, tasks, results } = useGoetheProgress();
+  const today = day();
+  const dueCards = Object.values(reviews).filter((review) => review.due <= today).length;
+  const dueErrors = Object.values(errors).filter((error) => error.due <= today).length;
+  const doneToday = (tasks[today] ?? []).length;
+  const [topicStats, setTopicStats] = useState<ReturnType<typeof getOverallStats> | null>(null);
+  useEffect(() => {
+    const frame = requestAnimationFrame(() => setTopicStats(getOverallStats(topics, countNodes)));
+    return () => cancelAnimationFrame(frame);
+  }, []);
+  const lastResult = results.at(-1);
+  const stats = [
+    { label: "Từ đã học", value: topicStats ? topicStats.overallPercent + "%" : "-" },
+    { label: "Thẻ đến hạn", value: String(dueCards) },
+    { label: "Lỗi cần ôn", value: String(dueErrors) },
+    { label: "Làm hôm nay", value: String(doneToday) + " việc" },
+  ];
+
   return (
-    <div className="mx-auto max-w-7xl px-5 py-12">
-      <section className="mb-10">
-        <span className="inline-block text-xs font-semibold tracking-wide uppercase text-[var(--brand)] bg-[var(--brand-soft)] px-3 py-1 rounded-full mb-4">
-          Ôn luyện tiếng Đức B2
-        </span>
-        <h1 className="text-3xl sm:text-4xl font-bold tracking-tight max-w-2xl">
-          Học từ vựng tiếng Đức qua sơ đồ tư duy
-        </h1>
-        <p className="mt-3 text-neutral-500 max-w-xl">
-          Mỗi chủ đề là một mindmap tương tác: nhấp vào từng nhánh để xem nghĩa, từ đồng
-          nghĩa, ghi chú và câu ví dụ kèm phát âm. Tiến độ học được lưu tự động trên trình
-          duyệt của bạn.
-        </p>
-        <Link href="/goethe-b2/lo-trinh" className="mt-4 inline-block rounded-xl bg-[#2563eb] px-4 py-2 font-semibold text-white">
-          Vào Goethe B2 Master
+    <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
+      <p className="text-sm text-neutral-500">Goethe-Zertifikat B2</p>
+      <h1 className="mt-1 text-3xl font-bold tracking-tight">Hôm nay học gì?</h1>
+
+      <section className={tile + " mt-6 flex flex-wrap items-center justify-between gap-4"}>
+        {plan ? (
+          <div>
+            <p className="font-semibold">Còn {daysUntil(plan.target)} ngày đến kỳ thi</p>
+            <p className="text-sm text-neutral-500">{plan.minutes} phút mỗi ngày</p>
+          </div>
+        ) : (
+          <div>
+            <p className="font-semibold">Chưa có lộ trình</p>
+            <p className="text-sm text-neutral-500">Chọn ngày thi để có nhiệm vụ mỗi ngày.</p>
+          </div>
+        )}
+        <Link href="/goethe-b2/lo-trinh" className="inline-flex items-center gap-2 rounded-lg bg-[var(--brand)] px-4 py-2 text-sm font-semibold text-white">
+          {plan ? "Tiếp tục học" : "Tạo lộ trình"}
+          <ArrowRight size={16} aria-hidden />
         </Link>
       </section>
 
-      <section className="mb-10">
-        <h2 className="text-lg font-bold mb-1">Chủ đề từ vựng</h2>
-        <p className="text-sm text-neutral-500 mb-4">
-          Từ vựng theo chủ đề kèm nhánh Trend-Themen (ưu điểm, nhược điểm, giải pháp, tình hình ở
-          Việt Nam) cho phần Nói &amp; Viết.
-        </p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-          {themaTopics.map((topic) => (
-            <TopicCard key={topic.slug} topic={topic} totalNodes={countNodes(topic.root)} />
-          ))}
-        </div>
+      <section aria-label="Số liệu" className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
+        {stats.map((item) => (
+          <div key={item.label} className={tile}>
+            <p className="text-2xl font-bold tabular-nums">{item.value}</p>
+            <p className="text-xs text-neutral-500">{item.label}</p>
+          </div>
+        ))}
       </section>
 
-      <section className="mb-10">
-        <h2 className="text-lg font-bold mb-1">Sơ đồ giới từ (Präpositionen)</h2>
-        <p className="text-sm text-neutral-500 mb-4">
-          Mỗi giới từ một sơ đồ riêng: giới từ + đúng cách (Akkusativ / Dativ / cả hai) ở trung
-          tâm, xung quanh là động từ và danh từ trình độ B2, kèm định nghĩa tiếng Đức và Beispiel
-          1 / Beispiel 2.
+      {lastResult && (
+        <p className="mt-4 text-sm text-neutral-500">
+          Kết quả gần nhất: {lastResult.skill} {lastResult.points}/{lastResult.total}
         </p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-          {praepositionTopics.map((topic) => (
-            <TopicCard key={topic.slug} topic={topic} totalNodes={countNodes(topic.root)} />
-          ))}
-        </div>
-      </section>
+      )}
 
-      <section>
-        <h2 className="text-lg font-bold mb-1">Ngữ pháp &amp; Redemittel</h2>
-        <p className="text-sm text-neutral-500 mb-4">
-          Động từ/tính từ đi với giới từ, liên từ, cấu trúc ngữ pháp B2 và mẫu câu thi — mỗi mục
-          đều có định nghĩa tiếng Đức và ví dụ kèm bản dịch.
-        </p>
-        <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-          {grammatikTopics.map((topic) => (
-            <TopicCard key={topic.slug} topic={topic} totalNodes={countNodes(topic.root)} />
-          ))}
-        </div>
+      <section aria-label="Các mục" className="mt-8 grid gap-3 sm:grid-cols-2">
+        {sections.map((section) => (
+          <Link key={section.href} href={section.href} className={tile + " flex items-start gap-3 transition-colors hover:bg-[var(--brand-soft)]"}>
+            <section.icon size={22} strokeWidth={1.5} className="mt-0.5 shrink-0" aria-hidden />
+            <span>
+              <span className="block font-semibold">{section.title}</span>
+              <span className="text-sm text-neutral-500">{section.text}</span>
+            </span>
+          </Link>
+        ))}
       </section>
     </div>
   );

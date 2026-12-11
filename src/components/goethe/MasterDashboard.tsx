@@ -9,7 +9,7 @@ import { day, daysUntil, reviewError, savePlan, saveResults, toggleTask, useGoet
 
 const panel = "rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-5";
 const control = "rounded-lg border border-[var(--border)] bg-[var(--surface)] px-3 py-2";
-const primary = "rounded-lg bg-[#2563eb] px-4 py-2 font-semibold text-white disabled:opacity-50";
+const primary = "rounded-lg bg-[var(--brand)] px-4 py-2 font-semibold text-white disabled:opacity-50";
 const sections = {
   lesen: "Lesen · Đọc", hoeren: "Hören · Nghe", schreiben: "Schreiben · Viết", sprechen: "Sprechen · Nói",
 } as const;

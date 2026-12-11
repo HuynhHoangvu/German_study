@@ -15,7 +15,7 @@ export default function ExamBankPage() {
         <p className="font-semibold text-[var(--brand)]">{paper.id === "m01" ? "M01 · Bộ đề bàn giao" : "Modelltest " + paper.id.split("-").at(-1)}</p>
         <h2 lang="de" className="mt-1 text-xl font-bold">{paper.title}</h2>
         <p className="mt-2 text-sm">30 câu Lesen · 30 câu Hören · 2 bài Viết · 2 bài Nói</p>
-        <Link className="mt-4 inline-block rounded-xl bg-[#2563eb] px-4 py-2 font-semibold text-white" href={"/goethe-b2/de-thi/" + paper.id}>Mở đề</Link>
+        <Link className="mt-4 inline-block rounded-xl bg-[var(--brand)] px-4 py-2 font-semibold text-white" href={"/goethe-b2/de-thi/" + paper.id}>Mở đề</Link>
       </li>)}
     </ul>
     <a className="underline" href={bank.official.model}>Đề mẫu gốc của Goethe-Institut</a>
