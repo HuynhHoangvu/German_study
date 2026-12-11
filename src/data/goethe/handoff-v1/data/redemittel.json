@@ -1,0 +1,130 @@
+[
+  {
+    "id": "r01",
+    "function_de": "Meinung",
+    "function_vi": "Nêu quan điểm",
+    "form_de": "Ich halte es für sinnvoll, dass …",
+    "meaning_vi": "Tôi cho rằng việc … là hợp lý.",
+    "source_id": "original"
+  },
+  {
+    "id": "r02",
+    "function_de": "Begründung",
+    "function_vi": "Đưa lý do",
+    "form_de": "Ein wesentlicher Grund dafür ist, dass …",
+    "meaning_vi": "Một lý do quan trọng cho điều đó là …",
+    "source_id": "original"
+  },
+  {
+    "id": "r03",
+    "function_de": "Beispiel",
+    "function_vi": "Nêu ví dụ",
+    "form_de": "Das lässt sich am Beispiel von … verdeutlichen.",
+    "meaning_vi": "Có thể làm rõ điều này qua ví dụ về …",
+    "source_id": "original"
+  },
+  {
+    "id": "r04",
+    "function_de": "Gegenposition",
+    "function_vi": "Phản biện",
+    "form_de": "Ich verstehe Ihren Einwand. Allerdings stellt sich die Frage, ob …",
+    "meaning_vi": "Tôi hiểu ý kiến phản đối của ông/bà. Tuy nhiên, câu hỏi đặt ra là liệu …",
+    "source_id": "original"
+  },
+  {
+    "id": "r05",
+    "function_de": "Abwägung",
+    "function_vi": "Cân nhắc",
+    "form_de": "Dem Vorteil, dass …, steht der Nachteil gegenüber, dass …",
+    "meaning_vi": "Bên cạnh lợi thế là …, còn có bất lợi là …",
+    "source_id": "original"
+  },
+  {
+    "id": "r06",
+    "function_de": "Zustimmung",
+    "function_vi": "Đồng tình có điều kiện",
+    "form_de": "Dem würde ich unter der Voraussetzung zustimmen, dass …",
+    "meaning_vi": "Tôi sẽ đồng ý với điều đó với điều kiện …",
+    "source_id": "original"
+  },
+  {
+    "id": "r07",
+    "function_de": "Nachfrage",
+    "function_vi": "Hỏi làm rõ",
+    "form_de": "Könnten Sie kurz erläutern, was Sie unter … verstehen?",
+    "meaning_vi": "Ông/bà có thể giải thích ngắn gọn ông/bà hiểu … là gì không?",
+    "source_id": "original"
+  },
+  {
+    "id": "r08",
+    "function_de": "Gliederung",
+    "function_vi": "Bố cục bài trình bày",
+    "form_de": "Zunächst gehe ich auf … ein. Anschließend erläutere ich …",
+    "meaning_vi": "Trước tiên tôi đề cập đến … Sau đó tôi trình bày …",
+    "source_id": "original"
+  },
+  {
+    "id": "r09",
+    "function_de": "Zusammenfassung",
+    "function_vi": "Tóm tắt",
+    "form_de": "Zusammenfassend lässt sich festhalten, dass …",
+    "meaning_vi": "Tóm lại, có thể khẳng định rằng …",
+    "source_id": "original"
+  },
+  {
+    "id": "r10",
+    "function_de": "Entschuldigung",
+    "function_vi": "Xin lỗi trang trọng",
+    "form_de": "Ich bitte Sie, die kurzfristige Änderung zu entschuldigen.",
+    "meaning_vi": "Tôi mong ông/bà thông cảm cho thay đổi sát giờ.",
+    "source_id": "original"
+  },
+  {
+    "id": "r11",
+    "function_de": "Bitte",
+    "function_vi": "Đề nghị lịch sự",
+    "form_de": "Wäre es möglich, den Termin auf … zu verschieben?",
+    "meaning_vi": "Liệu có thể dời lịch sang … được không?",
+    "source_id": "original"
+  },
+  {
+    "id": "r12",
+    "function_de": "Kompromiss",
+    "function_vi": "Đề xuất thỏa hiệp",
+    "form_de": "Könnten wir uns darauf einigen, zunächst … zu erproben?",
+    "meaning_vi": "Chúng ta có thể thống nhất thử … trước được không?",
+    "source_id": "original"
+  },
+  {
+    "id": "r13",
+    "function_de": "Alternative",
+    "function_vi": "Nêu phương án khác",
+    "form_de": "Eine praktikable Alternative bestünde darin, …",
+    "meaning_vi": "Một phương án khả thi là …",
+    "source_id": "original"
+  },
+  {
+    "id": "r14",
+    "function_de": "Einschränkung",
+    "function_vi": "Nêu giới hạn",
+    "form_de": "Diese Lösung eignet sich nur, sofern …",
+    "meaning_vi": "Giải pháp này chỉ phù hợp với điều kiện …",
+    "source_id": "original"
+  },
+  {
+    "id": "r15",
+    "function_de": "Überleitung",
+    "function_vi": "Chuyển ý",
+    "form_de": "Damit komme ich zu einem weiteren Aspekt.",
+    "meaning_vi": "Tiếp theo, tôi xin đề cập một khía cạnh khác.",
+    "source_id": "original"
+  },
+  {
+    "id": "r16",
+    "function_de": "Verständnis",
+    "function_vi": "Bày tỏ thấu hiểu",
+    "form_de": "Mir ist bewusst, dass die Änderung zusätzlichen Aufwand verursacht.",
+    "meaning_vi": "Tôi hiểu rằng thay đổi này làm phát sinh thêm việc.",
+    "source_id": "original"
+  }
+]

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState, useCallback } from "react";
+import { useEffect, useMemo, useRef, useState, useCallback, useSyncExternalStore } from "react";
 import ReactFlow, {
   Background,
   Controls,
@@ -27,16 +27,15 @@ import { speakGerman } from "@/lib/speech";
 
 const nodeTypes = { vocab: VocabNodeComponent };
 
+const mobileQuery = "(max-width: 768px)";
+function subscribeViewport(listener: () => void) {
+  const query = window.matchMedia(mobileQuery);
+  query.addEventListener("change", listener);
+  return () => query.removeEventListener("change", listener);
+}
+
 function useIsMobile() {
-  const [isMobile, setIsMobile] = useState(false);
-  useEffect(() => {
-    const mq = window.matchMedia("(max-width: 768px)");
-    setIsMobile(mq.matches);
-    const handler = (e: MediaQueryListEvent) => setIsMobile(e.matches);
-    mq.addEventListener("change", handler);
-    return () => mq.removeEventListener("change", handler);
-  }, []);
-  return isMobile;
+  return useSyncExternalStore(subscribeViewport, () => window.matchMedia(mobileQuery).matches, () => false);
 }
 
 function findVocab(node: VocabNode, id: string): VocabNode | null {
@@ -64,11 +63,6 @@ export default function MindMap({ topic }: { topic: Topic }) {
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => getDefaultCollapsed(topic.root));
-
-  useEffect(() => {
-    setSelectedId(null);
-    setCollapsedIds(getDefaultCollapsed(topic.root));
-  }, [topic]);
 
   // React Flow's initial `fitView` runs before the nodes have been measured,
   // which leaves the wide radial maps overflowing the frame — refit once the
@@ -117,7 +111,7 @@ export default function MindMap({ topic }: { topic: Topic }) {
     () =>
       topic.layout === "radial"
         ? buildRadialFlow(topic.root, topic.color, collapsedIds)
-        : buildFlow(topic.root, topic.color, "LR", collapsedIds),
+        : buildFlow(topic.root, topic.color, collapsedIds),
     [topic, collapsedIds]
   );
 

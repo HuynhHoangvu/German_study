@@ -1,0 +1,236 @@
+[
+  {
+    "id": "gesundheit",
+    "de": "Gesundheit",
+    "vi": "Sức khỏe",
+    "description_de": "Gewohnheiten, Krankheiten und gesunde Lebensweise",
+    "level_hint": "B2",
+    "root_node_id": "node:gesundheit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "kriminalitaet",
+    "de": "Kriminalität",
+    "vi": "Tội phạm",
+    "description_de": "Ursachen, Arten und Bekämpfung von Kriminalität",
+    "level_hint": "B2",
+    "root_node_id": "node:kriminalitaet:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "verkehr",
+    "de": "Verkehr / Transport",
+    "vi": "Giao thông",
+    "description_de": "Verkehrsmittel, Probleme und Lösungen im Verkehr",
+    "level_hint": "B2",
+    "root_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "umwelt",
+    "de": "Umwelt",
+    "vi": "Môi trường",
+    "description_de": "Umweltprobleme, Klimawandel und Umweltschutz",
+    "level_hint": "B2",
+    "root_node_id": "node:umwelt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "arbeit",
+    "de": "Arbeit & Beruf",
+    "vi": "Công việc",
+    "description_de": "Arbeitswelt, Bewerbung und Work-Life-Balance",
+    "level_hint": "B2",
+    "root_node_id": "node:arbeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "bildung",
+    "de": "Bildung",
+    "vi": "Giáo dục",
+    "description_de": "Schulsystem, Studium und lebenslanges Lernen",
+    "level_hint": "B2",
+    "root_node_id": "node:bildung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "familie",
+    "de": "Familie",
+    "vi": "Gia đình",
+    "description_de": "Familienformen, Erziehung und Generationen",
+    "level_hint": "B2",
+    "root_node_id": "node:familie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "wohnen",
+    "de": "Wohnen",
+    "vi": "Nhà ở",
+    "description_de": "Wohnformen, Wohnungssuche und Wohnungsmarkt",
+    "level_hint": "B2",
+    "root_node_id": "node:wohnen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "reisen",
+    "de": "Reisen & Tourismus",
+    "vi": "Du lịch",
+    "description_de": "Reiseformen, Vorteile und Auswirkungen des Tourismus",
+    "level_hint": "B2",
+    "root_node_id": "node:reisen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "technologie",
+    "de": "Technologie & Medien",
+    "vi": "Công nghệ & truyền thông",
+    "description_de": "Digitalisierung, soziale Medien und ihre Auswirkungen",
+    "level_hint": "B2",
+    "root_node_id": "node:technologie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "ernaehrung",
+    "de": "Ernährung",
+    "vi": "Dinh dưỡng",
+    "description_de": "Essgewohnheiten, gesunde Ernährung und Ernährungstrends",
+    "level_hint": "B2",
+    "root_node_id": "node:ernaehrung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "freizeit",
+    "de": "Freizeit",
+    "vi": "Thời gian rảnh",
+    "description_de": "Freizeitaktivitäten, Hobbys und ihre Bedeutung",
+    "level_hint": "B2",
+    "root_node_id": "node:freizeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "kultur",
+    "de": "Kultur & Kunst",
+    "vi": "Văn hóa & Nghệ thuật",
+    "description_de": "Theater, Musik, Museen, Feste und interkulturelle Unterschiede",
+    "level_hint": "B2",
+    "root_node_id": "node:kultur:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "konsum",
+    "de": "Konsum & Geld",
+    "vi": "Tiêu dùng & Tiền bạc",
+    "description_de": "Einkaufsgewohnheiten, Online-Shopping, Sparen und Konsumgesellschaft",
+    "level_hint": "B2",
+    "root_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "sport",
+    "de": "Sport & Fitness",
+    "vi": "Thể thao & Thể hình",
+    "description_de": "Breitensport, Leistungssport, Extremsport und die Rolle des Sports",
+    "level_hint": "B2",
+    "root_node_id": "node:sport:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "sprache",
+    "de": "Sprache & Kommunikation",
+    "vi": "Ngôn ngữ & Giao tiếp",
+    "description_de": "Fremdsprachen lernen, Körpersprache, Dialekte und Mehrsprachigkeit",
+    "level_hint": "B2",
+    "root_node_id": "node:sprache:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "politik",
+    "de": "Politik & Gesellschaft",
+    "vi": "Chính trị & Xã hội",
+    "description_de": "Integration, Gleichberechtigung, Ehrenamt und demografischer Wandel",
+    "level_hint": "B2",
+    "root_node_id": "node:politik:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "krankenpflege",
+    "de": "Krankenpflege & Klinik",
+    "vi": "Chăm sóc y tế & Bệnh viện",
+    "description_de": "Fachsprache Pflege: Stationen, Schichten, Geräte und Dokumentation",
+    "level_hint": "B2",
+    "root_node_id": "node:krankenpflege:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "koerper",
+    "de": "Menschlicher Körper & Anatomie",
+    "vi": "Cơ thể người & Giải phẫu cơ bản",
+    "description_de": "Körperteile, innere Organe und das Skelett",
+    "level_hint": "B2",
+    "root_node_id": "node:koerper:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "notfall",
+    "de": "Notfall & Erste Hilfe",
+    "vi": "Cấp cứu & Sơ cứu",
+    "description_de": "Notfälle, Unfälle und Erste-Hilfe-Maßnahmen",
+    "level_hint": "B2",
+    "root_node_id": "node:notfall:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "person",
+    "de": "Eine Person beschreiben",
+    "vi": "Miêu tả một người",
+    "description_de": "Aussehen, Charakter und Beziehung zu einer Person",
+    "level_hint": "B2",
+    "root_node_id": "node:person:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "stadtland",
+    "de": "Stadt und Land",
+    "vi": "Thành thị & Nông thôn",
+    "description_de": "Vorteile und Nachteile des Lebens in der Stadt oder auf dem Land",
+    "level_hint": "B2",
+    "root_node_id": "node:stadtland:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "ehrenamt",
+    "de": "Ehrenamtliches Engagement",
+    "vi": "Hoạt động tình nguyện",
+    "description_de": "Freiwilligenarbeit, Motivation und gesellschaftliches Engagement",
+    "level_hint": "B2",
+    "root_node_id": "node:ehrenamt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "haustiere",
+    "de": "Haustiere",
+    "vi": "Thú cưng",
+    "description_de": "Tierarten, Verantwortung, Pflege und Haustiere in der Gesellschaft",
+    "level_hint": "B2",
+    "root_node_id": "node:haustiere:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "aussehen",
+    "de": "Aussehen & Mode",
+    "vi": "Ngoại hình & Thời trang",
+    "description_de": "Kleidungsstil, Körperbild und aktuelle Modetrends",
+    "level_hint": "B2",
+    "root_node_id": "node:aussehen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "beziehungen",
+    "de": "Zwischenmenschliche Beziehungen",
+    "vi": "Mối quan hệ xã hội",
+    "description_de": "Freundschaft, Familie, Nachbarschaft und Konflikte im Miteinander",
+    "level_hint": "B2",
+    "root_node_id": "node:beziehungen:root",
+    "source_id": "local_topics"
+  }
+]

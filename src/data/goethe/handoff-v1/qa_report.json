@@ -1,0 +1,16 @@
+{
+  "result": "passed",
+  "scope_vi": [
+    "JSON/CSV đếm dòng và tiêu đề, kiểm định schema JSON.",
+    "Kiểm tra ID duy nhất, liên kết graph, bao phủ 26 chủ đề, cấu trúc 3 lộ trình.",
+    "Kiểm tra đủ 60 câu/khóa, lựa chọn hợp lệ, script và số lượt nghe đúng từng phần, tổng rubric 100, bảng quy đổi đủ 31 giá trị.",
+    "Đối chiếu bằng mắt các bảng điểm Viết/Nói trên hai trang PDF Goethe.",
+    "So khớp 566 cặp gốc/nâng cấp giữa HTML triển khai và dữ liệu cục bộ."
+  ],
+  "limits_vi": [
+    "Chưa hiệu chuẩn độ khó với nhóm thí sinh B2.",
+    "Chưa được giáo viên Đức kiểm duyệt toàn bộ cây và bảng nhập từ dự án, có thể có cách dùng chưa tự nhiên.",
+    "Phần nghe có văn bản và lịch phát, chưa bấm giờ bằng người đọc hoặc TTS. Thời lượng 40 phút là mốc Goethe, không phải thời lượng thu âm của bộ này.",
+    "Chưa chấm hiệu năng nhận dạng giọng, tương tác trang hay chấm tự động."
+  ]
+}

@@ -1,0 +1,434 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "exam/candidate.json",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "title_de": {
+      "type": "string"
+    },
+    "title_vi": {
+      "type": "string"
+    },
+    "edition": {
+      "type": "string"
+    },
+    "status": {
+      "type": "string"
+    },
+    "modules": {
+      "type": "object",
+      "properties": {
+        "lesen": {
+          "type": "object",
+          "properties": {
+            "minutes": {
+              "type": "integer"
+            },
+            "parts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "part": {
+                    "type": "integer"
+                  },
+                  "format": {
+                    "type": "string"
+                  },
+                  "instruction_de": {
+                    "type": "string"
+                  },
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "number": {
+                          "type": "integer"
+                        },
+                        "prompt_de": {
+                          "type": "string"
+                        },
+                        "options": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "de": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "de"
+                            ]
+                          }
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "number",
+                        "prompt_de"
+                      ]
+                    }
+                  },
+                  "stimuli": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "title_de": {
+                          "type": "string"
+                        },
+                        "text_de": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "title_de",
+                        "text_de"
+                      ]
+                    }
+                  },
+                  "options": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "de": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "de"
+                      ]
+                    }
+                  },
+                  "suggested_minutes": {
+                    "type": "integer"
+                  },
+                  "example": {
+                    "type": "object",
+                    "properties": {
+                      "prompt_de": {
+                        "type": "string"
+                      },
+                      "option_id": {
+                        "type": "string"
+                      },
+                      "example_sentence_de": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "prompt_de"
+                    ]
+                  }
+                },
+                "required": [
+                  "part",
+                  "format",
+                  "instruction_de",
+                  "items",
+                  "stimuli",
+                  "suggested_minutes"
+                ]
+              }
+            }
+          },
+          "required": [
+            "minutes",
+            "parts"
+          ]
+        },
+        "hoeren": {
+          "type": "object",
+          "properties": {
+            "minutes": {
+              "type": "integer"
+            },
+            "parts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "part": {
+                    "type": "integer"
+                  },
+                  "format": {
+                    "type": "string"
+                  },
+                  "instruction_de": {
+                    "type": "string"
+                  },
+                  "items": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "number": {
+                          "type": "integer"
+                        },
+                        "prompt_de": {
+                          "type": "string"
+                        },
+                        "options": {
+                          "type": "array",
+                          "items": {
+                            "type": "object",
+                            "properties": {
+                              "id": {
+                                "type": "string"
+                              },
+                              "de": {
+                                "type": "string"
+                              }
+                            },
+                            "required": [
+                              "id",
+                              "de"
+                            ]
+                          }
+                        },
+                        "segment_id": {
+                          "type": "string"
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "number",
+                        "prompt_de",
+                        "options",
+                        "segment_id"
+                      ]
+                    }
+                  },
+                  "segment_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "part",
+                  "format",
+                  "instruction_de",
+                  "items",
+                  "segment_ids"
+                ]
+              }
+            }
+          },
+          "required": [
+            "minutes",
+            "parts"
+          ]
+        },
+        "schreiben": {
+          "type": "object",
+          "properties": {
+            "minutes": {
+              "type": "integer"
+            },
+            "tasks": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "part": {
+                    "type": "integer"
+                  },
+                  "type": {
+                    "type": "string"
+                  },
+                  "minutes": {
+                    "type": "integer"
+                  },
+                  "target_words": {
+                    "type": "integer"
+                  },
+                  "topic_ids": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  },
+                  "prompt_de": {
+                    "type": "string"
+                  },
+                  "points_de": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                },
+                "required": [
+                  "id",
+                  "part",
+                  "type",
+                  "minutes",
+                  "target_words",
+                  "topic_ids",
+                  "prompt_de",
+                  "points_de"
+                ]
+              }
+            }
+          },
+          "required": [
+            "minutes",
+            "tasks"
+          ]
+        },
+        "sprechen": {
+          "type": "object",
+          "properties": {
+            "prep_minutes": {
+              "type": "integer"
+            },
+            "pair_minutes": {
+              "type": "integer"
+            },
+            "presentation_minutes_each": {
+              "type": "integer"
+            },
+            "discussion_minutes_pair": {
+              "type": "integer"
+            },
+            "role_cards": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "role": {
+                    "type": "string"
+                  },
+                  "choose": {
+                    "type": "integer"
+                  },
+                  "options": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "topic_id": {
+                          "type": "string"
+                        },
+                        "title_de": {
+                          "type": "string"
+                        },
+                        "points_de": {
+                          "type": "array",
+                          "items": {
+                            "type": "string"
+                          }
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "topic_id",
+                        "title_de",
+                        "points_de"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "role",
+                  "choose",
+                  "options"
+                ]
+              }
+            },
+            "discussion": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "topic_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "prompt_de": {
+                  "type": "string"
+                },
+                "cues_de": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "topic_ids",
+                "prompt_de",
+                "cues_de"
+              ]
+            }
+          },
+          "required": [
+            "prep_minutes",
+            "pair_minutes",
+            "presentation_minutes_each",
+            "discussion_minutes_pair",
+            "role_cards",
+            "discussion"
+          ]
+        }
+      },
+      "required": [
+        "lesen",
+        "hoeren",
+        "schreiben",
+        "sprechen"
+      ]
+    },
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "id",
+    "title_de",
+    "title_vi",
+    "edition",
+    "status",
+    "modules",
+    "source_ids"
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/upgrade_a2_b2.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "topic_id": {
+        "type": "string"
+      },
+      "a2_de": {
+        "type": "string"
+      },
+      "b1_de": {
+        "type": "string"
+      },
+      "b2_de": {
+        "type": "string"
+      },
+      "b2_vi": {
+        "type": "string"
+      },
+      "example_de": {
+        "type": "string"
+      },
+      "example_vi": {
+        "type": "string"
+      },
+      "usage_note_vi": {
+        "type": "string"
+      },
+      "level_basis": {
+        "type": "string"
+      },
+      "source_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "topic_id",
+      "a2_de",
+      "b1_de",
+      "b2_de",
+      "b2_vi",
+      "example_de",
+      "example_vi",
+      "usage_note_vi",
+      "level_basis",
+      "source_id"
+    ]
+  }
+}

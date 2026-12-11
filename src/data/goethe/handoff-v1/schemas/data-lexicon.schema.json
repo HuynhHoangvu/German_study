@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/lexicon.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "topic_id": {
+        "type": "string"
+      },
+      "kind": {
+        "type": "string",
+        "enum": [
+          "noun",
+          "verb_preposition",
+          "noun_phrase",
+          "verb_phrase",
+          "noun_verb_connection"
+        ]
+      },
+      "display_de": {
+        "type": "string"
+      },
+      "lemma_de": {
+        "type": "string"
+      },
+      "vi": {
+        "type": "string"
+      },
+      "article": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "plural_de": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "plural_status": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "preposition_de": {
+        "anyOf": [
+          {
+            "type": "null"
+          },
+          {
+            "type": "string"
+          }
+        ]
+      },
+      "governed_case": {
+        "anyOf": [
+          {
+            "type": "null"
+          },
+          {
+            "type": "string"
+          }
+        ]
+      },
+      "source_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "topic_id",
+      "kind",
+      "display_de",
+      "lemma_de",
+      "vi",
+      "article",
+      "plural_de",
+      "plural_status",
+      "preposition_de",
+      "governed_case",
+      "source_id"
+    ]
+  }
+}

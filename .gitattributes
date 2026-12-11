@@ -1,0 +1,3 @@
+# Preserve the externally supplied Goethe handoff byte for byte.
+src/data/goethe/handoff-v1/** -text whitespace=cr-at-eol
+src/data/goethe/handoff-v1/README.md whitespace=cr-at-eol,-blank-at-eof

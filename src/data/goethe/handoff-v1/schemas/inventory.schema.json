@@ -1,0 +1,247 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "inventory.json",
+  "type": "object",
+  "properties": {
+    "release": {
+      "type": "string"
+    },
+    "edition": {
+      "type": "string"
+    },
+    "built_on": {
+      "type": "string"
+    },
+    "languages": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "counts": {
+      "type": "object",
+      "properties": {
+        "topics": {
+          "type": "integer"
+        },
+        "subtopics": {
+          "type": "integer"
+        },
+        "mindmap_nodes": {
+          "type": "integer"
+        },
+        "mindmap_edges": {
+          "type": "integer"
+        },
+        "lexicon": {
+          "type": "integer"
+        },
+        "upgrade_site": {
+          "type": "integer"
+        },
+        "upgrade_a2_b2": {
+          "type": "integer"
+        },
+        "redemittel": {
+          "type": "integer"
+        },
+        "grammar": {
+          "type": "integer"
+        },
+        "exercises": {
+          "type": "integer"
+        },
+        "study_plans": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "topics",
+        "subtopics",
+        "mindmap_nodes",
+        "mindmap_edges",
+        "lexicon",
+        "upgrade_site",
+        "upgrade_a2_b2",
+        "redemittel",
+        "grammar",
+        "exercises",
+        "study_plans"
+      ]
+    },
+    "mindmap_node_types": {
+      "type": "object",
+      "properties": {
+        "root": {
+          "type": "integer"
+        },
+        "subtopic": {
+          "type": "integer"
+        },
+        "entry": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "root",
+        "subtopic",
+        "entry"
+      ]
+    },
+    "normalized_lexicon_by_kind": {
+      "type": "object",
+      "properties": {
+        "noun": {
+          "type": "integer"
+        },
+        "verb_preposition": {
+          "type": "integer"
+        },
+        "noun_phrase": {
+          "type": "integer"
+        },
+        "verb_phrase": {
+          "type": "integer"
+        },
+        "noun_verb_connection": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "noun",
+        "verb_preposition",
+        "noun_phrase",
+        "verb_phrase",
+        "noun_verb_connection"
+      ]
+    },
+    "exercises_by_type": {
+      "type": "object",
+      "properties": {
+        "article_and_plural": {
+          "type": "integer"
+        },
+        "preposition_and_case": {
+          "type": "integer"
+        },
+        "gap": {
+          "type": "integer"
+        },
+        "argument_90s": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "article_and_plural",
+        "preposition_and_case",
+        "gap",
+        "argument_90s"
+      ]
+    },
+    "per_topic": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "topic_id": {
+            "type": "string"
+          },
+          "subtopics": {
+            "type": "integer"
+          },
+          "imported_leaves": {
+            "type": "integer"
+          },
+          "structured_vocabulary": {
+            "type": "integer"
+          },
+          "a2_b2_paths": {
+            "type": "integer"
+          },
+          "topic_exercises": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "topic_id",
+          "subtopics",
+          "imported_leaves",
+          "structured_vocabulary",
+          "a2_b2_paths",
+          "topic_exercises"
+        ]
+      }
+    },
+    "mock_exam": {
+      "type": "object",
+      "properties": {
+        "complete_sets": {
+          "type": "integer"
+        },
+        "objective_items": {
+          "type": "integer"
+        },
+        "writing_tasks": {
+          "type": "integer"
+        },
+        "speaking_cards": {
+          "type": "integer"
+        },
+        "paired_discussions": {
+          "type": "integer"
+        },
+        "listening_segments": {
+          "type": "integer"
+        },
+        "audio_files": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "complete_sets",
+        "objective_items",
+        "writing_tasks",
+        "speaking_cards",
+        "paired_discussions",
+        "listening_segments",
+        "audio_files"
+      ]
+    },
+    "listening_script_words_whitespace": {
+      "type": "integer"
+    },
+    "listening_played_words_whitespace": {
+      "type": "integer"
+    },
+    "writing_sample_words_whitespace": {
+      "type": "object",
+      "properties": {
+        "M01-W1": {
+          "type": "integer"
+        },
+        "M01-W2": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "M01-W1",
+        "M01-W2"
+      ]
+    }
+  },
+  "required": [
+    "release",
+    "edition",
+    "built_on",
+    "languages",
+    "counts",
+    "mindmap_node_types",
+    "normalized_lexicon_by_kind",
+    "exercises_by_type",
+    "per_topic",
+    "mock_exam",
+    "listening_script_words_whitespace",
+    "listening_played_words_whitespace",
+    "writing_sample_words_whitespace"
+  ]
+}

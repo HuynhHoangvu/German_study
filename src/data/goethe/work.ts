@@ -1,0 +1,120 @@
+import { makePaper } from "./paperBuilder";
+
+export const workPaper = makePaper({
+  id: "arbeit-03", title: "Arbeit und Beruf", themes: ["arbeit", "gesundheit", "bildung", "technologie", "familie"],
+  accounts: {
+    labels: ["Aylin", "Lars", "Mina", "Jonas"],
+    texts: [
+      "Aylin: Seit ich eine neue Aufgabe im Betrieb übernommen habe, arbeite ich dienstags zu Hause. Die Ruhe hilft mir bei längeren Berichten. Bei der Einarbeitung hätte ich diese Regel aber nicht gewollt. Damals musste ich oft spontan nachfragen. Heute sammle ich kleinere Fragen und bespreche sie mittwochs im Büro. Das Team hat gelernt, kurze Antworten im gemeinsamen Wissensordner festzuhalten.",
+      "Lars: Ich arbeite in einer Werkstatt. Aufträge kann ich nicht am Küchentisch erledigen, trotzdem gibt es Spielraum. Zwei Tage vorher dürfen wir untereinander Schichten tauschen, sofern der Verantwortliche zustimmt. Im vergangenen Winter konnte ich so meine Tochter regelmäßig ins Schwimmbad begleiten. Wichtig ist mir, dass unbeliebte Samstage fair verteilt bleiben.",
+      "Mina: Meine Firma bezahlt einen Abendkurs zur Buchhaltung. Die Gebühr übernimmt sie, die Lernzeit musste ich zuerst vollständig privat einplanen. Nach drei Monaten verhandelte ich einen freien Vormittag pro Monat. Im Gegenzug zeige ich dem Team, welche Verfahren unseren Alltag vereinfachen können. Bei der Wahl des Kurses war mir wichtiger, aktuelle Belege zu bearbeiten, als ein besonders bekanntes Zertifikat zu bekommen.",
+      "Jonas: Früher las ich auch nachts berufliche Nachrichten. Als mir mehr Fehler auffielen, habe ich alle nicht dringenden Meldungen nach Dienstschluss deaktiviert. Für Ausfälle gibt es nun eine wöchentlich wechselnde Bereitschaft. Dazu gehört, dass am nächsten Morgen kurz dokumentiert wird, warum jemand angerufen wurde. So sehen wir, welche Meldungen tatsächlich dringend waren.",
+    ],
+    questions: [
+      ["Wer hatte beim Einstieg einen größeren Bedarf an persönlichem Austausch?",0,"Aylin musste sich während der Einarbeitung oft spontan erkundigen."],
+      ["Wer unterscheidet Gebühren und Lernzeit bei der Finanzierung?",2,"Der Betrieb bezahlt Minas Kurs, Lernzeit wurde getrennt ausgehandelt."],
+      ["Wer nutzt einen Schichttausch, um Zeit mit einem Kind zu verbringen?",1,"Lars konnte seine Tochter durch die Regel begleiten."],
+      ["Wer dokumentiert den Grund für einen ungewöhnlichen Kontakt?",3,"Jonas berichtet über die Dokumentation nächtlicher Anrufe."],
+      ["Wer legt Wert darauf, wenig gefragte Dienste gleichmäßig zu verteilen?",1,"Lars achtet auf faire Verteilung der Samstage."],
+      ["Wer zieht praktisches Üben einem bekannten Nachweis vor?",2,"Mina bevorzugt Arbeit mit aktuellen Belegen."],
+      ["Wer hat Benachrichtigungen nach einem Qualitätsproblem geändert?",3,"Jonas beobachtete mehr Fehler und reagierte darauf."],
+      ["Wer verschiebt kleinere Rückfragen bewusst auf einen Präsenztag?",0,"Aylin sammelt Fragen für Mittwoch."],
+      ["Wer gibt im Gegenzug für Lernzeit Wissen an Kollegen weiter?",2,"Mina zeigt Verfahren, die der Gruppe helfen."],
+    ],
+  },
+  gaps: {
+    text: "Im Kundendienst nahm die Zahl kurzer Gespräche zu. Das Team erwartete zunächst, dass zusätzliche Telefone die Wartezeit verkürzen würden. [1] Denn selbst an Tagen mit genügend Geräten bildete sich eine Warteschlange. Die Abteilung ließ deshalb die Gründe für erneute Anrufe erfassen. [2] Viele Kunden hatten beim ersten Anruf keine Bearbeitungsnummer erhalten. [3] Das Team testete daher, diese Nummer am Ende automatisch zu verschicken. [4] Bei einer Befragung zeigte sich, dass manche Kunden keine E-Mail nutzen. [5] In der nächsten Auswertung ging die Zahl der Rückfragen zurück. [6] Vor einem Einsatz in weiteren Abteilungen soll geprüft werden, ob diese dort ebenfalls einen großen Teil der Anrufe ausmachen.",
+    sentences: ["Diese Annahme bestätigte sich im Alltag nicht.", "Dabei wurde ein wiederkehrendes Muster sichtbar.", "Ohne sie konnten sie den Stand des Antrags im Portal nicht nachsehen.", "Der Versand allein löste das Problem allerdings noch nicht für alle.", "Deshalb blieb die Möglichkeit bestehen, die Nummer am Telefon mitzuschreiben.", "Der Rückgang betraf vor allem Rückfragen zum Bearbeitungsstand.", "Der Betrieb zog anschließend in ein anderes Land.", "Die Belegschaft erhielt im Vorjahr neue Bürostühle."],
+    explanations: ["Die Warteschlange bestand trotz genügend Geräten.", "Die Erhebung zeigt eine gemeinsame Ursache.", "„Sie“ verweist auf die Bearbeitungsnummer.", "Die anschließende Befragung nennt eine verbleibende Hürde.", "Die telefonische Option ergänzt E-Mail.", "Der nächste Satz greift genau diese Rückfragen auf."],
+  },
+  article: {
+    text: "Ein Handwerksbetrieb am Stadtrand testete sechs Monate lang eine Vier-Tage-Woche. Die Wochenstunden blieben unverändert, doch Mitarbeitende konnten zwischen einem freien Montag und einem freien Freitag wählen. Ursprünglich sollte sich dadurch der Bedarf an Überstunden verringern. Bei den ersten Gesprächen äußerten einige Beschäftigte jedoch Sorge, dass lange Schichten die Arbeit an schweren Maschinen anstrengender machen könnten. Der Betrieb plante deshalb körperlich belastende Tätigkeiten früher am Tag. Am späten Nachmittag waren Aufräumen, Dokumentation und Kundengespräche vorgesehen. Für laufende Aufträge blieb ein Bereitschaftsdienst erreichbar. Nach drei Monaten stellte die Leitung fest, dass Übergaben zwischen den beiden Gruppen teilweise unvollständig waren. Daraufhin wurde ein kurzes gemeinsames Protokoll eingeführt, das auch von neuen Mitarbeitern verstanden werden sollte. In der abschließenden Befragung befürworteten besonders Pendler die Änderung, weil sie einen Weg pro Woche sparen. Eine verlässliche Aussage zur Produktivität war dagegen schwierig: Während des Tests war ein großer Dauerauftrag ausgelaufen. Deshalb sollen die nächsten Monate mit ähnlich großen Auftragsvolumen verglichen werden.",
+    questions: [
+      ["Was blieb im Versuch gleich?","Die gesamte Zahl der Wochenstunden.","Die Zahl der Arbeitstage.","Die jeweilige Wahl der freien Tage.","Die Stunden wurden auf weniger Tage verteilt."],
+      ["Welches ursprüngliche Ziel nennt der Text?","Weniger Überstunden.","Weniger Kundenkontakte.","Die Abschaffung von Maschinenarbeit.","Der Versuch sollte den Bedarf an Überstunden senken."],
+      ["Wie reagierte der Betrieb auf Sorgen um körperliche Belastung?","Anstrengende Arbeiten finden früher statt.","Er halbierte die Auftragszahl.","Er ersetzte alle Maschinen.","Die Aufgaben wurden im Tagesverlauf anders verteilt."],
+      ["Was führte zum neuen Protokoll?","Bei Übergaben gingen Informationen verloren.","Kunden konnten niemanden erreichen.","Die Buchhaltung verlangte neue Rechnungen.","Die beiden Gruppen brauchten vollständigere Übergaben."],
+      ["Warum begrüßen viele Pendler die Regelung?","Sie haben einen Arbeitsweg weniger pro Woche.","Sie erhalten einen höheren Stundenlohn.","Sie arbeiten ausschließlich am Wochenende.","Ein freier zusätzlicher Tag spart eine Fahrt."],
+      ["Warum ist die Produktivität schwer zu vergleichen?","Das Auftragsvolumen änderte sich.","Es wurden keine Beschäftigten befragt.","Die Arbeitszeit wurde halbiert.","Ein großer Auftrag lief während des Versuchs aus."],
+    ],
+  },
+  comments: {
+    labels: [],
+    texts: [
+      "A · Arbeitsdateien finden wir schneller, seit alle Teams eine gemeinsame Benennung verwenden. Das System sollte deshalb auch in den Partnerfilialen gelten.",
+      "B · Wenn jemand nach langer Krankheit zurückkommt, ist eine schrittweise Steigerung oft sinnvoller als der unmittelbare Einsatz im bisherigen Umfang.",
+      "C · Bei Einstellungsgesprächen werden immer dieselben Schulen erwähnt. Man sollte stattdessen stärker berücksichtigen, was die Bewerber tatsächlich in Arbeitsproben zeigen.",
+      "D · Eltern mit kleinen Kindern sind vormittags gut erreichbar, Menschen mit pflegebedürftigen Angehörigen haben häufig andere Bedürfnisse. Mehrere Zeitfenster wären fairer als ein einziges.",
+      "E · Wer in einer Besprechung keine Gelegenheit zum Sprechen hatte, sollte anschließend schriftlich ergänzen können, bevor der Beschluss endgültig ist.",
+      "F · Für digitale Schulungen meldet sich fast jede Abteilung separat an. Ein gemeinsamer Einkauf würde wahrscheinlich bessere Preise ermöglichen.",
+      "G · Der neue Kaffeeautomat erkennt verschiedene Tassengrößen, was beim morgendlichen Andrang praktisch ist.",
+      "H · Die Parkplätze am Gebäude wurden frisch markiert; für mich ist der Arbeitsweg mit dem Fahrrad trotzdem angenehmer.",
+    ],
+    questions: [
+      ["Arbeitsproben stärker gewichten",2,"C stellt praktische Fähigkeiten vor den Namen der Schule."],
+      ["Mehrere Zeiten für unterschiedliche Bedürfnisse anbieten",3,"D lehnt ein einheitliches Zeitfenster ab."],
+      ["Rückkehr ans Arbeitspensum schrittweise gestalten",1,"B empfiehlt eine langsame Steigerung."],
+      ["Einheitliche Dateinamen auf weitere Standorte ausweiten",0,"A will das Benennungssystem auch bei Partnerfilialen."],
+      ["Rückmeldung nach der Besprechung ermöglichen",4,"E fordert eine schriftliche Ergänzung vor dem Beschluss."],
+      ["Kursbuchungen zur Kostensenkung bündeln",5,"F regt gemeinsamen Einkauf an."],
+    ],
+  },
+  notices: {
+    labels: ["A","B","C"],
+    texts: ["A · Tauschen Sie Dienste nur innerhalb derselben Qualifikationsgruppe. Der Austausch gilt erst nach Freigabe durch die Schichtleitung.", "B · Reisekostenbelege müssen mit dem entsprechenden Auftrag verknüpft werden. Reichen Sie den Vorgang spätestens zwei Wochen nach der Reise ein.", "C · Für anonymes Feedback zur Einarbeitung steht der gelbe Briefkasten zur Verfügung. Dringende technische Störungen melden Sie stattdessen telefonisch."],
+    questions: [["Welche Frist gilt für Reisekosten?",1,"B nennt zwei Wochen."],["Wann ist ein Schichttausch wirksam?",0,"A fordert eine Freigabe."],["Wie meldet man einen technischen Notfall?",2,"C verweist auf das Telefon."]],
+  },
+  conversations: [
+    ["A: Der Raum für das Teamgespräch ist belegt. B: Ich habe den Besprechungsraum im Erdgeschoss gebucht. Die Zeit bleibt gleich. A: Dann sage ich den Gästen Bescheid.", "Die Uhrzeit ändert sich.", false, "Nur der Ort ändert sich.", ["Wer informiert die Gäste?","Person A","Der Empfang","Niemand","A bietet es an."]],
+    ["A: Hast du das Protokoll von gestern? B: Es liegt schon im Ordner, aber der Beschluss ist noch nicht endgültig. Wir warten bis Mittag auf einen Kommentar aus der Werkstatt.", "Der Beschluss kann sich noch ändern.", true, "Ein Kommentar steht aus.", ["Auf wen wartet das Team?","Auf die Werkstatt","Auf die Kundschaft","Auf die Buchhaltung","Die Werkstatt soll Stellung nehmen."]],
+    ["A: Kann ich die Reisekosten ohne Hotelbeleg einreichen? B: Für die Fahrt ja, die Übernachtung wird aber separat erstattet. Lassen Sie sich vom Hotel eine Rechnung schicken.", "Auch die Übernachtung kann ohne Beleg abgerechnet werden.", false, "Das Hotel soll eine Rechnung senden.", ["Wer stellt den fehlenden Beleg aus?","Das Hotel","Die Bahn","Der Arbeitgeber","Die Rechnung wird beim Hotel angefordert."]],
+    ["A: Ist für den Kurs ein Zertifikat nötig? B: Beim Einsteigerkurs nicht. Für den Aufbaukurs genügt eine Teilnahmebescheinigung über den Einstieg.", "Der Einstieg ist ohne Zertifikat möglich.", true, "Für Einsteiger wird keines verlangt.", ["Was genügt für den Aufbaukurs?","Eine Teilnahmebescheinigung","Ein Arbeitsvertrag","Eine Zusatzprüfung","Die Teilnahme am Einstieg muss lediglich bescheinigt sein."]],
+    ["A: Bist du morgen im Büro? B: Erst nach der Mittagspause. Vormittags arbeite ich unterwegs und kann telefonieren, aber keine größeren Dateien senden.", "Die Person ist schon morgens im Büro.", false, "Sie kommt nach der Mittagspause.", ["Was geht am Vormittag?","Telefonieren","Große Dateien versenden","Eine Sitzung im Büro","Sie ist telefonisch erreichbar."]],
+  ],
+  interview: {
+    text: "Moderator: Herr Radtke, warum hat Ihr Betrieb Mentoren für Auszubildende eingeführt? Radtke: Wir merkten, dass junge Menschen oft dieselben Fragen stellten, aber je nach Abteilung unterschiedliche Antworten erhielten. Mentoren sollten Regeln erklären und Erfahrungen vermitteln. Ausgewählt werden sie nicht nach Dienstalter. Entscheidend ist, dass sie zuhören können und Interesse zeigen. Moderator: Wie viel Zeit ist vorgesehen? Radtke: Jede Woche wird mindestens eine halbe Stunde in den Dienstplan eingetragen. Früher versuchten wir, Gespräche in die Mittagspause zu legen. Das wurde aber nicht von allen als Arbeitszeit anerkannt. Moderator: Dokumentieren Sie die Gespräche? Radtke: Persönliche Themen bleiben vertraulich. Wir sammeln nur Hinweise auf Schwierigkeiten, die mehrere Personen betreffen. Moderator: Was hat sich bereits geändert? Radtke: Wir haben die Reihenfolge bei der Einführung der Maschinen überarbeitet. Außerdem sollen die Auszubildenden künftig in einer gemeinsamen Runde Vorschläge einbringen. Die Runde findet bewusst ohne direkte Vorgesetzte statt.",
+    questions: [
+      ["Welches Problem führte zum Programm?","Widersprüchliche Antworten aus Abteilungen.","Zu viele Auszubildende mit Zertifikat.","Ein fehlendes Gebäude.","Ähnliche Fragen wurden unterschiedlich beantwortet."],
+      ["Was zählt bei der Auswahl?","Zuhören und Interesse zeigen.","Das höchste Dienstalter.","Eine ausländische Ausbildung.","Die soziale Eignung ist ausschlaggebend."],
+      ["Wann finden Gespräche jetzt statt?","Im vorgesehenen Dienstplan.","Nur während der Mittagspause.","Immer an Wochenenden.","Mindestens eine halbe Stunde ist eingeplant."],
+      ["Welche Informationen werden gesammelt?","Probleme, die mehrere betreffen.","Alle persönlichen Einzelheiten.","Fotos von Übungen.","Vertrauliche Inhalte bleiben geschützt."],
+      ["Welche Verbesserung gab es schon?","Eine neue Reihenfolge bei der Maschineneinführung.","Ein neues Abschlusszeugnis.","Eine weitere Nachtschicht.","Die Einführung an Maschinen wurde umgestellt."],
+      ["Wer fehlt bewusst in der geplanten Runde?","Die direkten Vorgesetzten.","Alle Auszubildenden.","Die ersten Mentoren.","Die Runde dient Vorschlägen ohne unmittelbare Leitung."],
+    ],
+  },
+  discussion: {
+    labels: ["Moderatorin", "Bela", "Kira"],
+    texts: ["Moderatorin: Wir sprechen über flexible Arbeitszeiten. Bei den meisten Vorschlägen geht es um Angestellte im Büro, während viele Berufe an Öffnungszeiten gebunden bleiben. Bela: In unserem Laden können die Beschäftigten ihre Wunschzeiten einen Monat vorher eintragen. Immer klappt das nicht. Ich finde aber gut, dass die Leitung Änderungen offen begründet. Kira: Mich beschäftigt die Grenze zur ständigen Erreichbarkeit. Wenn ich den Arbeitsbeginn verschiebe, sollen andere nicht erwarten, dass ich dafür abends antworte. Moderatorin: Kann eine gemeinsame Zeit den Austausch verbessern? Ein Teil der Aufgaben lässt sich vielleicht gut asynchron lösen, Entscheidungen mit vielen Beteiligten aber möglicherweise nicht. Bela: Zusätzlich sollten bestimmte Schichten regelmäßig wechseln. Sonst stehen sie immer denselben Personen offen. Kira: Ich wünsche mir, dass bei neuen Regeln nach drei Monaten auch nach psychischer Belastung gefragt wird. Nur auf erledigte Aufgaben zu schauen reicht nicht."],
+    questions: [
+      ["Wer weist auf Berufe mit festen Öffnungszeiten hin?",0,"Die Moderatorin nennt diesen Unterschied am Anfang."],
+      ["Wer schätzt nachvollziehbare Begründungen von Änderungen?",1,"Bela lobt offen begründete Änderungen."],
+      ["Wer will die private Zeit vor Erwartungen der Erreichbarkeit schützen?",2,"Kira lehnt automatische Erreichbarkeit am Abend ab."],
+      ["Wer erwägt eine gemeinsame Zeit für Entscheidungen?",0,"Die Moderatorin unterscheidet asynchrone Aufgaben und Entscheidungen."],
+      ["Wer fordert einen Wechsel bei der Verteilung bestimmter Schichten?",1,"Bela möchte regelmäßigen Wechsel."],
+      ["Wer verlangt eine Auswertung der Belastung?",2,"Kira fordert Fragen zur psychischen Belastung."],
+    ],
+  },
+  talk: {
+    text: "Die Organisation unseres Betriebs hat sich geändert, nachdem zwei Filialen zusammengelegt wurden. Einige Mitarbeitende kannten die Aufgaben ihrer neuen Kollegen kaum. Statt einer zusätzlichen Dienstanweisung entschieden wir uns für kurze Hospitationen. Ein Tag war dafür zu lang, weil in kleinen Teams jede Stunde zählt. Am Anfang waren es daher zwei Stunden. Wir wählten als erstes Fragen, die Kunden häufig an verschiedenen Stellen stellten. So konnte etwa der Versand beobachten, wie Rückgaben am Empfang erklärt werden. Nach den ersten Durchgängen zeigte sich, dass ein bloßer Besuch ohne Vorbereitung wenig bringt. Seitdem beschreibt jeder Besucher vorher eine Frage. Die gastgebende Stelle bereitet ein Beispiel dazu vor. Die Termine finden in der Regel in einer ruhigen Woche statt, damit Vorgänge auch erklärt werden können. Anschließend kann die beobachtete Abteilung ein kurzes Feedback erhalten. Darin geht es um Abläufe; einzelne Personen werden nicht bewertet. Zur Auswertung betrachten wir unter anderem, wie viele Anfragen bei der richtigen Stelle ankommen. Wir vergleichen dazu ähnliche Monate, weil die Nachfrage im Dezember besonders hoch ist. Ob das Projekt weitergeführt wird, entscheidet sich im Herbst auch daran, ob kleinere Abteilungen eine Vertretung für die Besuchszeiten finden. Ohne diese Unterstützung wäre eine Teilnahme vor allem für größere Teams möglich.",
+    questions: [
+      ["Welcher Anlass führte zum Projekt?","Zwei Filialen wurden zusammengelegt.","Ein Arbeitsgericht verlangte das Projekt.","Ein neuer Betrieb wurde verkauft.","Die neuen Kollegen kannten ihre Aufgaben nicht gut."],
+      ["Welche Maßnahme wurde eingeführt?","Kurze Hospitationen.","Schriftliche Prüfungen für Kunden.","Wöchentliche Abteilungswechsel.","Beobachten und Erklären ersetzen eine weitere Anweisung."],
+      ["Warum dauern die Besuche nur wenige Stunden?","Kleine Teams können nicht lange auf Mitarbeitende verzichten.","Die Gebäude schließen mittags.","Es steht nur ein Gerät bereit.","Lange Ausfälle sind in kleinen Teams schwierig."],
+      ["Was soll vor dem Besuch geschehen?","Eine konkrete Frage einreichen.","Einen Vorgesetzten bewerten.","Das gesamte Protokoll ausfüllen.","Eine Frage hilft bei der Vorbereitung eines Beispiels."],
+      ["Wann werden Termine bevorzugt geplant?","In einer ruhigen Woche.","Am Jahresende.","Im Dezember.","Weniger Betrieb lässt Zeit zum Erklären."],
+      ["Worauf bezieht sich das Feedback?","Auf die Arbeitsabläufe.","Auf die persönliche Leistung.","Auf die Höhe der Löhne.","Personen werden ausdrücklich nicht bewertet."],
+      ["Warum vergleicht man ähnliche Monate?","Das Anfrageaufkommen schwankt im Jahresverlauf.","Alle Prüfungen finden gleichzeitig statt.","Die Teams erhalten verschiedene Rechner.","Im Dezember besteht besonders große Nachfrage."],
+      ["Was brauchen kleinere Abteilungen zur Beteiligung?","Eine Vertretung während der Besuchsstunden.","Eine neue Abteilung für Auswertung.","Längere Öffnungszeiten.","Ohne Vertretung können sie die Besuchenden nicht freistellen."],
+    ],
+  },
+  writing: [
+    { title: "Schreiben Teil 1 · Forumsbeitrag", minutes: 50, words: 150, prompt: "Schreiben Sie einen Forumsbeitrag über flexible Arbeitszeiten.", points: ["Nennen Sie Ihren Standpunkt.", "Erklären Sie die Gründe für den Wunsch nach Flexibilität.", "Beschreiben Sie alternative Arbeitsmodelle.", "Bewerten Sie Vor- und Nachteile."], hints: ["Flexibilität in Schichtarbeit berücksichtigen"],
+      sample: "Viele Menschen wünschen sich flexible Arbeitszeiten, weil sie Beruf und private Verpflichtungen besser miteinander verbinden wollen. Ich halte klare Wahlmöglichkeiten für sinnvoll. Allerdings sollten sie so organisiert werden, dass Kolleginnen und Kollegen verlässlich zusammenarbeiten können.\n\nWer etwa häufig Angehörige begleitet, braucht womöglich andere freie Zeiten als jemand, der kleine Kinder betreut. Ein Modell mit Gleitzeit kann diese Unterschiede auffangen. Es setzt aber voraus, dass Aufgaben unabhängig erledigt werden können. In einer Werkstatt oder im Verkauf ist das nur teilweise möglich. Dort könnten Schichten in einem fairen Verfahren getauscht werden. Der Vorteil besteht darin, dass die Öffnungszeiten gleich bleiben. Manche Personen haben trotzdem weniger Einfluss, wenn sie eine seltene Qualifikation haben.\n\nAuch eine gemeinsame Kernzeit ist eine Option. In diesem Zeitraum lassen sich Fragen im Team klären, während der Rest des Tages flexibel bleibt. Ich würde eine solche Regel zunächst ausprobieren und anschließend sowohl die Arbeitsabläufe als auch die Belastung des Personals auswerten." },
+    { title: "Schreiben Teil 2 · Formelle Nachricht", minutes: 25, words: 100, prompt: "Sie sollen am Freitag eine Übergabe leiten, müssen jedoch kurzfristig eine Kollegin vertreten. Schreiben Sie an Ihren Vorgesetzten.", points: ["Erklären Sie die Überschneidung.", "Entschuldigen Sie sich.", "Bieten Sie eine Alternative an.", "Bitten Sie um Rückmeldung."], hints: ["Konkrete Uhrzeit und Vorbereitung nennen"],
+      sample: "Sehr geehrter Herr Lehmann,\n\nam Freitag wurde ich kurzfristig gebeten, den Empfang ab zehn Uhr zu übernehmen, weil unsere Kollegin erkrankt ist. Leider liegt die Übergabe für das neue Projekt im selben Zeitraum. Ich bitte Sie, die kurzfristige Änderung zu entschuldigen.\n\nIch könnte die Übergabe entweder am Freitag um acht Uhr durchführen oder die wichtigsten Punkte bis Donnerstag schriftlich vorbereiten. In diesem Fall würde Frau Li das Gespräch übernehmen, sofern sie zustimmt. Ich bliebe während meiner Pause für Rückfragen erreichbar.\n\nKönnten Sie mir bitte bis morgen mitteilen, welche Lösung Ihnen besser passt? Dann informiere ich die beteiligten Mitarbeitenden und passe den gemeinsamen Kalendereintrag an.\n\nMit freundlichen Grüßen\nLinh Tran" },
+  ],
+  speaking: [
+    { title: "Sprechen Teil 1 · Vortrag", minutes: 4, prompt: "Wählen Sie ein Thema und beantworten Sie anschließend eine Rückfrage.", options: ["A · Neue Kollegen einarbeiten", "B · Arbeit und Privatleben organisieren"], points: ["Beschreiben Sie Möglichkeiten.", "Nennen und bewerten Sie Vor- und Nachteile.", "Erläutern Sie eine Variante genauer."], hints: ["Ein Beispiel aus einem konkreten Betrieb verwenden"], sample: "Neue Mitarbeiter können schriftliche Leitfäden lesen, einen Kurs besuchen oder eine Kollegin begleiten. Ein Leitfaden ist jederzeit verfügbar, beantwortet aber oft keine ungewöhnlichen Fragen. Eine Hospitation zeigt dagegen den tatsächlichen Ablauf. Ich würde eine Stunde vorbereiten, in der der neue Mitarbeiter zuerst einen Vorgang beobachtet und danach selbst eine Aufgabe übernimmt. Das kostet anfangs Zeit, hilft aber, offene Fragen früh zu klären." },
+    { title: "Sprechen Teil 2 · Diskussion", minutes: 5, prompt: "Sollten Betriebe eine Vier-Tage-Woche anbieten?", points: ["Tauschen Sie Argumente aus.", "Reagieren Sie auf ein Gegenargument.", "Fassen Sie das Ergebnis zusammen."], hints: ["Unterscheiden Sie verkürzte und verdichtete Wochenarbeitszeit"], sample: "A: Ein freier zusätzlicher Tag kann die Erholung verbessern.\nB: Das hängt davon ab, ob die Stunden nur auf vier längere Tage verteilt werden.\nA: Dann könnte ein Pilot in zwei Teams die Belastung und Erreichbarkeit messen.\nB: Mit freiwilliger Teilnahme und einer Auswertung wäre das ein sinnvoller Anfang." },
+  ],
+});

@@ -235,7 +235,6 @@ export function buildRadialFlow(
 export function buildFlow(
   root: VocabNode,
   color: string,
-  _direction: "LR" | "TB" = "LR",
   collapsedIds: Set<string> = new Set()
 ): { nodes: Node<FlowNodeData>[]; edges: Edge[] } {
   const nodes: Node<FlowNodeData>[] = [];

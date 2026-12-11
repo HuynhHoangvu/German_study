@@ -10,7 +10,8 @@ export default function ExamListPage() {
   const [results, setResults] = useState<{ [examId: string]: ExamResult }>({});
 
   useEffect(() => {
-    setResults(getAllExamResults());
+    const frame = requestAnimationFrame(() => setResults(getAllExamResults()));
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   return (
@@ -27,6 +28,10 @@ export default function ExamListPage() {
         tự đánh giá theo checklist tiêu chí vì cần người chấm mới đánh giá chính xác ngữ pháp
         và phát âm.
       </p>
+
+      <Link href="/goethe-b2/de-thi" className="mt-5 block rounded-2xl border border-[var(--border)] bg-[var(--brand-soft)] p-5 font-semibold text-[var(--brand)]">
+        Ngân hàng đề mô phỏng Goethe B2
+      </Link>
 
       <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4">
         {mockExams.map((exam) => {

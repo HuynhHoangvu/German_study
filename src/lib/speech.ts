@@ -10,14 +10,17 @@ export function cleanForSpeech(text: string) {
     .trim();
 }
 
-export function speakGerman(text: string) {
+export function speakGerman(text: string, rate = 0.9, onError?: () => void) {
   if (typeof window === "undefined" || !window.speechSynthesis) return;
   const spoken = cleanForSpeech(text);
   if (!spoken) return;
   window.speechSynthesis.cancel();
   const utterance = new SpeechSynthesisUtterance(spoken);
   utterance.lang = "de-DE";
-  utterance.rate = 0.9;
+  utterance.rate = rate;
+  if (onError) utterance.onerror = (event) => {
+    if (event.error !== "canceled" && event.error !== "interrupted") onError();
+  };
   const voices = window.speechSynthesis.getVoices();
   const germanVoice = voices.find((v) => v.lang.startsWith("de"));
   if (germanVoice) utterance.voice = germanVoice;

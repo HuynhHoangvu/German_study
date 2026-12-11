@@ -1,0 +1,454 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "exam/scoring.json",
+  "type": "object",
+  "properties": {
+    "source_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "source_sections": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "module_max": {
+      "type": "integer"
+    },
+    "module_pass_min": {
+      "type": "integer"
+    },
+    "bands": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "min": {
+            "type": "integer"
+          },
+          "max": {
+            "type": "integer"
+          },
+          "label_de": {
+            "type": "string"
+          },
+          "label_vi": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "min",
+          "max",
+          "label_de",
+          "label_vi"
+        ]
+      }
+    },
+    "objective": {
+      "type": "object",
+      "properties": {
+        "modules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "max_raw": {
+          "type": "integer"
+        },
+        "points_per_correct": {
+          "type": "integer"
+        },
+        "points_per_wrong_or_blank": {
+          "type": "integer"
+        },
+        "score_by_raw": {
+          "type": "array",
+          "items": {
+            "type": "integer"
+          }
+        }
+      },
+      "required": [
+        "modules",
+        "max_raw",
+        "points_per_correct",
+        "points_per_wrong_or_blank",
+        "score_by_raw"
+      ]
+    },
+    "productive": {
+      "type": "object",
+      "properties": {
+        "default_status": {
+          "type": "string"
+        },
+        "score_without_review": {
+          "type": "null"
+        },
+        "auto_ai_score": {
+          "type": "boolean"
+        },
+        "two_independent_raters": {
+          "type": "boolean"
+        },
+        "aggregate_rule": {
+          "type": "string"
+        },
+        "schreiben": {
+          "type": "object",
+          "properties": {
+            "parts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "part": {
+                    "type": "integer"
+                  },
+                  "zero_part_if": {
+                    "type": "object",
+                    "properties": {
+                      "criterion_id": {
+                        "type": "string"
+                      },
+                      "grade": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "criterion_id",
+                      "grade"
+                    ]
+                  },
+                  "criteria": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "points": {
+                          "type": "object",
+                          "properties": {
+                            "A": {
+                              "type": "integer"
+                            },
+                            "B": {
+                              "type": "number"
+                            },
+                            "C": {
+                              "type": "number"
+                            },
+                            "D": {
+                              "type": "number"
+                            },
+                            "E": {
+                              "type": "integer"
+                            }
+                          },
+                          "required": [
+                            "A",
+                            "B",
+                            "C",
+                            "D",
+                            "E"
+                          ]
+                        },
+                        "look_for_vi": {
+                          "type": "string"
+                        },
+                        "levels_vi": {
+                          "type": "object",
+                          "properties": {
+                            "A": {
+                              "type": "string"
+                            },
+                            "B": {
+                              "type": "string"
+                            },
+                            "C": {
+                              "type": "string"
+                            },
+                            "D": {
+                              "type": "string"
+                            },
+                            "E": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "A",
+                            "B",
+                            "C",
+                            "D",
+                            "E"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "points",
+                        "look_for_vi",
+                        "levels_vi"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "part",
+                  "zero_part_if",
+                  "criteria"
+                ]
+              }
+            },
+            "third_review_trigger": {
+              "type": "object",
+              "properties": {
+                "min_strictly_below": {
+                  "type": "integer"
+                },
+                "max_strictly_above": {
+                  "type": "integer"
+                },
+                "unrounded_mean_strictly_below": {
+                  "type": "integer"
+                }
+              },
+              "required": [
+                "min_strictly_below",
+                "max_strictly_above",
+                "unrounded_mean_strictly_below"
+              ]
+            },
+            "third_review_handling": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "parts",
+            "third_review_trigger",
+            "third_review_handling"
+          ]
+        },
+        "sprechen": {
+          "type": "object",
+          "properties": {
+            "parts": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "part": {
+                    "type": "integer"
+                  },
+                  "zero_part_if": {
+                    "type": "object",
+                    "properties": {
+                      "criterion_id": {
+                        "type": "string"
+                      },
+                      "grade": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "criterion_id",
+                      "grade"
+                    ]
+                  },
+                  "criteria": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "properties": {
+                        "id": {
+                          "type": "string"
+                        },
+                        "points": {
+                          "type": "object",
+                          "properties": {
+                            "A": {
+                              "type": "integer"
+                            },
+                            "B": {
+                              "type": "number"
+                            },
+                            "C": {
+                              "type": "number"
+                            },
+                            "D": {
+                              "type": "number"
+                            },
+                            "E": {
+                              "type": "integer"
+                            }
+                          },
+                          "required": [
+                            "A",
+                            "B",
+                            "C",
+                            "D",
+                            "E"
+                          ]
+                        },
+                        "look_for_vi": {
+                          "type": "string"
+                        },
+                        "levels_vi": {
+                          "type": "object",
+                          "properties": {
+                            "A": {
+                              "type": "string"
+                            },
+                            "B": {
+                              "type": "string"
+                            },
+                            "C": {
+                              "type": "string"
+                            },
+                            "D": {
+                              "type": "string"
+                            },
+                            "E": {
+                              "type": "string"
+                            }
+                          },
+                          "required": [
+                            "A",
+                            "B",
+                            "C",
+                            "D",
+                            "E"
+                          ]
+                        }
+                      },
+                      "required": [
+                        "id",
+                        "points",
+                        "look_for_vi",
+                        "levels_vi"
+                      ]
+                    }
+                  }
+                },
+                "required": [
+                  "part",
+                  "zero_part_if",
+                  "criteria"
+                ]
+              }
+            },
+            "shared_criteria": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "id": {
+                    "type": "string"
+                  },
+                  "points": {
+                    "type": "object",
+                    "properties": {
+                      "A": {
+                        "type": "integer"
+                      },
+                      "B": {
+                        "type": "number"
+                      },
+                      "C": {
+                        "type": "number"
+                      },
+                      "D": {
+                        "type": "number"
+                      },
+                      "E": {
+                        "type": "integer"
+                      }
+                    },
+                    "required": [
+                      "A",
+                      "B",
+                      "C",
+                      "D",
+                      "E"
+                    ]
+                  },
+                  "look_for_vi": {
+                    "type": "string"
+                  },
+                  "levels_vi": {
+                    "type": "object",
+                    "properties": {
+                      "A": {
+                        "type": "string"
+                      },
+                      "B": {
+                        "type": "string"
+                      },
+                      "C": {
+                        "type": "string"
+                      },
+                      "D": {
+                        "type": "string"
+                      },
+                      "E": {
+                        "type": "string"
+                      }
+                    },
+                    "required": [
+                      "A",
+                      "B",
+                      "C",
+                      "D",
+                      "E"
+                    ]
+                  }
+                },
+                "required": [
+                  "id",
+                  "points",
+                  "look_for_vi",
+                  "levels_vi"
+                ]
+              }
+            }
+          },
+          "required": [
+            "parts",
+            "shared_criteria"
+          ]
+        }
+      },
+      "required": [
+        "default_status",
+        "score_without_review",
+        "auto_ai_score",
+        "two_independent_raters",
+        "aggregate_rule",
+        "schreiben",
+        "sprechen"
+      ]
+    },
+    "notes_vi": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "source_ids",
+    "source_sections",
+    "module_max",
+    "module_pass_min",
+    "bands",
+    "objective",
+    "productive",
+    "notes_vi"
+  ]
+}

@@ -43,10 +43,13 @@ export default function WortUpgradeTable({ gruppen }: { gruppen: WortGruppe[] })
   const [onlyMarked, setOnlyMarked] = useState(false);
 
   useEffect(() => {
-    try {
-      const saved = localStorage.getItem(HIGHLIGHT_KEY);
-      if (saved) setHighlights(new Set(JSON.parse(saved)));
-    } catch {}
+    const frame = requestAnimationFrame(() => {
+      try {
+        const saved = localStorage.getItem(HIGHLIGHT_KEY);
+        if (saved) setHighlights(new Set(JSON.parse(saved)));
+      } catch {}
+    });
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   function saveHighlights(next: Set<string>) {

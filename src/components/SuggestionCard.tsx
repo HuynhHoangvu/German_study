@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { createElement } from "react";
 import { getTopicIcon } from "@/lib/icons";
 import type { Suggestion } from "@/lib/progress";
 
@@ -9,7 +10,6 @@ const REASON_LABEL: Record<Suggestion["reason"], string> = {
 };
 
 export default function SuggestionCard({ suggestion }: { suggestion: Suggestion }) {
-  const Icon = getTopicIcon(suggestion.slug);
 
   return (
     <Link
@@ -25,7 +25,7 @@ export default function SuggestionCard({ suggestion }: { suggestion: Suggestion 
           className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl text-white"
           style={{ background: suggestion.color }}
         >
-          <Icon size={20} strokeWidth={2.25} />
+          {createElement(getTopicIcon(suggestion.slug), { size: 20, strokeWidth: 2.25 })}
         </div>
         <div className="min-w-0">
           <h3 className="font-semibold text-base truncate">{suggestion.title}</h3>

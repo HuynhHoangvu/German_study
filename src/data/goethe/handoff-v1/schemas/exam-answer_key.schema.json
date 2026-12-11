@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "exam/answer_key.json",
+  "type": "object",
+  "properties": {
+    "exam_id": {
+      "type": "string"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item_id": {
+            "type": "string"
+          },
+          "module": {
+            "type": "string"
+          },
+          "correct_option_id": {
+            "type": "string"
+          },
+          "evidence_de": {
+            "type": "string"
+          },
+          "raw_points": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "item_id",
+          "module",
+          "correct_option_id",
+          "evidence_de",
+          "raw_points"
+        ]
+      }
+    },
+    "productive_guidance": {
+      "type": "object",
+      "properties": {
+        "schreiben": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "guide_vi": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "sample_de": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "id",
+              "guide_vi",
+              "sample_de"
+            ]
+          }
+        },
+        "sprechen": {
+          "type": "object",
+          "properties": {
+            "discussion": {
+              "type": "object",
+              "properties": {
+                "id": {
+                  "type": "string"
+                },
+                "guide_vi": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "sample_turns_de": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "id",
+                "guide_vi",
+                "sample_turns_de"
+              ]
+            },
+            "M01-SA1": {
+              "type": "object",
+              "properties": {
+                "follow_up_de": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "follow_up_de"
+              ]
+            },
+            "M01-SA2": {
+              "type": "object",
+              "properties": {
+                "follow_up_de": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "follow_up_de"
+              ]
+            },
+            "M01-SB1": {
+              "type": "object",
+              "properties": {
+                "follow_up_de": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "follow_up_de"
+              ]
+            },
+            "M01-SB2": {
+              "type": "object",
+              "properties": {
+                "follow_up_de": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "follow_up_de"
+              ]
+            }
+          },
+          "required": [
+            "discussion",
+            "M01-SA1",
+            "M01-SA2",
+            "M01-SB1",
+            "M01-SB2"
+          ]
+        }
+      },
+      "required": [
+        "schreiben",
+        "sprechen"
+      ]
+    }
+  },
+  "required": [
+    "exam_id",
+    "items",
+    "productive_guidance"
+  ]
+}

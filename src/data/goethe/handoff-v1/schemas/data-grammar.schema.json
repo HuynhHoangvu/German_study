@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/grammar.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "de": {
+        "type": "string"
+      },
+      "vi": {
+        "type": "string"
+      },
+      "rule_vi": {
+        "type": "string"
+      },
+      "example_de": {
+        "type": "string"
+      },
+      "example_vi": {
+        "type": "string"
+      },
+      "source_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "de",
+      "vi",
+      "rule_vi",
+      "example_de",
+      "example_vi",
+      "source_id"
+    ]
+  }
+}

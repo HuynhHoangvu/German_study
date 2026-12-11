@@ -1,0 +1,265 @@
+{
+  "release": "1.0.0",
+  "edition": "Erwachsene",
+  "built_on": "2026-12-11",
+  "languages": [
+    "de",
+    "vi"
+  ],
+  "counts": {
+    "topics": 26,
+    "subtopics": 365,
+    "mindmap_nodes": 1345,
+    "mindmap_edges": 1476,
+    "lexicon": 130,
+    "upgrade_site": 566,
+    "upgrade_a2_b2": 26,
+    "redemittel": 16,
+    "grammar": 12,
+    "exercises": 90,
+    "study_plans": 51
+  },
+  "mindmap_node_types": {
+    "root": 26,
+    "subtopic": 365,
+    "entry": 954
+  },
+  "normalized_lexicon_by_kind": {
+    "noun": 26,
+    "verb_preposition": 26,
+    "noun_phrase": 26,
+    "verb_phrase": 26,
+    "noun_verb_connection": 26
+  },
+  "exercises_by_type": {
+    "article_and_plural": 26,
+    "preposition_and_case": 26,
+    "gap": 12,
+    "argument_90s": 26
+  },
+  "per_topic": [
+    {
+      "topic_id": "gesundheit",
+      "subtopics": 9,
+      "imported_leaves": 31,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "kriminalitaet",
+      "subtopics": 10,
+      "imported_leaves": 34,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "verkehr",
+      "subtopics": 21,
+      "imported_leaves": 54,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "umwelt",
+      "subtopics": 20,
+      "imported_leaves": 49,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "arbeit",
+      "subtopics": 20,
+      "imported_leaves": 45,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "bildung",
+      "subtopics": 20,
+      "imported_leaves": 47,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "familie",
+      "subtopics": 15,
+      "imported_leaves": 37,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "wohnen",
+      "subtopics": 20,
+      "imported_leaves": 45,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "reisen",
+      "subtopics": 9,
+      "imported_leaves": 26,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "technologie",
+      "subtopics": 20,
+      "imported_leaves": 44,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "ernaehrung",
+      "subtopics": 9,
+      "imported_leaves": 26,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "freizeit",
+      "subtopics": 8,
+      "imported_leaves": 24,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "kultur",
+      "subtopics": 9,
+      "imported_leaves": 27,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "konsum",
+      "subtopics": 25,
+      "imported_leaves": 56,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "sport",
+      "subtopics": 9,
+      "imported_leaves": 27,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "sprache",
+      "subtopics": 9,
+      "imported_leaves": 26,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "politik",
+      "subtopics": 9,
+      "imported_leaves": 26,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "krankenpflege",
+      "subtopics": 9,
+      "imported_leaves": 32,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "koerper",
+      "subtopics": 9,
+      "imported_leaves": 29,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "notfall",
+      "subtopics": 9,
+      "imported_leaves": 27,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "person",
+      "subtopics": 9,
+      "imported_leaves": 27,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "stadtland",
+      "subtopics": 9,
+      "imported_leaves": 27,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "ehrenamt",
+      "subtopics": 14,
+      "imported_leaves": 39,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "haustiere",
+      "subtopics": 22,
+      "imported_leaves": 52,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "aussehen",
+      "subtopics": 23,
+      "imported_leaves": 52,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    },
+    {
+      "topic_id": "beziehungen",
+      "subtopics": 19,
+      "imported_leaves": 45,
+      "structured_vocabulary": 5,
+      "a2_b2_paths": 1,
+      "topic_exercises": 3
+    }
+  ],
+  "mock_exam": {
+    "complete_sets": 1,
+    "objective_items": 60,
+    "writing_tasks": 2,
+    "speaking_cards": 4,
+    "paired_discussions": 1,
+    "listening_segments": 8,
+    "audio_files": 0
+  },
+  "listening_script_words_whitespace": 1821,
+  "listening_played_words_whitespace": 2814,
+  "writing_sample_words_whitespace": {
+    "M01-W1": 150,
+    "M01-W2": 108
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/mindmap_edges.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "from_id": {
+        "type": "string"
+      },
+      "to_id": {
+        "type": "string"
+      },
+      "relation": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "from_id",
+      "to_id",
+      "relation"
+    ]
+  }
+}

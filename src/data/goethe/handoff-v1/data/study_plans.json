@@ -1,0 +1,1967 @@
+[
+  {
+    "id": "plan:7:1",
+    "plan_days": 7,
+    "day": 1,
+    "total_minutes": 37,
+    "topic_ids": [
+      "gesundheit",
+      "kriminalitaet",
+      "verkehr"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:gesundheit",
+          "ex:prep:gesundheit",
+          "ex:noun:kriminalitaet",
+          "ex:prep:kriminalitaet",
+          "ex:noun:verkehr",
+          "ex:prep:verkehr"
+        ]
+      },
+      {
+        "minutes": 12,
+        "task_vi": "Chọn một câu hỏi theo chủ đề và ghi âm 90 giây để lấy mốc ban đầu.",
+        "resource_ids": [
+          "ex:argument:gesundheit",
+          "ex:argument:kriminalitaet",
+          "ex:argument:verkehr"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g01",
+          "ex:g01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:7:2",
+    "plan_days": 7,
+    "day": 2,
+    "total_minutes": 45,
+    "topic_ids": [
+      "umwelt",
+      "arbeit",
+      "bildung",
+      "familie"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:umwelt",
+          "ex:prep:umwelt",
+          "ex:noun:arbeit",
+          "ex:prep:arbeit",
+          "ex:noun:bildung",
+          "ex:prep:bildung",
+          "ex:noun:familie",
+          "ex:prep:familie"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:umwelt",
+          "ex:argument:arbeit",
+          "ex:argument:bildung",
+          "ex:argument:familie"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g02",
+          "ex:g02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:7:3",
+    "plan_days": 7,
+    "day": 3,
+    "total_minutes": 75,
+    "topic_ids": [
+      "wohnen",
+      "reisen",
+      "technologie",
+      "ernaehrung"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:wohnen",
+          "ex:prep:wohnen",
+          "ex:noun:reisen",
+          "ex:prep:reisen",
+          "ex:noun:technologie",
+          "ex:prep:technologie",
+          "ex:noun:ernaehrung",
+          "ex:prep:ernaehrung"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:wohnen",
+          "ex:argument:reisen",
+          "ex:argument:technologie",
+          "ex:argument:ernaehrung"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g03",
+          "ex:g03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:7:4",
+    "plan_days": 7,
+    "day": 4,
+    "total_minutes": 130,
+    "topic_ids": [
+      "freizeit",
+      "kultur",
+      "konsum"
+    ],
+    "skill": "lesen_hoeren",
+    "exam_resource": "M01:objective",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:freizeit",
+          "ex:prep:freizeit",
+          "ex:noun:kultur",
+          "ex:prep:kultur",
+          "ex:noun:konsum",
+          "ex:prep:konsum"
+        ]
+      },
+      {
+        "minutes": 105,
+        "task_vi": "Làm trọn phần Đọc 65 phút và một lượt mô phỏng Nghe. Ghi điểm độc lập, nghỉ trước khi đổi mô-đun.",
+        "resource_ids": [
+          "M01:objective"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g04",
+          "ex:g04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:7:5",
+    "plan_days": 7,
+    "day": 5,
+    "total_minutes": 100,
+    "topic_ids": [
+      "sport",
+      "sprache",
+      "politik",
+      "krankenpflege"
+    ],
+    "skill": "schreiben",
+    "exam_resource": "M01:schreiben",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:sport",
+          "ex:prep:sport",
+          "ex:noun:sprache",
+          "ex:prep:sprache",
+          "ex:noun:politik",
+          "ex:prep:politik",
+          "ex:noun:krankenpflege",
+          "ex:prep:krankenpflege"
+        ]
+      },
+      {
+        "minutes": 75,
+        "task_vi": "Thi thử Viết 75 phút. Đánh dấu từng chức năng rồi nhờ người chấm theo rubric.",
+        "resource_ids": [
+          "M01:schreiben"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g05",
+          "ex:g05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:7:6",
+    "plan_days": 7,
+    "day": 6,
+    "total_minutes": 55,
+    "topic_ids": [
+      "koerper",
+      "notfall",
+      "person",
+      "stadtland"
+    ],
+    "skill": "sprechen",
+    "exam_resource": "M01:sprechen",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:koerper",
+          "ex:prep:koerper",
+          "ex:noun:notfall",
+          "ex:prep:notfall",
+          "ex:noun:person",
+          "ex:prep:person",
+          "ex:noun:stadtland",
+          "ex:prep:stadtland"
+        ]
+      },
+      {
+        "minutes": 30,
+        "task_vi": "Luyện trọn phần Nói theo cặp, mỗi người chuẩn bị 15 phút. Sau đó đối chiếu rubric và ghi ba lỗi ưu tiên.",
+        "resource_ids": [
+          "M01:sprechen"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g06",
+          "ex:g06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:7:7",
+    "plan_days": 7,
+    "day": 7,
+    "total_minutes": 55,
+    "topic_ids": [
+      "ehrenamt",
+      "haustiere",
+      "aussehen",
+      "beziehungen"
+    ],
+    "skill": "review",
+    "exam_resource": "M01:review",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:ehrenamt",
+          "ex:prep:ehrenamt",
+          "ex:noun:haustiere",
+          "ex:prep:haustiere",
+          "ex:noun:aussehen",
+          "ex:prep:aussehen",
+          "ex:noun:beziehungen",
+          "ex:prep:beziehungen"
+        ]
+      },
+      {
+        "minutes": 30,
+        "task_vi": "Đối chiếu điểm Đọc/Nghe và nhận xét Viết/Nói. Làm lại các câu sai, viết lại một đoạn, nói lại một lập luận.",
+        "resource_ids": [
+          "M01:review"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g07",
+          "ex:g07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:1",
+    "plan_days": 14,
+    "day": 1,
+    "total_minutes": 37,
+    "topic_ids": [
+      "gesundheit"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:gesundheit",
+          "ex:prep:gesundheit"
+        ]
+      },
+      {
+        "minutes": 12,
+        "task_vi": "Chọn một câu hỏi theo chủ đề và ghi âm 90 giây để lấy mốc ban đầu.",
+        "resource_ids": [
+          "ex:argument:gesundheit"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g01",
+          "ex:g01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:2",
+    "plan_days": 14,
+    "day": 2,
+    "total_minutes": 45,
+    "topic_ids": [
+      "kriminalitaet",
+      "verkehr"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:kriminalitaet",
+          "ex:prep:kriminalitaet",
+          "ex:noun:verkehr",
+          "ex:prep:verkehr"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:kriminalitaet",
+          "ex:argument:verkehr"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g02",
+          "ex:g02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:3",
+    "plan_days": 14,
+    "day": 3,
+    "total_minutes": 75,
+    "topic_ids": [
+      "umwelt",
+      "arbeit"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:umwelt",
+          "ex:prep:umwelt",
+          "ex:noun:arbeit",
+          "ex:prep:arbeit"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:umwelt",
+          "ex:argument:arbeit"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g03",
+          "ex:g03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:4",
+    "plan_days": 14,
+    "day": 4,
+    "total_minutes": 40,
+    "topic_ids": [
+      "bildung",
+      "familie"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:bildung",
+          "ex:prep:bildung",
+          "ex:noun:familie",
+          "ex:prep:familie"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:bildung",
+          "ex:argument:familie"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g04",
+          "ex:g04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:5",
+    "plan_days": 14,
+    "day": 5,
+    "total_minutes": 43,
+    "topic_ids": [
+      "wohnen",
+      "reisen"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:wohnen",
+          "ex:prep:wohnen",
+          "ex:noun:reisen",
+          "ex:prep:reisen"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:wohnen",
+          "ex:argument:reisen"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g05",
+          "ex:g05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:6",
+    "plan_days": 14,
+    "day": 6,
+    "total_minutes": 45,
+    "topic_ids": [
+      "technologie",
+      "ernaehrung"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:technologie",
+          "ex:prep:technologie",
+          "ex:noun:ernaehrung",
+          "ex:prep:ernaehrung"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:technologie",
+          "ex:argument:ernaehrung"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g06",
+          "ex:g06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:7",
+    "plan_days": 14,
+    "day": 7,
+    "total_minutes": 75,
+    "topic_ids": [
+      "freizeit",
+      "kultur"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:freizeit",
+          "ex:prep:freizeit",
+          "ex:noun:kultur",
+          "ex:prep:kultur"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:freizeit",
+          "ex:argument:kultur"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g07",
+          "ex:g07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:8",
+    "plan_days": 14,
+    "day": 8,
+    "total_minutes": 40,
+    "topic_ids": [
+      "konsum"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:konsum",
+          "ex:prep:konsum"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:konsum"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g08",
+          "ex:g08"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:9",
+    "plan_days": 14,
+    "day": 9,
+    "total_minutes": 43,
+    "topic_ids": [
+      "sport",
+      "sprache"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:sport",
+          "ex:prep:sport",
+          "ex:noun:sprache",
+          "ex:prep:sprache"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:sport",
+          "ex:argument:sprache"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g09",
+          "ex:g09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:10",
+    "plan_days": 14,
+    "day": 10,
+    "total_minutes": 45,
+    "topic_ids": [
+      "politik",
+      "krankenpflege"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:politik",
+          "ex:prep:politik",
+          "ex:noun:krankenpflege",
+          "ex:prep:krankenpflege"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:politik",
+          "ex:argument:krankenpflege"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g10",
+          "ex:g10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:11",
+    "plan_days": 14,
+    "day": 11,
+    "total_minutes": 130,
+    "topic_ids": [
+      "koerper",
+      "notfall"
+    ],
+    "skill": "lesen_hoeren",
+    "exam_resource": "M01:objective",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:koerper",
+          "ex:prep:koerper",
+          "ex:noun:notfall",
+          "ex:prep:notfall"
+        ]
+      },
+      {
+        "minutes": 105,
+        "task_vi": "Làm trọn phần Đọc 65 phút và một lượt mô phỏng Nghe. Ghi điểm độc lập, nghỉ trước khi đổi mô-đun.",
+        "resource_ids": [
+          "M01:objective"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g11",
+          "ex:g11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:12",
+    "plan_days": 14,
+    "day": 12,
+    "total_minutes": 100,
+    "topic_ids": [
+      "person",
+      "stadtland"
+    ],
+    "skill": "schreiben",
+    "exam_resource": "M01:schreiben",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:person",
+          "ex:prep:person",
+          "ex:noun:stadtland",
+          "ex:prep:stadtland"
+        ]
+      },
+      {
+        "minutes": 75,
+        "task_vi": "Thi thử Viết 75 phút. Đánh dấu từng chức năng rồi nhờ người chấm theo rubric.",
+        "resource_ids": [
+          "M01:schreiben"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g12",
+          "ex:g12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:13",
+    "plan_days": 14,
+    "day": 13,
+    "total_minutes": 55,
+    "topic_ids": [
+      "ehrenamt",
+      "haustiere"
+    ],
+    "skill": "sprechen",
+    "exam_resource": "M01:sprechen",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:ehrenamt",
+          "ex:prep:ehrenamt",
+          "ex:noun:haustiere",
+          "ex:prep:haustiere"
+        ]
+      },
+      {
+        "minutes": 30,
+        "task_vi": "Luyện trọn phần Nói theo cặp, mỗi người chuẩn bị 15 phút. Sau đó đối chiếu rubric và ghi ba lỗi ưu tiên.",
+        "resource_ids": [
+          "M01:sprechen"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g01",
+          "ex:g01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:14:14",
+    "plan_days": 14,
+    "day": 14,
+    "total_minutes": 55,
+    "topic_ids": [
+      "aussehen",
+      "beziehungen"
+    ],
+    "skill": "review",
+    "exam_resource": "M01:review",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:aussehen",
+          "ex:prep:aussehen",
+          "ex:noun:beziehungen",
+          "ex:prep:beziehungen"
+        ]
+      },
+      {
+        "minutes": 30,
+        "task_vi": "Đối chiếu điểm Đọc/Nghe và nhận xét Viết/Nói. Làm lại các câu sai, viết lại một đoạn, nói lại một lập luận.",
+        "resource_ids": [
+          "M01:review"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g02",
+          "ex:g02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:1",
+    "plan_days": 30,
+    "day": 1,
+    "total_minutes": 37,
+    "topic_ids": [
+      "gesundheit"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:gesundheit",
+          "ex:prep:gesundheit"
+        ]
+      },
+      {
+        "minutes": 12,
+        "task_vi": "Chọn một câu hỏi theo chủ đề và ghi âm 90 giây để lấy mốc ban đầu.",
+        "resource_ids": [
+          "ex:argument:gesundheit"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g01",
+          "ex:g01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:2",
+    "plan_days": 30,
+    "day": 2,
+    "total_minutes": 45,
+    "topic_ids": [
+      "gesundheit"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:gesundheit",
+          "ex:prep:gesundheit"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:gesundheit"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g02",
+          "ex:g02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:3",
+    "plan_days": 30,
+    "day": 3,
+    "total_minutes": 75,
+    "topic_ids": [
+      "kriminalitaet"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:kriminalitaet",
+          "ex:prep:kriminalitaet"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:kriminalitaet"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g03",
+          "ex:g03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:4",
+    "plan_days": 30,
+    "day": 4,
+    "total_minutes": 40,
+    "topic_ids": [
+      "verkehr"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:verkehr",
+          "ex:prep:verkehr"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:verkehr"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g04",
+          "ex:g04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:5",
+    "plan_days": 30,
+    "day": 5,
+    "total_minutes": 43,
+    "topic_ids": [
+      "umwelt"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:umwelt",
+          "ex:prep:umwelt"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:umwelt"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g05",
+          "ex:g05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:6",
+    "plan_days": 30,
+    "day": 6,
+    "total_minutes": 45,
+    "topic_ids": [
+      "arbeit"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:arbeit",
+          "ex:prep:arbeit"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:arbeit"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g06",
+          "ex:g06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:7",
+    "plan_days": 30,
+    "day": 7,
+    "total_minutes": 75,
+    "topic_ids": [
+      "bildung"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:bildung",
+          "ex:prep:bildung"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:bildung"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g07",
+          "ex:g07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:8",
+    "plan_days": 30,
+    "day": 8,
+    "total_minutes": 40,
+    "topic_ids": [
+      "familie"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:familie",
+          "ex:prep:familie"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:familie"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g08",
+          "ex:g08"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:9",
+    "plan_days": 30,
+    "day": 9,
+    "total_minutes": 43,
+    "topic_ids": [
+      "familie"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:familie",
+          "ex:prep:familie"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:familie"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g09",
+          "ex:g09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:10",
+    "plan_days": 30,
+    "day": 10,
+    "total_minutes": 45,
+    "topic_ids": [
+      "wohnen"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:wohnen",
+          "ex:prep:wohnen"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:wohnen"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g10",
+          "ex:g10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:11",
+    "plan_days": 30,
+    "day": 11,
+    "total_minutes": 75,
+    "topic_ids": [
+      "reisen"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:reisen",
+          "ex:prep:reisen"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:reisen"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g11",
+          "ex:g11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:12",
+    "plan_days": 30,
+    "day": 12,
+    "total_minutes": 40,
+    "topic_ids": [
+      "technologie"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:technologie",
+          "ex:prep:technologie"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:technologie"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g12",
+          "ex:g12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:13",
+    "plan_days": 30,
+    "day": 13,
+    "total_minutes": 43,
+    "topic_ids": [
+      "ernaehrung"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:ernaehrung",
+          "ex:prep:ernaehrung"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:ernaehrung"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g01",
+          "ex:g01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:14",
+    "plan_days": 30,
+    "day": 14,
+    "total_minutes": 45,
+    "topic_ids": [
+      "freizeit"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:freizeit",
+          "ex:prep:freizeit"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:freizeit"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g02",
+          "ex:g02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:15",
+    "plan_days": 30,
+    "day": 15,
+    "total_minutes": 75,
+    "topic_ids": [
+      "kultur"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:kultur",
+          "ex:prep:kultur"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:kultur"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g03",
+          "ex:g03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:16",
+    "plan_days": 30,
+    "day": 16,
+    "total_minutes": 40,
+    "topic_ids": [
+      "konsum"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:konsum",
+          "ex:prep:konsum"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:konsum"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g04",
+          "ex:g04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:17",
+    "plan_days": 30,
+    "day": 17,
+    "total_minutes": 43,
+    "topic_ids": [
+      "konsum"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:konsum",
+          "ex:prep:konsum"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:konsum"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g05",
+          "ex:g05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:18",
+    "plan_days": 30,
+    "day": 18,
+    "total_minutes": 45,
+    "topic_ids": [
+      "sport"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:sport",
+          "ex:prep:sport"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:sport"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g06",
+          "ex:g06"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:19",
+    "plan_days": 30,
+    "day": 19,
+    "total_minutes": 75,
+    "topic_ids": [
+      "sprache"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:sprache",
+          "ex:prep:sprache"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:sprache"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g07",
+          "ex:g07"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:20",
+    "plan_days": 30,
+    "day": 20,
+    "total_minutes": 40,
+    "topic_ids": [
+      "politik"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:politik",
+          "ex:prep:politik"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:politik"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g08",
+          "ex:g08"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:21",
+    "plan_days": 30,
+    "day": 21,
+    "total_minutes": 43,
+    "topic_ids": [
+      "krankenpflege"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:krankenpflege",
+          "ex:prep:krankenpflege"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:krankenpflege"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g09",
+          "ex:g09"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:22",
+    "plan_days": 30,
+    "day": 22,
+    "total_minutes": 45,
+    "topic_ids": [
+      "koerper"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:koerper",
+          "ex:prep:koerper"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:koerper"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g10",
+          "ex:g10"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:23",
+    "plan_days": 30,
+    "day": 23,
+    "total_minutes": 75,
+    "topic_ids": [
+      "notfall"
+    ],
+    "skill": "reading_and_writing",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:notfall",
+          "ex:prep:notfall"
+        ]
+      },
+      {
+        "minutes": 50,
+        "task_vi": "Đọc một đoạn từ Modellsatz Goethe. Tìm ba cặp diễn đạt lại, sau đó nêu quan điểm về một câu hỏi chủ đề bằng 4–5 câu.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:notfall"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g11",
+          "ex:g11"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:24",
+    "plan_days": 30,
+    "day": 24,
+    "total_minutes": 40,
+    "topic_ids": [
+      "notfall"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:notfall",
+          "ex:prep:notfall"
+        ]
+      },
+      {
+        "minutes": 15,
+        "task_vi": "Dùng câu hỏi chủ đề để luyện nói. Xem lại bản thu và bổ sung một ví dụ cụ thể.",
+        "resource_ids": [
+          "ex:argument:notfall"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g12",
+          "ex:g12"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:25",
+    "plan_days": 30,
+    "day": 25,
+    "total_minutes": 43,
+    "topic_ids": [
+      "person"
+    ],
+    "skill": "speaking_and_writing_drill",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:person",
+          "ex:prep:person"
+        ]
+      },
+      {
+        "minutes": 18,
+        "task_vi": "Dùng câu hỏi chủ đề để viết một đoạn 80–100 từ theo bố cục ý kiến, lý do, ví dụ và kết luận.",
+        "resource_ids": [
+          "ex:argument:person"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g01",
+          "ex:g01"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:26",
+    "plan_days": 30,
+    "day": 26,
+    "total_minutes": 45,
+    "topic_ids": [
+      "stadtland"
+    ],
+    "skill": "listening_and_speaking",
+    "exam_resource": null,
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:stadtland",
+          "ex:prep:stadtland"
+        ]
+      },
+      {
+        "minutes": 20,
+        "task_vi": "Nghe một đoạn từ Modellsatz Goethe, ghi ý chính và hai chi tiết. Dùng một câu hỏi chủ đề để tóm tắt hoặc phản hồi thành tiếng.",
+        "resource_ids": [
+          "source:goethe_practice",
+          "ex:argument:stadtland"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g02",
+          "ex:g02"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:27",
+    "plan_days": 30,
+    "day": 27,
+    "total_minutes": 130,
+    "topic_ids": [
+      "ehrenamt"
+    ],
+    "skill": "lesen_hoeren",
+    "exam_resource": "M01:objective",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:ehrenamt",
+          "ex:prep:ehrenamt"
+        ]
+      },
+      {
+        "minutes": 105,
+        "task_vi": "Làm trọn phần Đọc 65 phút và một lượt mô phỏng Nghe. Ghi điểm độc lập, nghỉ trước khi đổi mô-đun.",
+        "resource_ids": [
+          "M01:objective"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g03",
+          "ex:g03"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:28",
+    "plan_days": 30,
+    "day": 28,
+    "total_minutes": 100,
+    "topic_ids": [
+      "haustiere"
+    ],
+    "skill": "schreiben",
+    "exam_resource": "M01:schreiben",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:haustiere",
+          "ex:prep:haustiere"
+        ]
+      },
+      {
+        "minutes": 75,
+        "task_vi": "Thi thử Viết 75 phút. Đánh dấu từng chức năng rồi nhờ người chấm theo rubric.",
+        "resource_ids": [
+          "M01:schreiben"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g04",
+          "ex:g04"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:29",
+    "plan_days": 30,
+    "day": 29,
+    "total_minutes": 55,
+    "topic_ids": [
+      "aussehen"
+    ],
+    "skill": "sprechen",
+    "exam_resource": "M01:sprechen",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:aussehen",
+          "ex:prep:aussehen"
+        ]
+      },
+      {
+        "minutes": 30,
+        "task_vi": "Luyện trọn phần Nói theo cặp, mỗi người chuẩn bị 15 phút. Sau đó đối chiếu rubric và ghi ba lỗi ưu tiên.",
+        "resource_ids": [
+          "M01:sprechen"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g05",
+          "ex:g05"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "plan:30:30",
+    "plan_days": 30,
+    "day": 30,
+    "total_minutes": 55,
+    "topic_ids": [
+      "beziehungen"
+    ],
+    "skill": "review",
+    "exam_resource": "M01:review",
+    "activities": [
+      {
+        "minutes": 15,
+        "task_vi": "Ôn mạo từ, dạng số nhiều và cụm động từ. Trả lời bài tập theo chủ đề.",
+        "resource_ids": [
+          "ex:noun:beziehungen",
+          "ex:prep:beziehungen"
+        ]
+      },
+      {
+        "minutes": 30,
+        "task_vi": "Đối chiếu điểm Đọc/Nghe và nhận xét Viết/Nói. Làm lại các câu sai, viết lại một đoạn, nói lại một lập luận.",
+        "resource_ids": [
+          "M01:review"
+        ]
+      },
+      {
+        "minutes": 10,
+        "task_vi": "Ôn một điểm ngữ pháp và ghi một lỗi thực tế kèm câu sửa.",
+        "resource_ids": [
+          "g06",
+          "ex:g06"
+        ]
+      }
+    ]
+  }
+]

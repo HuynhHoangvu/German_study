@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { createElement, useEffect, useState } from "react";
 import Link from "next/link";
 import { Topic } from "@/types/topic";
 import { getTopicProgress } from "@/lib/progress";
@@ -8,10 +8,10 @@ import { getTopicIcon } from "@/lib/icons";
 
 export default function TopicCard({ topic, totalNodes }: { topic: Topic; totalNodes: number }) {
   const [progress, setProgress] = useState(0);
-  const Icon = getTopicIcon(topic.slug);
 
   useEffect(() => {
-    setProgress(getTopicProgress(topic.slug, totalNodes));
+    const frame = requestAnimationFrame(() => setProgress(getTopicProgress(topic.slug, totalNodes)));
+    return () => cancelAnimationFrame(frame);
   }, [topic.slug, totalNodes]);
 
   return (
@@ -23,7 +23,7 @@ export default function TopicCard({ topic, totalNodes }: { topic: Topic; totalNo
         className="mb-3 inline-flex h-10 w-10 items-center justify-center rounded-xl text-white"
         style={{ background: topic.color }}
       >
-        <Icon size={20} strokeWidth={2.25} />
+        {createElement(getTopicIcon(topic.slug), { size: 20, strokeWidth: 2.25 })}
       </div>
       <div className="flex items-center gap-2">
         <h3 className="font-semibold text-base">{topic.title}</h3>

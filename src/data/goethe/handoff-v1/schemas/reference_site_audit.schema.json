@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "reference_site_audit.json",
+  "type": "object",
+  "properties": {
+    "target_url": {
+      "type": "string"
+    },
+    "http_status": {
+      "type": "integer"
+    },
+    "visible_table_rows": {
+      "type": "integer"
+    },
+    "local_rows": {
+      "type": "integer"
+    },
+    "exact_base_target_pairs_in_common": {
+      "type": "integer"
+    },
+    "local_groups": {
+      "type": "object",
+      "properties": {
+        "verben": {
+          "type": "integer"
+        },
+        "nomen": {
+          "type": "integer"
+        },
+        "nomen-praep": {
+          "type": "integer"
+        },
+        "adjektive": {
+          "type": "integer"
+        },
+        "adverbien": {
+          "type": "integer"
+        }
+      },
+      "required": [
+        "verben",
+        "nomen",
+        "nomen-praep",
+        "adjektive",
+        "adverbien"
+      ]
+    },
+    "page_observed_vi": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "import_delta_vi": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "visible_section_headers": {
+      "type": "integer"
+    }
+  },
+  "required": [
+    "target_url",
+    "http_status",
+    "visible_table_rows",
+    "local_rows",
+    "exact_base_target_pairs_in_common",
+    "local_groups",
+    "page_observed_vi",
+    "import_delta_vi",
+    "visible_section_headers"
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/topics.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "de": {
+        "type": "string"
+      },
+      "vi": {
+        "type": "string"
+      },
+      "description_de": {
+        "type": "string"
+      },
+      "level_hint": {
+        "type": "string"
+      },
+      "root_node_id": {
+        "type": "string"
+      },
+      "source_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "de",
+      "vi",
+      "description_de",
+      "level_hint",
+      "root_node_id",
+      "source_id"
+    ]
+  }
+}

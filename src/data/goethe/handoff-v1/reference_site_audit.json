@@ -1,0 +1,23 @@
+{
+  "target_url": "https://german-study-9ay7.vercel.app/nang-cap-tu",
+  "http_status": 200,
+  "visible_table_rows": 566,
+  "local_rows": 566,
+  "exact_base_target_pairs_in_common": 566,
+  "local_groups": {
+    "verben": 184,
+    "nomen": 98,
+    "nomen-praep": 103,
+    "adjektive": 106,
+    "adverbien": 75
+  },
+  "page_observed_vi": [
+    "Bảng phân nhóm, hai cột từ gốc và từ nâng cấp, quan hệ gần nghĩa/trái nghĩa, ví dụ Đức.",
+    "Trang mô tả thao tác mở nghĩa và nghe phát âm. Mã cục bộ cho thấy phần tìm kiếm, lọc theo ngữ cảnh và đánh dấu. Chưa thử tương tác trong trình duyệt."
+  ],
+  "import_delta_vi": [
+    "Giữ bản gốc và nguồn cho từng mục. Chỉ gắn nhãn bậc A2/B1/B2 có lưu ý ngữ cảnh trong bộ biên soạn mới.",
+    "Nối nội dung qua topic_id, ID node và đồ thị; tách nguồn chính thức, nội dung gốc của dự án và nội dung tự luyện."
+  ],
+  "visible_section_headers": 30
+}

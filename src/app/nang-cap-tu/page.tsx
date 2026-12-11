@@ -1,5 +1,6 @@
 import { wortGruppen, countRows } from "@/data/wortUpgrade";
 import WortUpgradeTable from "@/components/WortUpgradeTable";
+import Link from "next/link";
 
 export const metadata = {
   title: "A1/A2 → B2 | Deutsch Mindmap",
@@ -32,6 +33,13 @@ export default function NangCapTuPage() {
           xem nghĩa.
         </p>
 
+        <Link href="/goethe-b2/lo-trinh" className="mt-4 mr-2 inline-flex rounded-xl bg-[#2563eb] px-4 py-2 font-semibold text-white">
+          Vào Goethe B2 Master
+        </Link>
+        <Link href="/goethe-b2" className="mt-4 inline-flex rounded-xl border border-[var(--border)] bg-[var(--brand-soft)] px-4 py-2 font-semibold text-[var(--brand)]">
+          Mở kho học Goethe B2 theo chủ đề
+        </Link>
+
         <nav className="mt-4 flex flex-wrap gap-2">
           {wortGruppen.map((g) => (
             <a
@@ -58,7 +66,9 @@ export default function NangCapTuPage() {
         </p>
       </section>
 
-      <WortUpgradeTable gruppen={wortGruppen} />
+      <div id="bang-nang-cap" className="scroll-mt-24">
+        <WortUpgradeTable gruppen={wortGruppen} />
+      </div>
     </div>
   );
 }

@@ -1,0 +1,85 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/exercises.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "topic_id": {
+        "anyOf": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "type": {
+        "type": "string"
+      },
+      "ref_id": {
+        "type": "string"
+      },
+      "prompt_de": {
+        "type": "string"
+      },
+      "prompt_vi": {
+        "type": "string"
+      },
+      "answer": {
+        "anyOf": [
+          {
+            "type": "object",
+            "properties": {
+              "article": {
+                "type": "string"
+              },
+              "plural_de": {
+                "type": "string"
+              },
+              "preposition_de": {
+                "type": "string"
+              },
+              "governed_case": {
+                "type": "string"
+              },
+              "accepted_de": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              }
+            }
+          },
+          {
+            "type": "null"
+          }
+        ]
+      },
+      "feedback_vi": {
+        "type": "string"
+      },
+      "cues_de": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      }
+    },
+    "required": [
+      "id",
+      "topic_id",
+      "type",
+      "ref_id",
+      "prompt_de",
+      "prompt_vi",
+      "answer",
+      "feedback_vi"
+    ]
+  }
+}

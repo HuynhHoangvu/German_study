@@ -1,0 +1,3287 @@
+[
+  {
+    "id": "node:gesundheit:root/schlechte-gewohnheiten",
+    "topic_id": "gesundheit",
+    "de": "Schlechte Gewohnheiten",
+    "vi": "thói quen xấu",
+    "depth": 1,
+    "parent_node_id": "node:gesundheit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/vorteile-fastfood",
+    "topic_id": "gesundheit",
+    "de": "\"Vorteile\" von Fast Food",
+    "vi": "lợi ích của fastfood",
+    "depth": 1,
+    "parent_node_id": "node:gesundheit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/probleme",
+    "topic_id": "gesundheit",
+    "de": "Probleme",
+    "vi": "vấn đề sức khỏe",
+    "depth": 1,
+    "parent_node_id": "node:gesundheit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/praevention",
+    "topic_id": "gesundheit",
+    "de": "Prävention",
+    "vi": "phòng ngừa",
+    "depth": 1,
+    "parent_node_id": "node:gesundheit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/wortarten",
+    "topic_id": "gesundheit",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:gesundheit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/wortarten/wortarten-nomen",
+    "topic_id": "gesundheit",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:gesundheit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/wortarten/wortarten-phrasen",
+    "topic_id": "gesundheit",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:gesundheit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/wortarten/wortarten-verben",
+    "topic_id": "gesundheit",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:gesundheit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:gesundheit:root/wortarten/wortarten-adjektive",
+    "topic_id": "gesundheit",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:gesundheit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/arten",
+    "topic_id": "kriminalitaet",
+    "de": "Arten von Straftaten",
+    "vi": "các loại tội phạm",
+    "depth": 1,
+    "parent_node_id": "node:kriminalitaet:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/ursachen",
+    "topic_id": "kriminalitaet",
+    "de": "Ursachen",
+    "vi": "nguyên nhân",
+    "depth": 1,
+    "parent_node_id": "node:kriminalitaet:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/folgen",
+    "topic_id": "kriminalitaet",
+    "de": "Folgen",
+    "vi": "hậu quả",
+    "depth": 1,
+    "parent_node_id": "node:kriminalitaet:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/bekaempfung",
+    "topic_id": "kriminalitaet",
+    "de": "Bekämpfung",
+    "vi": "phòng chống",
+    "depth": 1,
+    "parent_node_id": "node:kriminalitaet:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/meinung",
+    "topic_id": "kriminalitaet",
+    "de": "Meine Meinung",
+    "vi": "quan điểm cá nhân",
+    "depth": 1,
+    "parent_node_id": "node:kriminalitaet:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/wortarten",
+    "topic_id": "kriminalitaet",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:kriminalitaet:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/wortarten/wortarten-nomen",
+    "topic_id": "kriminalitaet",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:kriminalitaet:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/wortarten/wortarten-phrasen",
+    "topic_id": "kriminalitaet",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:kriminalitaet:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/wortarten/wortarten-verben",
+    "topic_id": "kriminalitaet",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:kriminalitaet:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kriminalitaet:root/wortarten/wortarten-adjektive",
+    "topic_id": "kriminalitaet",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:kriminalitaet:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/verkehrsmittel",
+    "topic_id": "verkehr",
+    "de": "Verkehrsmittel",
+    "vi": "phương tiện giao thông",
+    "depth": 1,
+    "parent_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/probleme",
+    "topic_id": "verkehr",
+    "de": "Probleme",
+    "vi": "vấn đề",
+    "depth": 1,
+    "parent_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/vorteile",
+    "topic_id": "verkehr",
+    "de": "Vor- und Nachteile Auto",
+    "vi": "ưu nhược điểm ô tô",
+    "depth": 1,
+    "parent_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/loesungen",
+    "topic_id": "verkehr",
+    "de": "Lösungen",
+    "vi": "giải pháp",
+    "depth": 1,
+    "parent_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/zukunft",
+    "topic_id": "verkehr",
+    "de": "Zukunft",
+    "vi": "tương lai",
+    "depth": 1,
+    "parent_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends",
+    "topic_id": "verkehr",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-elektroauto",
+    "topic_id": "verkehr",
+    "de": "Elektroautos",
+    "vi": "xe điện",
+    "depth": 2,
+    "parent_node_id": "node:verkehr:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-vorteile",
+    "topic_id": "verkehr",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-elektroauto",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-nachteile",
+    "topic_id": "verkehr",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-elektroauto",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-alt",
+    "topic_id": "verkehr",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-elektroauto",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-elektroauto/trend-elektroauto-vn",
+    "topic_id": "verkehr",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-elektroauto",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-autofrei",
+    "topic_id": "verkehr",
+    "de": "Autofreie Innenstadt",
+    "vi": "cấm ô tô trong trung tâm thành phố",
+    "depth": 2,
+    "parent_node_id": "node:verkehr:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-autofrei/trend-autofrei-vorteile",
+    "topic_id": "verkehr",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-autofrei",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-autofrei/trend-autofrei-nachteile",
+    "topic_id": "verkehr",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-autofrei",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-autofrei/trend-autofrei-alt",
+    "topic_id": "verkehr",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-autofrei",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/trends/trend-autofrei/trend-autofrei-vn",
+    "topic_id": "verkehr",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:verkehr:root/trends/trend-autofrei",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/wortarten",
+    "topic_id": "verkehr",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:verkehr:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/wortarten/wortarten-nomen",
+    "topic_id": "verkehr",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:verkehr:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/wortarten/wortarten-phrasen",
+    "topic_id": "verkehr",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:verkehr:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/wortarten/wortarten-verben",
+    "topic_id": "verkehr",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:verkehr:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:verkehr:root/wortarten/wortarten-adjektive",
+    "topic_id": "verkehr",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:verkehr:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/probleme",
+    "topic_id": "umwelt",
+    "de": "Umweltprobleme",
+    "vi": "vấn đề môi trường",
+    "depth": 1,
+    "parent_node_id": "node:umwelt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/ursachen",
+    "topic_id": "umwelt",
+    "de": "Ursachen",
+    "vi": "nguyên nhân",
+    "depth": 1,
+    "parent_node_id": "node:umwelt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/folgen",
+    "topic_id": "umwelt",
+    "de": "Folgen",
+    "vi": "hậu quả",
+    "depth": 1,
+    "parent_node_id": "node:umwelt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/loesungen",
+    "topic_id": "umwelt",
+    "de": "Lösungen",
+    "vi": "giải pháp",
+    "depth": 1,
+    "parent_node_id": "node:umwelt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends",
+    "topic_id": "umwelt",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:umwelt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-plastik",
+    "topic_id": "umwelt",
+    "de": "Plastikverpackungen und Umweltsteuer",
+    "vi": "bao bì nhựa và thuế môi trường",
+    "depth": 2,
+    "parent_node_id": "node:umwelt:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-plastik/trend-plastik-vorteile",
+    "topic_id": "umwelt",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-plastik",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-plastik/trend-plastik-nachteile",
+    "topic_id": "umwelt",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-plastik",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-plastik/trend-plastik-alt",
+    "topic_id": "umwelt",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-plastik",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-plastik/trend-plastik-vn",
+    "topic_id": "umwelt",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-plastik",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-secondhand",
+    "topic_id": "umwelt",
+    "de": "Second-Hand-Artikel kaufen",
+    "vi": "mua đồ cũ",
+    "depth": 2,
+    "parent_node_id": "node:umwelt:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-secondhand/trend-secondhand-vorteile",
+    "topic_id": "umwelt",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-secondhand",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-secondhand/trend-secondhand-nachteile",
+    "topic_id": "umwelt",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-secondhand",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-secondhand/trend-secondhand-alt",
+    "topic_id": "umwelt",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-secondhand",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/trends/trend-secondhand/trend-secondhand-vn",
+    "topic_id": "umwelt",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:umwelt:root/trends/trend-secondhand",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/wortarten",
+    "topic_id": "umwelt",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:umwelt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/wortarten/wortarten-nomen",
+    "topic_id": "umwelt",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:umwelt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/wortarten/wortarten-phrasen",
+    "topic_id": "umwelt",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:umwelt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/wortarten/wortarten-verben",
+    "topic_id": "umwelt",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:umwelt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:umwelt:root/wortarten/wortarten-adjektive",
+    "topic_id": "umwelt",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:umwelt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/bewerbung",
+    "topic_id": "arbeit",
+    "de": "Bewerbung",
+    "vi": "hồ sơ xin việc",
+    "depth": 1,
+    "parent_node_id": "node:arbeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/arbeitsformen",
+    "topic_id": "arbeit",
+    "de": "Arbeitsformen",
+    "vi": "hình thức làm việc",
+    "depth": 1,
+    "parent_node_id": "node:arbeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/probleme",
+    "topic_id": "arbeit",
+    "de": "Probleme im Job",
+    "vi": "vấn đề trong công việc",
+    "depth": 1,
+    "parent_node_id": "node:arbeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/worklife",
+    "topic_id": "arbeit",
+    "de": "Work-Life-Balance",
+    "vi": "cân bằng cuộc sống - công việc",
+    "depth": 1,
+    "parent_node_id": "node:arbeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends",
+    "topic_id": "arbeit",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:arbeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-homeoffice",
+    "topic_id": "arbeit",
+    "de": "Home-Office",
+    "vi": "làm việc tại nhà",
+    "depth": 2,
+    "parent_node_id": "node:arbeit:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-vorteile",
+    "topic_id": "arbeit",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-homeoffice",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-nachteile",
+    "topic_id": "arbeit",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-homeoffice",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-alt",
+    "topic_id": "arbeit",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-homeoffice",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-homeoffice/trend-homeoffice-vn",
+    "topic_id": "arbeit",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-homeoffice",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-4tage",
+    "topic_id": "arbeit",
+    "de": "die 4-Tage-Woche",
+    "vi": "tuần làm việc 4 ngày",
+    "depth": 2,
+    "parent_node_id": "node:arbeit:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-4tage/trend-4tage-vorteile",
+    "topic_id": "arbeit",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-4tage",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-4tage/trend-4tage-nachteile",
+    "topic_id": "arbeit",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-4tage",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-4tage/trend-4tage-alt",
+    "topic_id": "arbeit",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-4tage",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/trends/trend-4tage/trend-4tage-vn",
+    "topic_id": "arbeit",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:arbeit:root/trends/trend-4tage",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/wortarten",
+    "topic_id": "arbeit",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:arbeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/wortarten/wortarten-nomen",
+    "topic_id": "arbeit",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:arbeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/wortarten/wortarten-phrasen",
+    "topic_id": "arbeit",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:arbeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/wortarten/wortarten-verben",
+    "topic_id": "arbeit",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:arbeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:arbeit:root/wortarten/wortarten-adjektive",
+    "topic_id": "arbeit",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:arbeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/system",
+    "topic_id": "bildung",
+    "de": "Bildungssystem",
+    "vi": "hệ thống giáo dục",
+    "depth": 1,
+    "parent_node_id": "node:bildung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/vorteile",
+    "topic_id": "bildung",
+    "de": "Vorteile guter Bildung",
+    "vi": "lợi ích giáo dục tốt",
+    "depth": 1,
+    "parent_node_id": "node:bildung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/probleme",
+    "topic_id": "bildung",
+    "de": "Probleme",
+    "vi": "vấn đề",
+    "depth": 1,
+    "parent_node_id": "node:bildung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/lebenslang",
+    "topic_id": "bildung",
+    "de": "Lebenslanges Lernen",
+    "vi": "học tập suốt đời",
+    "depth": 1,
+    "parent_node_id": "node:bildung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends",
+    "topic_id": "bildung",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:bildung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-gapyear",
+    "topic_id": "bildung",
+    "de": "Gap-Year nach dem Studium",
+    "vi": "năm nghỉ sau khi tốt nghiệp",
+    "depth": 2,
+    "parent_node_id": "node:bildung:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-gapyear/trend-gapyear-vorteile",
+    "topic_id": "bildung",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-gapyear",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-gapyear/trend-gapyear-nachteile",
+    "topic_id": "bildung",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-gapyear",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-gapyear/trend-gapyear-alt",
+    "topic_id": "bildung",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-gapyear",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-gapyear/trend-gapyear-vn",
+    "topic_id": "bildung",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-gapyear",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-fremdsprachen-kiga",
+    "topic_id": "bildung",
+    "de": "Fremdsprachen ab dem Kindergarten",
+    "vi": "học ngoại ngữ từ tuổi mẫu giáo",
+    "depth": 2,
+    "parent_node_id": "node:bildung:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-vorteile",
+    "topic_id": "bildung",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-fremdsprachen-kiga",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-nachteile",
+    "topic_id": "bildung",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-fremdsprachen-kiga",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-alt",
+    "topic_id": "bildung",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-fremdsprachen-kiga",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/trends/trend-fremdsprachen-kiga/trend-fremdsprachen-kiga-vn",
+    "topic_id": "bildung",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:bildung:root/trends/trend-fremdsprachen-kiga",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/wortarten",
+    "topic_id": "bildung",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:bildung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/wortarten/wortarten-nomen",
+    "topic_id": "bildung",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:bildung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/wortarten/wortarten-phrasen",
+    "topic_id": "bildung",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:bildung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/wortarten/wortarten-verben",
+    "topic_id": "bildung",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:bildung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:bildung:root/wortarten/wortarten-adjektive",
+    "topic_id": "bildung",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:bildung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/formen",
+    "topic_id": "familie",
+    "de": "Familienformen",
+    "vi": "hình thức gia đình",
+    "depth": 1,
+    "parent_node_id": "node:familie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/erziehung",
+    "topic_id": "familie",
+    "de": "Erziehung",
+    "vi": "nuôi dạy con",
+    "depth": 1,
+    "parent_node_id": "node:familie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/probleme",
+    "topic_id": "familie",
+    "de": "Probleme",
+    "vi": "vấn đề gia đình",
+    "depth": 1,
+    "parent_node_id": "node:familie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/wandel",
+    "topic_id": "familie",
+    "de": "Wandel der Familie",
+    "vi": "sự thay đổi của gia đình",
+    "depth": 1,
+    "parent_node_id": "node:familie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/trends",
+    "topic_id": "familie",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:familie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/trends/trend-kinderbetreuung",
+    "topic_id": "familie",
+    "de": "Kinderbetreuung durch Großeltern oder Kita",
+    "vi": "trẻ em được chăm sóc bởi ông bà hay đi nhà trẻ",
+    "depth": 2,
+    "parent_node_id": "node:familie:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-vorteile",
+    "topic_id": "familie",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:familie:root/trends/trend-kinderbetreuung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-nachteile",
+    "topic_id": "familie",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:familie:root/trends/trend-kinderbetreuung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-alt",
+    "topic_id": "familie",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:familie:root/trends/trend-kinderbetreuung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/trends/trend-kinderbetreuung/trend-kinderbetreuung-vn",
+    "topic_id": "familie",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:familie:root/trends/trend-kinderbetreuung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/wortarten",
+    "topic_id": "familie",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:familie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/wortarten/wortarten-nomen",
+    "topic_id": "familie",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:familie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/wortarten/wortarten-phrasen",
+    "topic_id": "familie",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:familie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/wortarten/wortarten-verben",
+    "topic_id": "familie",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:familie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:familie:root/wortarten/wortarten-adjektive",
+    "topic_id": "familie",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:familie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/wohnformen",
+    "topic_id": "wohnen",
+    "de": "Wohnformen",
+    "vi": "hình thức nhà ở",
+    "depth": 1,
+    "parent_node_id": "node:wohnen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/wohnungssuche",
+    "topic_id": "wohnen",
+    "de": "Wohnungssuche",
+    "vi": "tìm nhà",
+    "depth": 1,
+    "parent_node_id": "node:wohnen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/probleme",
+    "topic_id": "wohnen",
+    "de": "Probleme",
+    "vi": "vấn đề",
+    "depth": 1,
+    "parent_node_id": "node:wohnen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/loesungen",
+    "topic_id": "wohnen",
+    "de": "Lösungen",
+    "vi": "giải pháp",
+    "depth": 1,
+    "parent_node_id": "node:wohnen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends",
+    "topic_id": "wohnen",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:wohnen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-hotelmama",
+    "topic_id": "wohnen",
+    "de": "Hotel Mama",
+    "vi": "thanh niên sống chung với bố mẹ quá lâu",
+    "depth": 2,
+    "parent_node_id": "node:wohnen:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-vorteile",
+    "topic_id": "wohnen",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-hotelmama",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-nachteile",
+    "topic_id": "wohnen",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-hotelmama",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-alt",
+    "topic_id": "wohnen",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-hotelmama",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-hotelmama/trend-hotelmama-vn",
+    "topic_id": "wohnen",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-hotelmama",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-wg",
+    "topic_id": "wohnen",
+    "de": "Wohngemeinschaft (WG)",
+    "vi": "sống trong căn hộ chia sẻ",
+    "depth": 2,
+    "parent_node_id": "node:wohnen:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-wg/trend-wg-vorteile",
+    "topic_id": "wohnen",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-wg",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-wg/trend-wg-nachteile",
+    "topic_id": "wohnen",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-wg",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-wg/trend-wg-alt",
+    "topic_id": "wohnen",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-wg",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/trends/trend-wg/trend-wg-vn",
+    "topic_id": "wohnen",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:wohnen:root/trends/trend-wg",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/wortarten",
+    "topic_id": "wohnen",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:wohnen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/wortarten/wortarten-nomen",
+    "topic_id": "wohnen",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:wohnen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/wortarten/wortarten-phrasen",
+    "topic_id": "wohnen",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:wohnen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/wortarten/wortarten-verben",
+    "topic_id": "wohnen",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:wohnen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:wohnen:root/wortarten/wortarten-adjektive",
+    "topic_id": "wohnen",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:wohnen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/reiseformen",
+    "topic_id": "reisen",
+    "de": "Reiseformen",
+    "vi": "hình thức du lịch",
+    "depth": 1,
+    "parent_node_id": "node:reisen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/vorteile",
+    "topic_id": "reisen",
+    "de": "Vorteile",
+    "vi": "lợi ích",
+    "depth": 1,
+    "parent_node_id": "node:reisen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/nachteile",
+    "topic_id": "reisen",
+    "de": "Negative Auswirkungen",
+    "vi": "tác động tiêu cực",
+    "depth": 1,
+    "parent_node_id": "node:reisen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/nachhaltig",
+    "topic_id": "reisen",
+    "de": "Nachhaltiger Tourismus",
+    "vi": "du lịch bền vững",
+    "depth": 1,
+    "parent_node_id": "node:reisen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/wortarten",
+    "topic_id": "reisen",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:reisen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/wortarten/wortarten-nomen",
+    "topic_id": "reisen",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:reisen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/wortarten/wortarten-phrasen",
+    "topic_id": "reisen",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:reisen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/wortarten/wortarten-verben",
+    "topic_id": "reisen",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:reisen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:reisen:root/wortarten/wortarten-adjektive",
+    "topic_id": "reisen",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:reisen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/digitalisierung",
+    "topic_id": "technologie",
+    "de": "Digitalisierung",
+    "vi": "số hóa",
+    "depth": 1,
+    "parent_node_id": "node:technologie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/sozialemedien",
+    "topic_id": "technologie",
+    "de": "Soziale Medien",
+    "vi": "mạng xã hội",
+    "depth": 1,
+    "parent_node_id": "node:technologie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/risiken",
+    "topic_id": "technologie",
+    "de": "Risiken",
+    "vi": "rủi ro",
+    "depth": 1,
+    "parent_node_id": "node:technologie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/vorteile",
+    "topic_id": "technologie",
+    "de": "Vorteile",
+    "vi": "lợi ích",
+    "depth": 1,
+    "parent_node_id": "node:technologie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends",
+    "topic_id": "technologie",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:technologie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-ebooks",
+    "topic_id": "technologie",
+    "de": "E-Books vs. gedruckte Bücher",
+    "vi": "sách điện tử vs. sách giấy",
+    "depth": 2,
+    "parent_node_id": "node:technologie:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-ebooks/trend-ebooks-vorteile",
+    "topic_id": "technologie",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-ebooks",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-ebooks/trend-ebooks-nachteile",
+    "topic_id": "technologie",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-ebooks",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-ebooks/trend-ebooks-alt",
+    "topic_id": "technologie",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-ebooks",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-ebooks/trend-ebooks-vn",
+    "topic_id": "technologie",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-ebooks",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-smartphonekinder",
+    "topic_id": "technologie",
+    "de": "Smartphones für Kinder",
+    "vi": "trẻ em và điện thoại thông minh",
+    "depth": 2,
+    "parent_node_id": "node:technologie:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-vorteile",
+    "topic_id": "technologie",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-smartphonekinder",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-nachteile",
+    "topic_id": "technologie",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-smartphonekinder",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-alt",
+    "topic_id": "technologie",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-smartphonekinder",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/trends/trend-smartphonekinder/trend-smartphonekinder-vn",
+    "topic_id": "technologie",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:technologie:root/trends/trend-smartphonekinder",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/wortarten",
+    "topic_id": "technologie",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:technologie:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/wortarten/wortarten-nomen",
+    "topic_id": "technologie",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:technologie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/wortarten/wortarten-phrasen",
+    "topic_id": "technologie",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:technologie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/wortarten/wortarten-verben",
+    "topic_id": "technologie",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:technologie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:technologie:root/wortarten/wortarten-adjektive",
+    "topic_id": "technologie",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:technologie:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/trends",
+    "topic_id": "ernaehrung",
+    "de": "Ernährungstrends",
+    "vi": "xu hướng ăn uống",
+    "depth": 1,
+    "parent_node_id": "node:ernaehrung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/gewohnheiten",
+    "topic_id": "ernaehrung",
+    "de": "Essgewohnheiten",
+    "vi": "thói quen ăn uống",
+    "depth": 1,
+    "parent_node_id": "node:ernaehrung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/probleme",
+    "topic_id": "ernaehrung",
+    "de": "Probleme",
+    "vi": "vấn đề",
+    "depth": 1,
+    "parent_node_id": "node:ernaehrung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/empfehlungen",
+    "topic_id": "ernaehrung",
+    "de": "Empfehlungen",
+    "vi": "khuyến nghị",
+    "depth": 1,
+    "parent_node_id": "node:ernaehrung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/wortarten",
+    "topic_id": "ernaehrung",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:ernaehrung:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/wortarten/wortarten-nomen",
+    "topic_id": "ernaehrung",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:ernaehrung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/wortarten/wortarten-phrasen",
+    "topic_id": "ernaehrung",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:ernaehrung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/wortarten/wortarten-verben",
+    "topic_id": "ernaehrung",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:ernaehrung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ernaehrung:root/wortarten/wortarten-adjektive",
+    "topic_id": "ernaehrung",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:ernaehrung:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/aktivitaeten",
+    "topic_id": "freizeit",
+    "de": "Aktivitäten",
+    "vi": "hoạt động",
+    "depth": 1,
+    "parent_node_id": "node:freizeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/bedeutung",
+    "topic_id": "freizeit",
+    "de": "Bedeutung",
+    "vi": "ý nghĩa",
+    "depth": 1,
+    "parent_node_id": "node:freizeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/probleme",
+    "topic_id": "freizeit",
+    "de": "Probleme",
+    "vi": "vấn đề",
+    "depth": 1,
+    "parent_node_id": "node:freizeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/wortarten",
+    "topic_id": "freizeit",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:freizeit:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/wortarten/wortarten-nomen",
+    "topic_id": "freizeit",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:freizeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/wortarten/wortarten-phrasen",
+    "topic_id": "freizeit",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:freizeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/wortarten/wortarten-verben",
+    "topic_id": "freizeit",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:freizeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:freizeit:root/wortarten/wortarten-adjektive",
+    "topic_id": "freizeit",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:freizeit:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/kunstformen",
+    "topic_id": "kultur",
+    "de": "Kunstformen",
+    "vi": "các loại hình nghệ thuật",
+    "depth": 1,
+    "parent_node_id": "node:kultur:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/feste",
+    "topic_id": "kultur",
+    "de": "Feste & Traditionen",
+    "vi": "lễ hội & truyền thống",
+    "depth": 1,
+    "parent_node_id": "node:kultur:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/interkulturell",
+    "topic_id": "kultur",
+    "de": "Interkulturelle Unterschiede",
+    "vi": "khác biệt liên văn hóa",
+    "depth": 1,
+    "parent_node_id": "node:kultur:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/bedeutung",
+    "topic_id": "kultur",
+    "de": "Bedeutung von Kultur",
+    "vi": "ý nghĩa của văn hóa",
+    "depth": 1,
+    "parent_node_id": "node:kultur:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/wortarten",
+    "topic_id": "kultur",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:kultur:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/wortarten/wortarten-nomen",
+    "topic_id": "kultur",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:kultur:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/wortarten/wortarten-phrasen",
+    "topic_id": "kultur",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:kultur:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/wortarten/wortarten-verben",
+    "topic_id": "kultur",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:kultur:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:kultur:root/wortarten/wortarten-adjektive",
+    "topic_id": "kultur",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:kultur:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/einkaufen",
+    "topic_id": "konsum",
+    "de": "Einkaufsgewohnheiten",
+    "vi": "thói quen mua sắm",
+    "depth": 1,
+    "parent_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/finanzen",
+    "topic_id": "konsum",
+    "de": "Finanzen",
+    "vi": "tài chính",
+    "depth": 1,
+    "parent_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/konsumgesellschaft",
+    "topic_id": "konsum",
+    "de": "Konsumgesellschaft",
+    "vi": "xã hội tiêu dùng",
+    "depth": 1,
+    "parent_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/verbraucherschutz",
+    "topic_id": "konsum",
+    "de": "Verbraucherschutz",
+    "vi": "bảo vệ người tiêu dùng",
+    "depth": 1,
+    "parent_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends",
+    "topic_id": "konsum",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-bargeldlos",
+    "topic_id": "konsum",
+    "de": "Bargeldloses Bezahlen",
+    "vi": "thanh toán không dùng tiền mặt",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-vorteile",
+    "topic_id": "konsum",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-bargeldlos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-nachteile",
+    "topic_id": "konsum",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-bargeldlos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-alt",
+    "topic_id": "konsum",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-bargeldlos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-bargeldlos/trend-bargeldlos-vn",
+    "topic_id": "konsum",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-bargeldlos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-onlineshop",
+    "topic_id": "konsum",
+    "de": "Online-Shopping vs. Einkaufen im traditionellen Geschäft",
+    "vi": "mua sắm trực tuyến vs. mua sắm ở cửa hàng truyền thống",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-onlineshop/trend-onlineshop-vorteile",
+    "topic_id": "konsum",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-onlineshop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-onlineshop/trend-onlineshop-nachteile",
+    "topic_id": "konsum",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-onlineshop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-onlineshop/trend-onlineshop-alt",
+    "topic_id": "konsum",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-onlineshop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trends/trend-onlineshop/trend-onlineshop-vn",
+    "topic_id": "konsum",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:konsum:root/trends/trend-onlineshop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trend-konsumzwang",
+    "topic_id": "konsum",
+    "de": "Konsumzwang bei jungen Leuten",
+    "vi": "áp lực tiêu dùng ở giới trẻ",
+    "depth": 1,
+    "parent_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trend-konsumzwang/trend-konsumzwang-vorteile",
+    "topic_id": "konsum",
+    "de": "Vorteile",
+    "vi": "ưu điểm (mặt tích cực có kiểm soát)",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/trend-konsumzwang",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trend-konsumzwang/trend-konsumzwang-nachteile",
+    "topic_id": "konsum",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/trend-konsumzwang",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trend-konsumzwang/trend-konsumzwang-alt",
+    "topic_id": "konsum",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/trend-konsumzwang",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/trend-konsumzwang/trend-konsumzwang-vn",
+    "topic_id": "konsum",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/trend-konsumzwang",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/wortarten",
+    "topic_id": "konsum",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:konsum:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/wortarten/wortarten-nomen",
+    "topic_id": "konsum",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/wortarten/wortarten-phrasen",
+    "topic_id": "konsum",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/wortarten/wortarten-verben",
+    "topic_id": "konsum",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:konsum:root/wortarten/wortarten-adjektive",
+    "topic_id": "konsum",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:konsum:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/sportarten",
+    "topic_id": "sport",
+    "de": "Sportarten",
+    "vi": "các môn thể thao",
+    "depth": 1,
+    "parent_node_id": "node:sport:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/fitness",
+    "topic_id": "sport",
+    "de": "Fitness",
+    "vi": "thể hình",
+    "depth": 1,
+    "parent_node_id": "node:sport:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/vorteile",
+    "topic_id": "sport",
+    "de": "Vorteile",
+    "vi": "lợi ích",
+    "depth": 1,
+    "parent_node_id": "node:sport:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/gesellschaft",
+    "topic_id": "sport",
+    "de": "Rolle in der Gesellschaft",
+    "vi": "vai trò trong xã hội",
+    "depth": 1,
+    "parent_node_id": "node:sport:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/wortarten",
+    "topic_id": "sport",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:sport:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/wortarten/wortarten-nomen",
+    "topic_id": "sport",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:sport:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/wortarten/wortarten-phrasen",
+    "topic_id": "sport",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:sport:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/wortarten/wortarten-verben",
+    "topic_id": "sport",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:sport:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sport:root/wortarten/wortarten-adjektive",
+    "topic_id": "sport",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:sport:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/sprachenlernen",
+    "topic_id": "sprache",
+    "de": "Fremdsprachen lernen",
+    "vi": "học ngoại ngữ",
+    "depth": 1,
+    "parent_node_id": "node:sprache:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/kommunikation",
+    "topic_id": "sprache",
+    "de": "Kommunikation",
+    "vi": "giao tiếp",
+    "depth": 1,
+    "parent_node_id": "node:sprache:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/mehrsprachigkeit",
+    "topic_id": "sprache",
+    "de": "Mehrsprachigkeit",
+    "vi": "đa ngôn ngữ",
+    "depth": 1,
+    "parent_node_id": "node:sprache:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/digitale-kommunikation",
+    "topic_id": "sprache",
+    "de": "Digitale Kommunikation",
+    "vi": "giao tiếp số",
+    "depth": 1,
+    "parent_node_id": "node:sprache:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/wortarten",
+    "topic_id": "sprache",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:sprache:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/wortarten/wortarten-nomen",
+    "topic_id": "sprache",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:sprache:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/wortarten/wortarten-phrasen",
+    "topic_id": "sprache",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:sprache:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/wortarten/wortarten-verben",
+    "topic_id": "sprache",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:sprache:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:sprache:root/wortarten/wortarten-adjektive",
+    "topic_id": "sprache",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:sprache:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/integration",
+    "topic_id": "politik",
+    "de": "Integration",
+    "vi": "sự hòa nhập",
+    "depth": 1,
+    "parent_node_id": "node:politik:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/gleichberechtigung",
+    "topic_id": "politik",
+    "de": "Gleichberechtigung",
+    "vi": "bình đẳng giới",
+    "depth": 1,
+    "parent_node_id": "node:politik:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/ehrenamt",
+    "topic_id": "politik",
+    "de": "Ehrenamt",
+    "vi": "hoạt động tình nguyện",
+    "depth": 1,
+    "parent_node_id": "node:politik:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/demografie",
+    "topic_id": "politik",
+    "de": "Demografischer Wandel",
+    "vi": "biến đổi nhân khẩu học",
+    "depth": 1,
+    "parent_node_id": "node:politik:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/wortarten",
+    "topic_id": "politik",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:politik:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/wortarten/wortarten-nomen",
+    "topic_id": "politik",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:politik:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/wortarten/wortarten-phrasen",
+    "topic_id": "politik",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:politik:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/wortarten/wortarten-verben",
+    "topic_id": "politik",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:politik:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:politik:root/wortarten/wortarten-adjektive",
+    "topic_id": "politik",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:politik:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/stationen",
+    "topic_id": "krankenpflege",
+    "de": "Stationen im Krankenhaus",
+    "vi": "các khoa trong bệnh viện",
+    "depth": 1,
+    "parent_node_id": "node:krankenpflege:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/schichten",
+    "topic_id": "krankenpflege",
+    "de": "Schichten",
+    "vi": "ca trực",
+    "depth": 1,
+    "parent_node_id": "node:krankenpflege:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/geraete",
+    "topic_id": "krankenpflege",
+    "de": "Pflegeartikel & Geräte",
+    "vi": "dụng cụ & thiết bị y tế",
+    "depth": 1,
+    "parent_node_id": "node:krankenpflege:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/dokumentation",
+    "topic_id": "krankenpflege",
+    "de": "Übergabe & Dokumentation",
+    "vi": "bàn giao & hồ sơ",
+    "depth": 1,
+    "parent_node_id": "node:krankenpflege:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/wortarten",
+    "topic_id": "krankenpflege",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:krankenpflege:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/wortarten/wortarten-nomen",
+    "topic_id": "krankenpflege",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:krankenpflege:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/wortarten/wortarten-phrasen",
+    "topic_id": "krankenpflege",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:krankenpflege:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/wortarten/wortarten-verben",
+    "topic_id": "krankenpflege",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:krankenpflege:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:krankenpflege:root/wortarten/wortarten-adjektive",
+    "topic_id": "krankenpflege",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:krankenpflege:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/organe",
+    "topic_id": "koerper",
+    "de": "Innere Organe",
+    "vi": "cơ quan nội tạng",
+    "depth": 1,
+    "parent_node_id": "node:koerper:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/skelett",
+    "topic_id": "koerper",
+    "de": "Skelett & Gelenke",
+    "vi": "xương & khớp",
+    "depth": 1,
+    "parent_node_id": "node:koerper:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/aeussere-koerperteile",
+    "topic_id": "koerper",
+    "de": "Äußere Körperteile",
+    "vi": "bộ phận cơ thể bên ngoài",
+    "depth": 1,
+    "parent_node_id": "node:koerper:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/sinne",
+    "topic_id": "koerper",
+    "de": "Sinne & Nervensystem",
+    "vi": "giác quan & hệ thần kinh",
+    "depth": 1,
+    "parent_node_id": "node:koerper:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/wortarten",
+    "topic_id": "koerper",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:koerper:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/wortarten/wortarten-nomen",
+    "topic_id": "koerper",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:koerper:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/wortarten/wortarten-phrasen",
+    "topic_id": "koerper",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:koerper:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/wortarten/wortarten-verben",
+    "topic_id": "koerper",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:koerper:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:koerper:root/wortarten/wortarten-adjektive",
+    "topic_id": "koerper",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:koerper:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/notfaelle",
+    "topic_id": "notfall",
+    "de": "Arten von Notfällen",
+    "vi": "các loại tình huống khẩn cấp",
+    "depth": 1,
+    "parent_node_id": "node:notfall:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/erste-hilfe",
+    "topic_id": "notfall",
+    "de": "Erste-Hilfe-Maßnahmen",
+    "vi": "biện pháp sơ cứu",
+    "depth": 1,
+    "parent_node_id": "node:notfall:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/hilfe-rufen",
+    "topic_id": "notfall",
+    "de": "Hilfe rufen",
+    "vi": "gọi trợ giúp",
+    "depth": 1,
+    "parent_node_id": "node:notfall:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/vorbeugung",
+    "topic_id": "notfall",
+    "de": "Vorbeugung",
+    "vi": "phòng ngừa",
+    "depth": 1,
+    "parent_node_id": "node:notfall:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/wortarten",
+    "topic_id": "notfall",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:notfall:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/wortarten/wortarten-nomen",
+    "topic_id": "notfall",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:notfall:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/wortarten/wortarten-phrasen",
+    "topic_id": "notfall",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:notfall:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/wortarten/wortarten-verben",
+    "topic_id": "notfall",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:notfall:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:notfall:root/wortarten/wortarten-adjektive",
+    "topic_id": "notfall",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:notfall:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/aussehen",
+    "topic_id": "person",
+    "de": "Aussehen",
+    "vi": "ngoại hình",
+    "depth": 1,
+    "parent_node_id": "node:person:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/charakter",
+    "topic_id": "person",
+    "de": "Charakter",
+    "vi": "tính cách",
+    "depth": 1,
+    "parent_node_id": "node:person:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/beziehung",
+    "topic_id": "person",
+    "de": "Beziehung",
+    "vi": "mối quan hệ",
+    "depth": 1,
+    "parent_node_id": "node:person:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/gemeinsame-aktivitaeten",
+    "topic_id": "person",
+    "de": "Gemeinsame Aktivitäten",
+    "vi": "hoạt động chung",
+    "depth": 1,
+    "parent_node_id": "node:person:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/wortarten",
+    "topic_id": "person",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:person:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/wortarten/wortarten-nomen",
+    "topic_id": "person",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:person:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/wortarten/wortarten-phrasen",
+    "topic_id": "person",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:person:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/wortarten/wortarten-verben",
+    "topic_id": "person",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:person:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:person:root/wortarten/wortarten-adjektive",
+    "topic_id": "person",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:person:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/stadt-vorteile",
+    "topic_id": "stadtland",
+    "de": "Stadt: Vorteile",
+    "vi": "thành thị: ưu điểm",
+    "depth": 1,
+    "parent_node_id": "node:stadtland:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/stadt-nachteile",
+    "topic_id": "stadtland",
+    "de": "Stadt: Nachteile",
+    "vi": "thành thị: nhược điểm",
+    "depth": 1,
+    "parent_node_id": "node:stadtland:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/land-vorteile",
+    "topic_id": "stadtland",
+    "de": "Land: Vorteile",
+    "vi": "nông thôn: ưu điểm",
+    "depth": 1,
+    "parent_node_id": "node:stadtland:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/land-nachteile",
+    "topic_id": "stadtland",
+    "de": "Land: Nachteile",
+    "vi": "nông thôn: nhược điểm",
+    "depth": 1,
+    "parent_node_id": "node:stadtland:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/wortarten",
+    "topic_id": "stadtland",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:stadtland:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/wortarten/wortarten-nomen",
+    "topic_id": "stadtland",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:stadtland:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/wortarten/wortarten-phrasen",
+    "topic_id": "stadtland",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:stadtland:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/wortarten/wortarten-verben",
+    "topic_id": "stadtland",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:stadtland:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:stadtland:root/wortarten/wortarten-adjektive",
+    "topic_id": "stadtland",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:stadtland:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/arten",
+    "topic_id": "ehrenamt",
+    "de": "Arten von ehrenamtlicher Arbeit",
+    "vi": "các hình thức hoạt động tình nguyện",
+    "depth": 1,
+    "parent_node_id": "node:ehrenamt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/motivation",
+    "topic_id": "ehrenamt",
+    "de": "Motivation",
+    "vi": "động lực tham gia",
+    "depth": 1,
+    "parent_node_id": "node:ehrenamt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/organisation",
+    "topic_id": "ehrenamt",
+    "de": "Organisation",
+    "vi": "cách tổ chức hoạt động tình nguyện",
+    "depth": 1,
+    "parent_node_id": "node:ehrenamt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/trends",
+    "topic_id": "ehrenamt",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:ehrenamt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/trends/trend-ehrenamt",
+    "topic_id": "ehrenamt",
+    "de": "Ehrenamtliches Engagement",
+    "vi": "hoạt động tình nguyện",
+    "depth": 2,
+    "parent_node_id": "node:ehrenamt:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-vorteile",
+    "topic_id": "ehrenamt",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:ehrenamt:root/trends/trend-ehrenamt",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-nachteile",
+    "topic_id": "ehrenamt",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:ehrenamt:root/trends/trend-ehrenamt",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-alt",
+    "topic_id": "ehrenamt",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:ehrenamt:root/trends/trend-ehrenamt",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/trends/trend-ehrenamt/trend-ehrenamt-vn",
+    "topic_id": "ehrenamt",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:ehrenamt:root/trends/trend-ehrenamt",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/wortarten",
+    "topic_id": "ehrenamt",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:ehrenamt:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/wortarten/wortarten-nomen",
+    "topic_id": "ehrenamt",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:ehrenamt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/wortarten/wortarten-phrasen",
+    "topic_id": "ehrenamt",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:ehrenamt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/wortarten/wortarten-verben",
+    "topic_id": "ehrenamt",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:ehrenamt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:ehrenamt:root/wortarten/wortarten-adjektive",
+    "topic_id": "ehrenamt",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:ehrenamt:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/arten",
+    "topic_id": "haustiere",
+    "de": "Arten von Haustieren",
+    "vi": "các loại thú cưng",
+    "depth": 1,
+    "parent_node_id": "node:haustiere:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/pflege",
+    "topic_id": "haustiere",
+    "de": "Verantwortung & Pflege",
+    "vi": "trách nhiệm và chăm sóc",
+    "depth": 1,
+    "parent_node_id": "node:haustiere:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/gesellschaft",
+    "topic_id": "haustiere",
+    "de": "Haustiere und Gesellschaft",
+    "vi": "thú cưng và xã hội",
+    "depth": 1,
+    "parent_node_id": "node:haustiere:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends",
+    "topic_id": "haustiere",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:haustiere:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-stadtwohnung",
+    "topic_id": "haustiere",
+    "de": "Haustiere in der Stadtwohnung halten",
+    "vi": "nuôi thú cưng trong căn hộ thành phố nhỏ",
+    "depth": 2,
+    "parent_node_id": "node:haustiere:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-vorteile",
+    "topic_id": "haustiere",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-stadtwohnung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-nachteile",
+    "topic_id": "haustiere",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-stadtwohnung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-alt",
+    "topic_id": "haustiere",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-stadtwohnung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-stadtwohnung/trend-stadtwohnung-vn",
+    "topic_id": "haustiere",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-stadtwohnung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kosten",
+    "topic_id": "haustiere",
+    "de": "Die Kosten der Haustierhaltung",
+    "vi": "chi phí nuôi thú cưng",
+    "depth": 2,
+    "parent_node_id": "node:haustiere:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kosten/trend-kosten-vorteile",
+    "topic_id": "haustiere",
+    "de": "Vorteile / Vorzüge trotz Kosten",
+    "vi": "ưu điểm dù tốn kém",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-kosten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kosten/trend-kosten-nachteile",
+    "topic_id": "haustiere",
+    "de": "Nachteile / finanzielle Belastung",
+    "vi": "nhược điểm / gánh nặng tài chính",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-kosten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kosten/trend-kosten-alt",
+    "topic_id": "haustiere",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-kosten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kosten/trend-kosten-vn",
+    "topic_id": "haustiere",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-kosten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kindliche-entwicklung",
+    "topic_id": "haustiere",
+    "de": "Auswirkungen von Haustieren auf die kindliche Entwicklung",
+    "vi": "ảnh hưởng của thú cưng đến sự phát triển của trẻ em",
+    "depth": 2,
+    "parent_node_id": "node:haustiere:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kindliche-entwicklung/trend-kindliche-entwicklung-vorteile",
+    "topic_id": "haustiere",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-kindliche-entwicklung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/trends/trend-kindliche-entwicklung/trend-kindliche-entwicklung-nachteile",
+    "topic_id": "haustiere",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:haustiere:root/trends/trend-kindliche-entwicklung",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/wortarten",
+    "topic_id": "haustiere",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:haustiere:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/wortarten/wortarten-nomen",
+    "topic_id": "haustiere",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:haustiere:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/wortarten/wortarten-phrasen",
+    "topic_id": "haustiere",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:haustiere:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/wortarten/wortarten-verben",
+    "topic_id": "haustiere",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:haustiere:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:haustiere:root/wortarten/wortarten-adjektive",
+    "topic_id": "haustiere",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:haustiere:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/kleidungsstil",
+    "topic_id": "aussehen",
+    "de": "Kleidungsstil",
+    "vi": "phong cách ăn mặc",
+    "depth": 1,
+    "parent_node_id": "node:aussehen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/koerperbild",
+    "topic_id": "aussehen",
+    "de": "Körperbild & Selbstbild",
+    "vi": "hình ảnh cơ thể & nhận thức bản thân",
+    "depth": 1,
+    "parent_node_id": "node:aussehen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends",
+    "topic_id": "aussehen",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:aussehen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-tattoos",
+    "topic_id": "aussehen",
+    "de": "Tattoos und Piercings im Beruf",
+    "vi": "hình xăm/khuyên tai nơi công sở",
+    "depth": 2,
+    "parent_node_id": "node:aussehen:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-tattoos/trend-tattoos-vorteile",
+    "topic_id": "aussehen",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-tattoos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-tattoos/trend-tattoos-nachteile",
+    "topic_id": "aussehen",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-tattoos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-tattoos/trend-tattoos-alt",
+    "topic_id": "aussehen",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-tattoos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-tattoos/trend-tattoos-vn",
+    "topic_id": "aussehen",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-tattoos",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-schoenheitsop",
+    "topic_id": "aussehen",
+    "de": "Schönheitsoperationen",
+    "vi": "phẫu thuật thẩm mỹ",
+    "depth": 2,
+    "parent_node_id": "node:aussehen:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-vorteile",
+    "topic_id": "aussehen",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-schoenheitsop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-nachteile",
+    "topic_id": "aussehen",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-schoenheitsop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-alt",
+    "topic_id": "aussehen",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-schoenheitsop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-schoenheitsop/trend-schoenheitsop-vn",
+    "topic_id": "aussehen",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-schoenheitsop",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-fastfashion",
+    "topic_id": "aussehen",
+    "de": "Fast Fashion vs. Markenkleidung",
+    "vi": "thời trang nhanh vs. quần áo hàng hiệu",
+    "depth": 2,
+    "parent_node_id": "node:aussehen:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-vorteile",
+    "topic_id": "aussehen",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-fastfashion",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-nachteile",
+    "topic_id": "aussehen",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-fastfashion",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-alt",
+    "topic_id": "aussehen",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-fastfashion",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/trends/trend-fastfashion/trend-fastfashion-vn",
+    "topic_id": "aussehen",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:aussehen:root/trends/trend-fastfashion",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/wortarten",
+    "topic_id": "aussehen",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:aussehen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/wortarten/wortarten-nomen",
+    "topic_id": "aussehen",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:aussehen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/wortarten/wortarten-phrasen",
+    "topic_id": "aussehen",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:aussehen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/wortarten/wortarten-verben",
+    "topic_id": "aussehen",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:aussehen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:aussehen:root/wortarten/wortarten-adjektive",
+    "topic_id": "aussehen",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:aussehen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/arten",
+    "topic_id": "beziehungen",
+    "de": "Arten von Beziehungen",
+    "vi": "các loại mối quan hệ",
+    "depth": 1,
+    "parent_node_id": "node:beziehungen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/konflikte",
+    "topic_id": "beziehungen",
+    "de": "Konflikte & Kommunikation",
+    "vi": "xung đột và giao tiếp",
+    "depth": 1,
+    "parent_node_id": "node:beziehungen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/naehe-distanz",
+    "topic_id": "beziehungen",
+    "de": "Nähe & Distanz",
+    "vi": "sự gần gũi và khoảng cách",
+    "depth": 1,
+    "parent_node_id": "node:beziehungen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends",
+    "topic_id": "beziehungen",
+    "de": "Aktuelle Trend-Themen",
+    "vi": "các chủ đề xu hướng (dùng cho phần Nói/Viết Teil 1)",
+    "depth": 1,
+    "parent_node_id": "node:beziehungen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-online",
+    "topic_id": "beziehungen",
+    "de": "Online-Freundschaften vs. Freundschaften im echten Leben",
+    "vi": "tình bạn trên mạng vs. đời thực",
+    "depth": 2,
+    "parent_node_id": "node:beziehungen:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-online/trend-online-vorteile",
+    "topic_id": "beziehungen",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-online",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-online/trend-online-nachteile",
+    "topic_id": "beziehungen",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-online",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-online/trend-online-alt",
+    "topic_id": "beziehungen",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-online",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-online/trend-online-vn",
+    "topic_id": "beziehungen",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-online",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-nachbarn",
+    "topic_id": "beziehungen",
+    "de": "Das Verhältnis zu Nachbarn",
+    "vi": "mối quan hệ hàng xóm",
+    "depth": 2,
+    "parent_node_id": "node:beziehungen:root/trends",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-vorteile",
+    "topic_id": "beziehungen",
+    "de": "Vorteile",
+    "vi": "ưu điểm",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-nachbarn",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-nachteile",
+    "topic_id": "beziehungen",
+    "de": "Nachteile",
+    "vi": "nhược điểm",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-nachbarn",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-alt",
+    "topic_id": "beziehungen",
+    "de": "Alternativen / Möglichkeiten",
+    "vi": "giải pháp thay thế",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-nachbarn",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/trends/trend-nachbarn/trend-nachbarn-vn",
+    "topic_id": "beziehungen",
+    "de": "Situation in Vietnam",
+    "vi": "tình hình ở Việt Nam",
+    "depth": 3,
+    "parent_node_id": "node:beziehungen:root/trends/trend-nachbarn",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/wortarten",
+    "topic_id": "beziehungen",
+    "de": "Wortschatz nach Wortart",
+    "vi": "từ vựng theo loại từ",
+    "depth": 1,
+    "parent_node_id": "node:beziehungen:root",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/wortarten/wortarten-nomen",
+    "topic_id": "beziehungen",
+    "de": "Nomen",
+    "vi": "danh từ",
+    "depth": 2,
+    "parent_node_id": "node:beziehungen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/wortarten/wortarten-phrasen",
+    "topic_id": "beziehungen",
+    "de": "Nominalphrasen",
+    "vi": "cụm danh từ",
+    "depth": 2,
+    "parent_node_id": "node:beziehungen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/wortarten/wortarten-verben",
+    "topic_id": "beziehungen",
+    "de": "Verben",
+    "vi": "động từ",
+    "depth": 2,
+    "parent_node_id": "node:beziehungen:root/wortarten",
+    "source_id": "local_topics"
+  },
+  {
+    "id": "node:beziehungen:root/wortarten/wortarten-adjektive",
+    "topic_id": "beziehungen",
+    "de": "Adjektive + Präpositionen",
+    "vi": "tính từ kèm giới từ",
+    "depth": 2,
+    "parent_node_id": "node:beziehungen:root/wortarten",
+    "source_id": "local_topics"
+  }
+]

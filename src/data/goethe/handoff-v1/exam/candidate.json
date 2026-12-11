@@ -1,0 +1,1258 @@
+{
+  "id": "M01",
+  "title_de": "Stadt, Alltag und Zusammenarbeit",
+  "title_vi": "Thành phố, đời sống và hợp tác",
+  "edition": "Erwachsene",
+  "status": "original_practice",
+  "modules": {
+    "lesen": {
+      "minutes": 65,
+      "parts": [
+        {
+          "part": 1,
+          "format": "person_matching",
+          "instruction_de": "Ordnen Sie jede Aussage einer Person zu. Personen können mehrfach gewählt werden.",
+          "items": [
+            {
+              "id": "M01-L01",
+              "number": 1,
+              "prompt_de": "Wer änderte sein Verhalten nach einem Wohnungswechsel?"
+            },
+            {
+              "id": "M01-L02",
+              "number": 2,
+              "prompt_de": "Wer hebt neue soziale Kontakte als wichtigsten Vorteil hervor?"
+            },
+            {
+              "id": "M01-L03",
+              "number": 3,
+              "prompt_de": "Wer unterscheidet zwischen Weiterbildung und praktischer Eignung des Angebots?"
+            },
+            {
+              "id": "M01-L04",
+              "number": 4,
+              "prompt_de": "Wer hat bewusst einen Buchungsweg ohne Mobilgerät eingerichtet?"
+            },
+            {
+              "id": "M01-L05",
+              "number": 5,
+              "prompt_de": "Wer fordert eine Änderung bei der Rückgabe?"
+            },
+            {
+              "id": "M01-L06",
+              "number": 6,
+              "prompt_de": "Wer ist beruflich auf kurzfristige Verfügbarkeit angewiesen?"
+            },
+            {
+              "id": "M01-L07",
+              "number": 7,
+              "prompt_de": "Wer berichtet von höherer Beteiligung nach einer organisatorischen Änderung?"
+            },
+            {
+              "id": "M01-L08",
+              "number": 8,
+              "prompt_de": "Wer berät oder betreut Nutzende vor Ort?"
+            },
+            {
+              "id": "M01-L09",
+              "number": 9,
+              "prompt_de": "Wer hatte mit niedrigeren Instandhaltungskosten gerechnet?"
+            }
+          ],
+          "stimuli": [
+            {
+              "id": "a",
+              "title_de": "Mara",
+              "text_de": "Als unsere Stadt eine Bibliothek der Dinge eröffnete, lieh ich mir dort zunächst eine Bohrmaschine. Inzwischen helfe ich einmal im Monat am Schalter. Mich überrascht vor allem, mit welchen Fragen die Leute kommen: Viele möchten wissen, welches Gerät für ihr Vorhaben überhaupt geeignet ist. Auf dem Land, wo ich früher wohnte, hätten wir so etwas kaum hinbekommen. Dort wäre der Weg zur Abholstelle für die meisten länger gewesen als der zum Baumarkt. Die Ausleihe ist mir heute vor allem deshalb wichtig, weil ich dadurch mit Leuten ins Gespräch komme, denen ich sonst kaum begegnen würde."
+            },
+            {
+              "id": "b",
+              "title_de": "Jannis",
+              "text_de": "Ich habe jahrelang Werkzeuge gekauft, die ich höchstens einmal benutzt habe. Als ich in eine kleinere Wohnung zog, musste ich entscheiden, was ich wirklich behalten wollte. Seitdem leihe ich nur noch selten benötigte Geräte aus. Anfangs fürchtete ich, das Angebot sei umständlich. Tatsächlich brauche ich für eine Reservierung kaum zwei Minuten. Ärgerlich finde ich allerdings, dass die Rückgabe am Wochenende nur vormittags möglich ist. Wenn ich am Samstag arbeite, muss ich meine Projekte anders einteilen. Mit einer Rückgabebox wäre mir mehr geholfen als mit zusätzlichen Geräten im Sortiment."
+            },
+            {
+              "id": "c",
+              "title_de": "Elif",
+              "text_de": "Für mich ist das Angebot bisher keine echte Alternative. Ich arbeite als Bühnenbildnerin und brauche manche Geräte von einem Tag auf den anderen. Bei einer privaten Ausleihe könnte ich gegebenenfalls um eine Verlängerung bitten. Die Bibliothek dagegen muss den nächsten Termin garantieren. Trotzdem finde ich ihre Kurse sinnvoll. In einem Einführungskurs habe ich gelernt, wie man empfindliche Oberflächen bearbeitet. Hätte ich sofort ein Gerät ausgeliehen, ohne mich beraten zu lassen, wäre das Ergebnis vermutlich schlechter geworden. Den Kurs würde ich also weiterempfehlen, die Ausleihe passt im Moment einfach nicht zu meinem Beruf."
+            },
+            {
+              "id": "d",
+              "title_de": "Boris",
+              "text_de": "Ich habe unseren Verein davon überzeugt, gemeinsam Geräte anzuschaffen. Die öffentliche Ausleihe war für uns zu weit entfernt, deshalb verwalten wir das Material selbst. Wir haben zunächst über eine App nachgedacht. Bei Gesprächen im Verein zeigte sich aber, dass mehrere Mitglieder kein Smartphone nutzen. Jetzt gibt es eine Liste im Vereinsraum und eine Person, die Anfragen auch telefonisch entgegennimmt. Seitdem melden sich deutlich mehr Leute. Finanziell rentiert sich das Projekt bisher kaum: Reparaturen kosten mehr als erwartet. Trotzdem wollen wir es fortsetzen, weil niemand von der Nutzung ausgeschlossen sein soll."
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "de": "Mara"
+            },
+            {
+              "id": "b",
+              "de": "Jannis"
+            },
+            {
+              "id": "c",
+              "de": "Elif"
+            },
+            {
+              "id": "d",
+              "de": "Boris"
+            }
+          ],
+          "suggested_minutes": 18,
+          "example": {
+            "prompt_de": "Wer half ehrenamtlich am Schalter?",
+            "option_id": "a"
+          }
+        },
+        {
+          "part": 2,
+          "format": "sentence_gap",
+          "instruction_de": "Ordnen Sie den Lücken die passenden Sätze zu. Zwei Sätze bleiben übrig.",
+          "items": [
+            {
+              "id": "M01-L10",
+              "number": 10,
+              "prompt_de": "Lücke 10"
+            },
+            {
+              "id": "M01-L11",
+              "number": 11,
+              "prompt_de": "Lücke 11"
+            },
+            {
+              "id": "M01-L12",
+              "number": 12,
+              "prompt_de": "Lücke 12"
+            },
+            {
+              "id": "M01-L13",
+              "number": 13,
+              "prompt_de": "Lücke 13"
+            },
+            {
+              "id": "M01-L14",
+              "number": 14,
+              "prompt_de": "Lücke 14"
+            },
+            {
+              "id": "M01-L15",
+              "number": 15,
+              "prompt_de": "Lücke 15"
+            }
+          ],
+          "stimuli": [
+            {
+              "id": "text",
+              "title_de": "Wenn die Nacht dunkler wird",
+              "text_de": "Anfangs betrachtete die Gemeinde Felsenau Straßenlicht als reine Frage der Sicherheit. Als der Gemeinderat im Sommer eine Abschaltung nach Mitternacht vorschlug, erwartete die Verwaltung deshalb vor allem Proteste. [10] Schon in der ersten Sitzung brachten mehrere Anwohner eigene Vorschläge dazu mit, welche Wege beleuchtet bleiben sollten.\n\nDaraufhin ließ die Gemeinde nicht sofort überall das Licht ausgehen, sondern wählte zwei vergleichbare Viertel aus. [11] So konnte das Team abschätzen, ob Veränderungen wirklich mit der Beleuchtung zusammenhingen oder bloß jahreszeitlich bedingt waren.\n\nVor dem Start wurde außerdem gemeinsam festgelegt, woran der Erfolg gemessen werden sollte. [12] Der Gemeinderat wollte wissen, ob Menschen Wege meiden, obwohl dort objektiv nicht mehr Unfälle vorkommen.\n\nIm ersten Winter wurde deutlich, dass die ursprüngliche Einteilung zu grob war. Rund um die Bäckerei waren schon vor fünf Uhr Beschäftigte unterwegs. [13] Dadurch wurde ein Teilstück wieder früher beleuchtet, ohne die Regel im ganzen Viertel zu ändern.\n\nÜberraschend war auch, dass die Beschwerden nach einer öffentlichen Begehung zurückgingen. Dort war eine zusätzliche Leuchte an einem schwer einsehbaren Übergang vorgeschlagen worden. [14] Entscheidend war offenbar, dass die Bewohner den Unterschied zwischen vollständiger Abschaltung und gezielter Korrektur selbst sehen konnten.\n\nOb das Modell in anderen Vierteln funktioniert, bleibt offen. [15] Deshalb sollen Verkehrswege und Arbeitszeiten auch dort erhoben werden, bevor eine Entscheidung fällt."
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "de": "In einem blieb alles zunächst unverändert, im anderen wurden die Schaltzeiten angepasst."
+            },
+            {
+              "id": "b",
+              "de": "Eine Lösung, die in einem Wohngebiet überzeugt, muss an einem Bahnhof nicht ebenso gut funktionieren."
+            },
+            {
+              "id": "c",
+              "de": "Diese Beobachtung führte zu einer punktuellen Ausnahme."
+            },
+            {
+              "id": "d",
+              "de": "Doch die Reaktionen fielen differenzierter aus."
+            },
+            {
+              "id": "e",
+              "de": "Neben dem Stromverbrauch wurde daher auch das Sicherheitsgefühl erfasst."
+            },
+            {
+              "id": "f",
+              "de": "Das war ein überschaubarer Eingriff, der an der Grundidee nichts änderte."
+            },
+            {
+              "id": "g",
+              "de": "Die Versammlung war wegen eines technischen Defekts abgesagt worden."
+            },
+            {
+              "id": "h",
+              "de": "Darum beschlossen alle sofort, auch tagsüber sämtliche Lampen einzuschalten."
+            }
+          ],
+          "suggested_minutes": 12,
+          "example": {
+            "prompt_de": "Der Vorschlag löste eine Debatte über den Einsatz von Straßenlaternen aus. [0]",
+            "example_sentence_de": "Dabei ging es sowohl um den Stromverbrauch als auch um die Sicherheit."
+          }
+        },
+        {
+          "part": 3,
+          "format": "mcq",
+          "instruction_de": "Wählen Sie bei jeder Frage eine Antwort.",
+          "items": [
+            {
+              "id": "M01-L16",
+              "number": 16,
+              "prompt_de": "Was hielt viele Haushalte bisher ab?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Eine generelle Ablehnung von Zuschüssen."
+                },
+                {
+                  "id": "b",
+                  "de": "Die zu geringe Zahl defekter Geräte."
+                },
+                {
+                  "id": "c",
+                  "de": "Die Suche nach einem passenden Betrieb."
+                }
+              ]
+            },
+            {
+              "id": "M01-L17",
+              "number": 17,
+              "prompt_de": "Wie sollen kleine Werkstätten geschützt werden?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Ein besserer Listenplatz kann nicht gekauft werden."
+                },
+                {
+                  "id": "b",
+                  "de": "Jeder Betrieb darf nur eine Marke eintragen."
+                },
+                {
+                  "id": "c",
+                  "de": "Nur kleine Betriebe werden aufgenommen."
+                }
+              ]
+            },
+            {
+              "id": "M01-L18",
+              "number": 18,
+              "prompt_de": "Warum zahlt die Stadt nicht unmittelbar aus?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Der Zuschuss soll gesenkt werden."
+                },
+                {
+                  "id": "b",
+                  "de": "Die Überweisung erfolgt nur einmal jährlich."
+                },
+                {
+                  "id": "c",
+                  "de": "Sie kontrolliert zunächst die Herkunft der Rechnung."
+                }
+              ]
+            },
+            {
+              "id": "M01-L19",
+              "number": 19,
+              "prompt_de": "Was erfahren Antragstellende künftig früher?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Wann ungefähr über den Antrag entschieden wird."
+                },
+                {
+                  "id": "b",
+                  "de": "Welche Ersatzteile vorrätig sind."
+                },
+                {
+                  "id": "c",
+                  "de": "Ob ihr Gerät noch zu retten ist."
+                }
+              ]
+            },
+            {
+              "id": "M01-L20",
+              "number": 20,
+              "prompt_de": "Was schlägt Weber zusätzlich vor?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Nur Geräte mit Garantie zu prüfen."
+                },
+                {
+                  "id": "b",
+                  "de": "Reparaturen pauschal abzurechnen."
+                },
+                {
+                  "id": "c",
+                  "de": "Den Preis der Diagnose offenzulegen."
+                }
+              ]
+            },
+            {
+              "id": "M01-L21",
+              "number": 21,
+              "prompt_de": "Woran möchte die Stadt die Wirkung besser erkennen?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Daran, ob Geräte nach einem Jahr noch benutzt werden."
+                },
+                {
+                  "id": "b",
+                  "de": "Am Umsatz der Werkstätten."
+                },
+                {
+                  "id": "c",
+                  "de": "An der Zahl der Einträge im Verzeichnis."
+                }
+              ]
+            }
+          ],
+          "stimuli": [
+            {
+              "id": "text",
+              "title_de": "Warum die Stadt eine Reparaturprämie neu organisiert",
+              "text_de": "Seit zwei Jahren bezuschusst Lindenau die Reparatur kleiner Haushaltsgeräte. Die Idee klingt einfach: Wer einen defekten Gegenstand instand setzen lässt, reicht die Rechnung ein und erhält einen Teil der Kosten zurück. Die erste Bilanz zeigte allerdings, dass das Verfahren vor allem Menschen nutzten, die bereits einen Betrieb kannten. Aus Gesprächen mit anderen Haushalten ging hervor, dass sie weniger vor den Kosten als vor der Suche nach einer geeigneten Werkstatt zurückschreckten.\n\nDie Stadt baut daher zunächst ein öffentliches Verzeichnis auf. Betriebe können angeben, welche Marken sie reparieren und welche Fehler sie vor Ort prüfen können. Die Teilnahme am Verzeichnis kostet nichts. Einen Platz an erster Stelle kaufen zu können, wurde ausdrücklich ausgeschlossen. Die Suchergebnisse sollen nach Entfernung und Gerätekategorie sortiert werden. Kleinere Betriebe hatten befürchtet, in einer Liste mit bezahlten Einträgen unsichtbar zu bleiben.\n\nGleichzeitig soll das Formular kürzer werden. Bisher wurde jedoch die häufig verlangte sofortige Auszahlung abgelehnt. Die Verwaltung möchte erst prüfen, ob die Rechnung tatsächlich von einem teilnehmenden Betrieb stammt. Sie plant stattdessen, den Eingang digital zu bestätigen und den Antragstellenden mitzuteilen, wann sie mit einer Entscheidung rechnen können. An der Höhe des Zuschusses ändert sich vorerst nichts.\n\nHandwerksmeisterin Aylin Weber begrüßt das Verzeichnis, hält es aber für unvollständig. Viele Kunden wollten vorab wissen, ob sich die Reparatur eines älteren Geräts lohnt. Eine Werkstatt könne zwar eine Preisspanne angeben, einen verbindlichen Betrag aber oft erst nach dem Öffnen des Gehäuses nennen. Weber schlägt deshalb vor, auch die Kosten einer Untersuchung sichtbar zu machen. Dann könnten Interessierte bewusst entscheiden, ob sie das Risiko eines erfolglosen Reparaturversuchs eingehen wollen.\n\nOb die Reform mehr Abfall verhindert, lässt sich nicht sofort beurteilen. Die Stadt will nach einem Jahr bei einer Stichprobe nachfragen, ob die Geräte noch genutzt werden. Die Zahl bewilligter Anträge allein, so argumentiert die Projektleitung, sagt wenig über die zusätzliche Lebensdauer der Geräte aus."
+            }
+          ],
+          "suggested_minutes": 12
+        },
+        {
+          "part": 4,
+          "format": "heading_to_statement",
+          "instruction_de": "Ordnen Sie jeder Überschrift eine Äußerung zu. A ist das Beispiel. Eine weitere Äußerung bleibt übrig.",
+          "items": [
+            {
+              "id": "M01-L22",
+              "number": 22,
+              "prompt_de": "Wasser vor Ort sammeln"
+            },
+            {
+              "id": "M01-L23",
+              "number": 23,
+              "prompt_de": "Zuständigkeiten langfristig sichern"
+            },
+            {
+              "id": "M01-L24",
+              "number": 24,
+              "prompt_de": "Zugang für Menschen mit Mobilitätseinschränkungen"
+            },
+            {
+              "id": "M01-L25",
+              "number": 25,
+              "prompt_de": "Entscheidungen auf mehrere Gruppen verteilen"
+            },
+            {
+              "id": "M01-L26",
+              "number": 26,
+              "prompt_de": "Lerngewinn wichtiger als Ertrag"
+            },
+            {
+              "id": "M01-L27",
+              "number": 27,
+              "prompt_de": "Betroffene Nachbarn an Entscheidungen beteiligen"
+            }
+          ],
+          "stimuli": [
+            {
+              "id": "a",
+              "title_de": "Beispiel",
+              "text_de": "Für die Teilnahme sollte niemand erst Mitglied werden müssen. Ein offener Nachmittag bietet auch Interessierten Gelegenheit, die Arbeit kennenzulernen."
+            },
+            {
+              "id": "b",
+              "title_de": "Lutz",
+              "text_de": "Die Ernte darf ruhig klein bleiben. Wenn Kinder lernen, was im Boden lebt und warum Pflanzen unterschiedlich viel Wasser brauchen, hat der Garten für mich seinen Zweck erfüllt."
+            },
+            {
+              "id": "c",
+              "title_de": "Nadine",
+              "text_de": "Wenn jedes Jahr jemand Neues für den Schlüssel zuständig ist, weiß bald niemand mehr, wer im Ernstfall angerufen werden muss. Ich wünsche mir klare und dauerhafte Ansprechpersonen."
+            },
+            {
+              "id": "d",
+              "title_de": "Rima",
+              "text_de": "Kompostieren ist sinnvoll, aber nur, wenn die Nachbarschaft mit einbezogen wird. Wer direkt daneben wohnt, soll mitentscheiden können, wo die Behälter stehen."
+            },
+            {
+              "id": "e",
+              "title_de": "Enno",
+              "text_de": "Auf unsere Hochbeete haben wir lange gespart. Seit dem Aufbau können auch Menschen im Rollstuhl selbst säen und pflegen. Diesen Zugang sollten andere Gärten gleich einplanen."
+            },
+            {
+              "id": "f",
+              "title_de": "David",
+              "text_de": "In trockenen Sommern konkurrieren wir mit anderen Nutzern um Wasser. Eine gemeinsame Zisterne könnte Regen auffangen, statt unsere Versorgung allein vom Trinkwassernetz abhängig zu machen."
+            },
+            {
+              "id": "g",
+              "title_de": "Steffi",
+              "text_de": "Die Vorsitzende sollte nicht automatisch über die Bepflanzung entscheiden. Bei uns hat jede Arbeitsgruppe einen Bereich, für den sie selbst Verantwortung übernimmt."
+            },
+            {
+              "id": "h",
+              "title_de": "Anne",
+              "text_de": "Ich lese gerne Gartenbücher und vergleiche die Illustrationen. Mein persönlicher Favorit ist ein Buch über historische Gewächshäuser."
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "de": "Beispiel"
+            },
+            {
+              "id": "b",
+              "de": "Lutz"
+            },
+            {
+              "id": "c",
+              "de": "Nadine"
+            },
+            {
+              "id": "d",
+              "de": "Rima"
+            },
+            {
+              "id": "e",
+              "de": "Enno"
+            },
+            {
+              "id": "f",
+              "de": "David"
+            },
+            {
+              "id": "g",
+              "de": "Steffi"
+            },
+            {
+              "id": "h",
+              "de": "Anne"
+            }
+          ],
+          "suggested_minutes": 12,
+          "example": {
+            "prompt_de": "Teilnahme ohne Mitgliedschaft",
+            "option_id": "a"
+          }
+        },
+        {
+          "part": 5,
+          "format": "regulation_heading",
+          "instruction_de": "Ordnen Sie jedem Paragrafen eine Überschrift zu. E gehört zum Beispiel § 0.",
+          "items": [
+            {
+              "id": "M01-L28",
+              "number": 28,
+              "prompt_de": "§ 28"
+            },
+            {
+              "id": "M01-L29",
+              "number": 29,
+              "prompt_de": "§ 29"
+            },
+            {
+              "id": "M01-L30",
+              "number": 30,
+              "prompt_de": "§ 30"
+            }
+          ],
+          "stimuli": [
+            {
+              "id": "text",
+              "title_de": "Benutzungsordnung des Medienlabors Felsenau",
+              "text_de": "§ 0 Das Labor ist dienstags bis samstags von 10 bis 19 Uhr geöffnet. An Feiertagen bleibt es geschlossen.\n\n§ 28 Die Buchung kann bis zwölf Stunden vor Beginn ohne Gebühr aufgehoben werden. Wer später absagt oder nicht erscheint, verliert den für die Buchung eingesetzten Zeitgutschein. Bei einer Absage durch das Labor wird der Gutschein erstattet.\n\n§ 29 Dateien werden nur auf den dafür markierten Rechnern verarbeitet. Projektdateien auf den Rechnern werden am Ende eines Kalendertages automatisch gelöscht. Zur weiteren Bearbeitung sind sie von den Nutzenden vor Verlassen des Labors selbst zu sichern.\n\n§ 30 Tritt während der Nutzung eine Störung auf, ist das Personal umgehend zu informieren. Das Gerät darf erst nach ausdrücklicher Freigabe erneut in Betrieb genommen werden. Eigene Reparaturversuche sind unzulässig."
+            }
+          ],
+          "options": [
+            {
+              "id": "a",
+              "de": "Meldung technischer Störungen"
+            },
+            {
+              "id": "b",
+              "de": "Speicherung eigener Arbeitsdateien"
+            },
+            {
+              "id": "c",
+              "de": "Gebühren für Einführungskurse"
+            },
+            {
+              "id": "d",
+              "de": "Rücktritt von einer Reservierung"
+            },
+            {
+              "id": "e",
+              "de": "Öffnungszeiten"
+            },
+            {
+              "id": "f",
+              "de": "Verwendung privater Geräte"
+            },
+            {
+              "id": "g",
+              "de": "Veröffentlichung fertiger Projekte"
+            },
+            {
+              "id": "h",
+              "de": "Zugang für externe Gruppen"
+            }
+          ],
+          "suggested_minutes": 6,
+          "example": {
+            "prompt_de": "§ 0",
+            "option_id": "e"
+          }
+        }
+      ]
+    },
+    "hoeren": {
+      "minutes": 40,
+      "parts": [
+        {
+          "part": 1,
+          "format": "true_false_and_mcq",
+          "instruction_de": "Sie hören fünf Texte je einmal. Lösen Sie zu jedem Text zwei Aufgaben.",
+          "items": [
+            {
+              "id": "M01-H01",
+              "number": 1,
+              "prompt_de": "Der Rückgabeautomat bleibt nach Schließung des Lesesaals nutzbar.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Richtig"
+                },
+                {
+                  "id": "b",
+                  "de": "Falsch"
+                }
+              ],
+              "segment_id": "h1"
+            },
+            {
+              "id": "M01-H02",
+              "number": 2,
+              "prompt_de": "Was ändert sich bei der Lesung?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Der Ort."
+                },
+                {
+                  "id": "b",
+                  "de": "Der Termin."
+                },
+                {
+                  "id": "c",
+                  "de": "Die Gültigkeit der Eintrittskarten."
+                }
+              ],
+              "segment_id": "h1"
+            },
+            {
+              "id": "M01-H03",
+              "number": 3,
+              "prompt_de": "Die Einweisung richtet sich ausschließlich an neue Mitarbeitende.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Richtig"
+                },
+                {
+                  "id": "b",
+                  "de": "Falsch"
+                }
+              ],
+              "segment_id": "h2"
+            },
+            {
+              "id": "M01-H04",
+              "number": 4,
+              "prompt_de": "Warum findet der praktische Teil vor Ort statt?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Die Unterlagen fehlen noch."
+                },
+                {
+                  "id": "b",
+                  "de": "Der Ersatztermin wurde gestrichen."
+                },
+                {
+                  "id": "c",
+                  "de": "Die Bedienung lässt sich dort besser zeigen."
+                }
+              ],
+              "segment_id": "h2"
+            },
+            {
+              "id": "M01-H05",
+              "number": 5,
+              "prompt_de": "Der Zug fährt heute überhaupt nicht.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Richtig"
+                },
+                {
+                  "id": "b",
+                  "de": "Falsch"
+                }
+              ],
+              "segment_id": "h3"
+            },
+            {
+              "id": "M01-H06",
+              "number": 6,
+              "prompt_de": "Wo startet der Ersatzbus?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Vor dem Empfangsgebäude in Brückenfeld."
+                },
+                {
+                  "id": "b",
+                  "de": "Am Bahnsteig in Oberried."
+                },
+                {
+                  "id": "c",
+                  "de": "Am Südausgang in Brückenfeld."
+                }
+              ],
+              "segment_id": "h3"
+            },
+            {
+              "id": "M01-H07",
+              "number": 7,
+              "prompt_de": "Am Dienstag gibt es einen zusätzlichen Kurs.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Richtig"
+                },
+                {
+                  "id": "b",
+                  "de": "Falsch"
+                }
+              ],
+              "segment_id": "h4"
+            },
+            {
+              "id": "M01-H08",
+              "number": 8,
+              "prompt_de": "Was muss Frau Leitner für Übungen zu Hause beachten?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Sie muss eine Kamera selbst organisieren."
+                },
+                {
+                  "id": "b",
+                  "de": "Sie muss den Dozenten informieren."
+                },
+                {
+                  "id": "c",
+                  "de": "Sie muss den Kurs am Donnerstag buchen."
+                }
+              ],
+              "segment_id": "h4"
+            },
+            {
+              "id": "M01-H09",
+              "number": 9,
+              "prompt_de": "Das Musikprogramm muss noch festgelegt werden.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Richtig"
+                },
+                {
+                  "id": "b",
+                  "de": "Falsch"
+                }
+              ],
+              "segment_id": "h5"
+            },
+            {
+              "id": "M01-H10",
+              "number": 10,
+              "prompt_de": "Was übernimmt Omar?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Er verkauft Kuchen."
+                },
+                {
+                  "id": "b",
+                  "de": "Er weist den Besuchern den Weg."
+                },
+                {
+                  "id": "c",
+                  "de": "Er hilft vormittags beim Aufbau."
+                }
+              ],
+              "segment_id": "h5"
+            }
+          ],
+          "segment_ids": [
+            "h1",
+            "h2",
+            "h3",
+            "h4",
+            "h5"
+          ]
+        },
+        {
+          "part": 2,
+          "format": "mcq",
+          "instruction_de": "Sie hören das Interview zweimal. Wählen Sie jeweils eine Antwort.",
+          "items": [
+            {
+              "id": "M01-H11",
+              "number": 11,
+              "prompt_de": "Was wollte das Team vor allem prüfen?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Ob sich die Wege der Familien tatsächlich änderten."
+                },
+                {
+                  "id": "b",
+                  "de": "Ob Kinder Karten zeichnen konnten."
+                },
+                {
+                  "id": "c",
+                  "de": "Ob die Schranke technisch zuverlässig war."
+                }
+              ],
+              "segment_id": "h6"
+            },
+            {
+              "id": "M01-H12",
+              "number": 12,
+              "prompt_de": "Was entstand auf Initiative der Familien?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Eine neue Abholzone."
+                },
+                {
+                  "id": "b",
+                  "de": "Ein zusätzlicher Elternbrief."
+                },
+                {
+                  "id": "c",
+                  "de": "Gemeinsame Fußwege der Kinder."
+                }
+              ],
+              "segment_id": "h6"
+            },
+            {
+              "id": "M01-H13",
+              "number": 13,
+              "prompt_de": "Wie reagierte die Schule auf Sorgen wegen Verspätungen?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Der Hof öffnete früher."
+                },
+                {
+                  "id": "b",
+                  "de": "Der Unterricht begann später."
+                },
+                {
+                  "id": "c",
+                  "de": "Die Sperrung wurde verkürzt."
+                }
+              ],
+              "segment_id": "h6"
+            },
+            {
+              "id": "M01-H14",
+              "number": 14,
+              "prompt_de": "Wie sollte eine notwendige Ausnahme vereinbart werden?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Direkt mit der Schulleitung."
+                },
+                {
+                  "id": "b",
+                  "de": "Durch einen Antrag beim Forschungsteam."
+                },
+                {
+                  "id": "c",
+                  "de": "Durch Anmeldung bei der Polizei."
+                }
+              ],
+              "segment_id": "h6"
+            },
+            {
+              "id": "M01-H15",
+              "number": 15,
+              "prompt_de": "Was sollte eine andere Kommune zuerst tun?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Das Modell sofort übernehmen."
+                },
+                {
+                  "id": "b",
+                  "de": "Die örtlichen Wege untersuchen."
+                },
+                {
+                  "id": "c",
+                  "de": "Neue Parkplätze an jeder Schule bauen."
+                }
+              ],
+              "segment_id": "h6"
+            },
+            {
+              "id": "M01-H16",
+              "number": 16,
+              "prompt_de": "Warum bleibt der Versuch noch offen?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Das Verhalten bei schlechtem Wetter fehlt in der Auswertung."
+                },
+                {
+                  "id": "b",
+                  "de": "Die Markierungen sind noch nicht geliefert."
+                },
+                {
+                  "id": "c",
+                  "de": "Die Schule wechselt den Standort."
+                }
+              ],
+              "segment_id": "h6"
+            }
+          ],
+          "segment_ids": [
+            "h6"
+          ]
+        },
+        {
+          "part": 3,
+          "format": "speaker_matching",
+          "instruction_de": "Sie hören das Gespräch einmal. Ordnen Sie jede Aussage einer sprechenden Person zu.",
+          "items": [
+            {
+              "id": "M01-H17",
+              "number": 17,
+              "prompt_de": "Manche Neulinge brauchen eine deutlichere Erklärung, wie das Treffen abläuft.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Moderator"
+                },
+                {
+                  "id": "b",
+                  "de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "de": "Malik"
+                }
+              ],
+              "segment_id": "h7"
+            },
+            {
+              "id": "M01-H18",
+              "number": 18,
+              "prompt_de": "Sprachliche Fehler werden nur gezielt angesprochen.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Moderator"
+                },
+                {
+                  "id": "b",
+                  "de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "de": "Malik"
+                }
+              ],
+              "segment_id": "h7"
+            },
+            {
+              "id": "M01-H19",
+              "number": 19,
+              "prompt_de": "Ein Gespräch mit einer Teilnehmerin half bei einem echten Anruf.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Moderator"
+                },
+                {
+                  "id": "b",
+                  "de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "de": "Malik"
+                }
+              ],
+              "segment_id": "h7"
+            },
+            {
+              "id": "M01-H20",
+              "number": 20,
+              "prompt_de": "Die Busverbindungen sprechen für eine andere Endzeit.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Moderator"
+                },
+                {
+                  "id": "b",
+                  "de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "de": "Malik"
+                }
+              ],
+              "segment_id": "h7"
+            },
+            {
+              "id": "M01-H21",
+              "number": 21,
+              "prompt_de": "Freiwillige können sich für einzelne Termine verpflichten.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Moderator"
+                },
+                {
+                  "id": "b",
+                  "de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "de": "Malik"
+                }
+              ],
+              "segment_id": "h7"
+            },
+            {
+              "id": "M01-H22",
+              "number": 22,
+              "prompt_de": "Die Themen sollten weiterhin spontan aus der Gruppe kommen.",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Moderator"
+                },
+                {
+                  "id": "b",
+                  "de": "Klara"
+                },
+                {
+                  "id": "c",
+                  "de": "Malik"
+                }
+              ],
+              "segment_id": "h7"
+            }
+          ],
+          "segment_ids": [
+            "h7"
+          ]
+        },
+        {
+          "part": 4,
+          "format": "mcq",
+          "instruction_de": "Sie hören den Vortrag zweimal. Wählen Sie jeweils eine Antwort.",
+          "items": [
+            {
+              "id": "M01-H23",
+              "number": 23,
+              "prompt_de": "Was war laut Vortrag für Fußgänger besonders relevant?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Die Farbe der Straße."
+                },
+                {
+                  "id": "b",
+                  "de": "Der höchste Messwert allein."
+                },
+                {
+                  "id": "c",
+                  "de": "Die Länge der Strecke ohne Schattenpause."
+                }
+              ],
+              "segment_id": "h8"
+            },
+            {
+              "id": "M01-H24",
+              "number": 24,
+              "prompt_de": "Warum war eine gemeinsame Begehung so wertvoll?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Sie deckte praktische Hindernisse auf, die im Plan fehlten."
+                },
+                {
+                  "id": "b",
+                  "de": "Sie führte zu genauen Wettervorhersagen."
+                },
+                {
+                  "id": "c",
+                  "de": "Sie ersetzte die Auswertung sämtlicher Rückmeldungen."
+                }
+              ],
+              "segment_id": "h8"
+            },
+            {
+              "id": "M01-H25",
+              "number": 25,
+              "prompt_de": "Wie wurde der Schatten untersucht?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Mit einer einmaligen Besichtigung am Morgen."
+                },
+                {
+                  "id": "b",
+                  "de": "Nur anhand der Wetterstation."
+                },
+                {
+                  "id": "c",
+                  "de": "Durch Besuche zu verschiedenen Uhrzeiten."
+                }
+              ],
+              "segment_id": "h8"
+            },
+            {
+              "id": "M01-H26",
+              "number": 26,
+              "prompt_de": "Worin bestand der Vorteil der Sonnensegel?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Sie boten bei Sturm dauerhaften Schutz."
+                },
+                {
+                  "id": "b",
+                  "de": "Sie konnten an andere Stellen versetzt werden."
+                },
+                {
+                  "id": "c",
+                  "de": "Sie ersetzten langfristig die Bäume."
+                }
+              ],
+              "segment_id": "h8"
+            },
+            {
+              "id": "M01-H27",
+              "number": 27,
+              "prompt_de": "Warum wurde ein Brunnen zunächst kaum verwendet?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Die Anlage war nicht angeschlossen."
+                },
+                {
+                  "id": "b",
+                  "de": "Die Wasserqualität war zu niedrig."
+                },
+                {
+                  "id": "c",
+                  "de": "Vom Fußweg aus konnte man ihn nicht sehen."
+                }
+              ],
+              "segment_id": "h8"
+            },
+            {
+              "id": "M01-H28",
+              "number": 28,
+              "prompt_de": "Welches Ergebnis wurde bei der Auswertung konkret erfragt?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Wann der Markt eröffnet wurde."
+                },
+                {
+                  "id": "b",
+                  "de": "Wie viele Bänke jemand zählen konnte."
+                },
+                {
+                  "id": "c",
+                  "de": "Ob Menschen eine Strecke nun allein bewältigen würden."
+                }
+              ],
+              "segment_id": "h8"
+            },
+            {
+              "id": "M01-H29",
+              "number": 29,
+              "prompt_de": "Was sollte laut Vortrag früher geklärt werden?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Die Marktpreise der Händler."
+                },
+                {
+                  "id": "b",
+                  "de": "Die Pflege und Instandhaltung der Einrichtungen."
+                },
+                {
+                  "id": "c",
+                  "de": "Die Reihenfolge der Wetterberichte."
+                }
+              ],
+              "segment_id": "h8"
+            },
+            {
+              "id": "M01-H30",
+              "number": 30,
+              "prompt_de": "Womit sollte eine Gemeinde nach diesem Beispiel beginnen?",
+              "options": [
+                {
+                  "id": "a",
+                  "de": "Mit der Umgestaltung einzelner Plätze ohne Verbindung."
+                },
+                {
+                  "id": "b",
+                  "de": "Mit der Prüfung einer ganzen alltäglichen Strecke."
+                },
+                {
+                  "id": "c",
+                  "de": "Mit der Bestellung möglichst vieler Sitzbänke."
+                }
+              ],
+              "segment_id": "h8"
+            }
+          ],
+          "segment_ids": [
+            "h8"
+          ]
+        }
+      ]
+    },
+    "schreiben": {
+      "minutes": 75,
+      "tasks": [
+        {
+          "id": "M01-W1",
+          "part": 1,
+          "type": "forumsbeitrag",
+          "minutes": 50,
+          "target_words": 150,
+          "topic_ids": [
+            "konsum",
+            "umwelt"
+          ],
+          "prompt_de": "In einem Onlineforum diskutieren Erwachsene darüber, ob sich die Reparatur von Alltagsgeräten heute noch lohnt. Schreiben Sie einen Beitrag mit Einleitung und Schluss.",
+          "points_de": [
+            "Äußern Sie Ihre Meinung zur Reparatur defekter Alltagsgeräte.",
+            "Erläutern Sie, warum viele Menschen ein defektes Gerät ersetzen.",
+            "Beschreiben Sie mindestens zwei Möglichkeiten, Geräte länger zu nutzen.",
+            "Nennen Sie Vorteile dieser Möglichkeiten."
+          ]
+        },
+        {
+          "id": "M01-W2",
+          "part": 2,
+          "type": "formelle_nachricht",
+          "minutes": 25,
+          "target_words": 100,
+          "topic_ids": [
+            "arbeit",
+            "bildung"
+          ],
+          "prompt_de": "Sie sollten am Donnerstag in Ihrer Firma eine Einführung für neue Mitarbeitende leiten. Ihre Bereichsleiterin, Frau Berger, erwartet Ihre Teilnahme. Wegen einer kurzfristigen Terminüberschneidung können Sie die Einführung zur vereinbarten Zeit nicht übernehmen. Schreiben Sie Frau Berger eine Nachricht.",
+          "points_de": [
+            "Erklären Sie den Grund für die Terminüberschneidung.",
+            "Entschuldigen Sie sich für die kurzfristige Änderung.",
+            "Zeigen Sie Verständnis für den zusätzlichen Aufwand.",
+            "Schlagen Sie eine konkrete Lösung vor."
+          ]
+        }
+      ]
+    },
+    "sprechen": {
+      "prep_minutes": 15,
+      "pair_minutes": 15,
+      "presentation_minutes_each": 4,
+      "discussion_minutes_pair": 5,
+      "role_cards": [
+        {
+          "role": "A",
+          "choose": 1,
+          "options": [
+            {
+              "id": "M01-SA1",
+              "topic_id": "verkehr",
+              "title_de": "Den Arbeitsweg anders organisieren",
+              "points_de": [
+                "Beschreiben Sie mehrere Möglichkeiten für den Arbeitsweg.",
+                "Nennen und bewerten Sie Vor- und Nachteile.",
+                "Beschreiben Sie eine Möglichkeit genauer."
+              ]
+            },
+            {
+              "id": "M01-SA2",
+              "topic_id": "bildung",
+              "title_de": "Eine berufliche Weiterbildung wählen",
+              "points_de": [
+                "Beschreiben Sie mehrere Formen der Weiterbildung.",
+                "Nennen und bewerten Sie Vor- und Nachteile.",
+                "Erklären Sie ein Modell genauer."
+              ]
+            }
+          ]
+        },
+        {
+          "role": "B",
+          "choose": 1,
+          "options": [
+            {
+              "id": "M01-SB1",
+              "topic_id": "wohnen",
+              "title_de": "Gutes Zusammenleben im Mietshaus",
+              "points_de": [
+                "Beschreiben Sie mehrere Wege, das Zusammenleben zu verbessern.",
+                "Bewerten Sie mögliche Vor- und Nachteile.",
+                "Beschreiben Sie ein Beispiel genauer."
+              ]
+            },
+            {
+              "id": "M01-SB2",
+              "topic_id": "ehrenamt",
+              "title_de": "Sich vor Ort freiwillig engagieren",
+              "points_de": [
+                "Beschreiben Sie mehrere Möglichkeiten des Engagements.",
+                "Wägen Sie Vorteile und mögliche Schwierigkeiten ab.",
+                "Stellen Sie eine Möglichkeit genauer vor."
+              ]
+            }
+          ]
+        }
+      ],
+      "discussion": {
+        "id": "M01-S2",
+        "topic_ids": [
+          "technologie",
+          "arbeit"
+        ],
+        "prompt_de": "Sollten berufliche Nachrichten nach Feierabend standardmäßig stummgeschaltet werden? Tauschen Sie Argumente aus, reagieren Sie aufeinander und fassen Sie zum Schluss Ihren Standpunkt zusammen.",
+        "cues_de": [
+          "Erholung und Konzentration",
+          "Notfälle und Zuständigkeit",
+          "Flexibilität für unterschiedliche Arbeitszeiten",
+          "Umsetzung im Team"
+        ]
+      }
+    }
+  },
+  "source_ids": [
+    "original",
+    "goethe_model",
+    "goethe_rules"
+  ]
+}

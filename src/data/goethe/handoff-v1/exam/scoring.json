@@ -1,0 +1,476 @@
+{
+  "source_ids": [
+    "goethe_rules",
+    "goethe_model",
+    "goethe_results"
+  ],
+  "source_sections": [
+    "Durchführungsbestimmungen §§4–6",
+    "Modellsatz S.46–47, 49–50"
+  ],
+  "module_max": 100,
+  "module_pass_min": 60,
+  "bands": [
+    {
+      "min": 90,
+      "max": 100,
+      "label_de": "sehr gut",
+      "label_vi": "rất tốt"
+    },
+    {
+      "min": 80,
+      "max": 89,
+      "label_de": "gut",
+      "label_vi": "tốt"
+    },
+    {
+      "min": 70,
+      "max": 79,
+      "label_de": "befriedigend",
+      "label_vi": "khá"
+    },
+    {
+      "min": 60,
+      "max": 69,
+      "label_de": "ausreichend",
+      "label_vi": "đạt"
+    },
+    {
+      "min": 0,
+      "max": 59,
+      "label_de": "nicht bestanden",
+      "label_vi": "chưa đạt"
+    }
+  ],
+  "objective": {
+    "modules": [
+      "lesen",
+      "hoeren"
+    ],
+    "max_raw": 30,
+    "points_per_correct": 1,
+    "points_per_wrong_or_blank": 0,
+    "score_by_raw": [
+      0,
+      3,
+      7,
+      10,
+      13,
+      17,
+      20,
+      23,
+      27,
+      30,
+      33,
+      37,
+      40,
+      43,
+      47,
+      50,
+      53,
+      57,
+      60,
+      63,
+      67,
+      70,
+      73,
+      77,
+      80,
+      83,
+      87,
+      90,
+      93,
+      97,
+      100
+    ]
+  },
+  "productive": {
+    "default_status": "pending_human_review",
+    "score_without_review": null,
+    "auto_ai_score": false,
+    "two_independent_raters": true,
+    "aggregate_rule": "mean_then_round_whole_half_up",
+    "schreiben": {
+      "parts": [
+        {
+          "part": 1,
+          "zero_part_if": {
+            "criterion_id": "fulfillment",
+            "grade": "E"
+          },
+          "criteria": [
+            {
+              "id": "fulfillment",
+              "points": {
+                "A": 14,
+                "B": 10.5,
+                "C": 7.0,
+                "D": 3.5,
+                "E": 0
+              },
+              "look_for_vi": "Bốn yêu cầu nội dung, độ dài và cách xưng hô.",
+              "levels_vi": {
+                "A": "Đáp ứng đủ 4 chức năng, dung lượng và văn phong phù hợp.",
+                "B": "3 chức năng phù hợp, hoặc 2 phù hợp và 2 đáp ứng một phần. Văn phong phần lớn phù hợp.",
+                "C": "2 chức năng phù hợp và 1 đáp ứng một phần, hoặc cả 4 chỉ đáp ứng một phần.",
+                "D": "Chỉ một chức năng được xử lý đầy đủ hoặc một phần.",
+                "E": "Lạc đề hoặc dưới 50% số từ yêu cầu."
+              }
+            },
+            {
+              "id": "coherence",
+              "points": {
+                "A": 14,
+                "B": 10.5,
+                "C": 7.0,
+                "D": 3.5,
+                "E": 0
+              },
+              "look_for_vi": "Bố cục, logic, từ nối và quy chiếu.",
+              "levels_vi": {
+                "A": "Bố cục rõ, ý nối hiệu quả.",
+                "B": "Bố cục và liên kết phần lớn rõ.",
+                "C": "Chỉ rõ hoặc hợp lý ở một số đoạn.",
+                "D": "Rất khó theo mạch.",
+                "E": "Không xác lập được mạch."
+              }
+            },
+            {
+              "id": "lexis",
+              "points": {
+                "A": 16,
+                "B": 12.0,
+                "C": 8.0,
+                "D": 4.0,
+                "E": 0
+              },
+              "look_for_vi": "Phạm vi và khả năng kiểm soát từ vựng.",
+              "levels_vi": {
+                "A": "Dùng từ phong phú và chính xác, lỗi lẻ không cản hiểu.",
+                "B": "Từ nhìn chung phù hợp, lỗi chưa cản hiểu.",
+                "C": "Vốn từ hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Vốn từ rất hạn chế, lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng sử dụng từ phù hợp."
+              }
+            },
+            {
+              "id": "structures",
+              "points": {
+                "A": 16,
+                "B": 12.0,
+                "C": 8.0,
+                "D": 4.0,
+                "E": 0
+              },
+              "look_for_vi": "Hình thái, cú pháp và chính tả.",
+              "levels_vi": {
+                "A": "Cấu trúc đa dạng, lỗi lẻ không cản hiểu.",
+                "B": "Cấu trúc phần lớn phù hợp, lỗi chưa cản hiểu.",
+                "C": "Phạm vi hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Rất ít cấu trúc hoặc lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng về khả năng dùng cấu trúc."
+              }
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "zero_part_if": {
+            "criterion_id": "fulfillment",
+            "grade": "E"
+          },
+          "criteria": [
+            {
+              "id": "fulfillment",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Bốn yêu cầu nội dung, độ dài và cách xưng hô.",
+              "levels_vi": {
+                "A": "Đáp ứng đủ 4 chức năng, dung lượng và văn phong phù hợp.",
+                "B": "3 chức năng phù hợp, hoặc 2 phù hợp và 2 đáp ứng một phần. Văn phong phần lớn phù hợp.",
+                "C": "2 chức năng phù hợp và 1 đáp ứng một phần, hoặc cả 4 chỉ đáp ứng một phần.",
+                "D": "Chỉ một chức năng được xử lý đầy đủ hoặc một phần.",
+                "E": "Lạc đề hoặc dưới 50% số từ yêu cầu."
+              }
+            },
+            {
+              "id": "coherence",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Bố cục, logic, từ nối và quy chiếu.",
+              "levels_vi": {
+                "A": "Bố cục rõ, ý nối hiệu quả.",
+                "B": "Bố cục và liên kết phần lớn rõ.",
+                "C": "Chỉ rõ hoặc hợp lý ở một số đoạn.",
+                "D": "Rất khó theo mạch.",
+                "E": "Không xác lập được mạch."
+              }
+            },
+            {
+              "id": "lexis",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Phạm vi và khả năng kiểm soát từ vựng.",
+              "levels_vi": {
+                "A": "Dùng từ phong phú và chính xác, lỗi lẻ không cản hiểu.",
+                "B": "Từ nhìn chung phù hợp, lỗi chưa cản hiểu.",
+                "C": "Vốn từ hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Vốn từ rất hạn chế, lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng sử dụng từ phù hợp."
+              }
+            },
+            {
+              "id": "structures",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Hình thái, cú pháp và chính tả.",
+              "levels_vi": {
+                "A": "Cấu trúc đa dạng, lỗi lẻ không cản hiểu.",
+                "B": "Cấu trúc phần lớn phù hợp, lỗi chưa cản hiểu.",
+                "C": "Phạm vi hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Rất ít cấu trúc hoặc lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng về khả năng dùng cấu trúc."
+              }
+            }
+          ]
+        }
+      ],
+      "third_review_trigger": {
+        "min_strictly_below": 60,
+        "max_strictly_above": 60,
+        "unrounded_mean_strictly_below": 60
+      },
+      "third_review_handling": "manual_adjudication_pending"
+    },
+    "sprechen": {
+      "parts": [
+        {
+          "part": 1,
+          "zero_part_if": {
+            "criterion_id": "fulfillment",
+            "grade": "E"
+          },
+          "criteria": [
+            {
+              "id": "fulfillment",
+              "points": {
+                "A": 8,
+                "B": 6.0,
+                "C": 4.0,
+                "D": 2.0,
+                "E": 0
+              },
+              "look_for_vi": "Nội dung, thời lượng, các chức năng theo đề.",
+              "levels_vi": {
+                "A": "Hoàn thành các chức năng lời nói một cách phù hợp.",
+                "B": "Đáp ứng phần lớn yêu cầu.",
+                "C": "Đáp ứng một phần yêu cầu.",
+                "D": "Đáp ứng rất ít.",
+                "E": "Không hoàn thành nhiệm vụ hoặc không có nội dung đánh giá được."
+              }
+            },
+            {
+              "id": "coherence",
+              "points": {
+                "A": 8,
+                "B": 6.0,
+                "C": 4.0,
+                "D": 2.0,
+                "E": 0
+              },
+              "look_for_vi": "Trình bày mạch lạc, trôi chảy.",
+              "levels_vi": {
+                "A": "Bố cục rõ, ý nối hiệu quả.",
+                "B": "Bố cục và liên kết phần lớn rõ.",
+                "C": "Chỉ rõ hoặc hợp lý ở một số đoạn.",
+                "D": "Rất khó theo mạch.",
+                "E": "Không xác lập được mạch."
+              }
+            },
+            {
+              "id": "lexis",
+              "points": {
+                "A": 8,
+                "B": 6.0,
+                "C": 4.0,
+                "D": 2.0,
+                "E": 0
+              },
+              "look_for_vi": "Từ vựng đủ rộng, dùng chính xác và thích hợp.",
+              "levels_vi": {
+                "A": "Dùng từ phong phú và chính xác, lỗi lẻ không cản hiểu.",
+                "B": "Từ nhìn chung phù hợp, lỗi chưa cản hiểu.",
+                "C": "Vốn từ hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Vốn từ rất hạn chế, lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng sử dụng từ phù hợp."
+              }
+            },
+            {
+              "id": "structures",
+              "points": {
+                "A": 8,
+                "B": 6.0,
+                "C": 4.0,
+                "D": 2.0,
+                "E": 0
+              },
+              "look_for_vi": "Kiểm soát hình thái và trật tự từ khi nói.",
+              "levels_vi": {
+                "A": "Cấu trúc đa dạng, lỗi lẻ không cản hiểu.",
+                "B": "Cấu trúc phần lớn phù hợp, lỗi chưa cản hiểu.",
+                "C": "Phạm vi hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Rất ít cấu trúc hoặc lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng về khả năng dùng cấu trúc."
+              }
+            },
+            {
+              "id": "qa",
+              "points": {
+                "A": 12,
+                "B": 9.0,
+                "C": 6.0,
+                "D": 3.0,
+                "E": 0
+              },
+              "look_for_vi": "Đặt câu hỏi và trả lời sau bài trình bày.",
+              "levels_vi": {
+                "A": "Câu hỏi và câu trả lời phù hợp về nội dung và ngôn ngữ.",
+                "B": "Phần lớn phù hợp.",
+                "C": "Phù hợp một phần.",
+                "D": "Hầu như không phù hợp.",
+                "E": "Không phù hợp."
+              }
+            }
+          ]
+        },
+        {
+          "part": 2,
+          "zero_part_if": {
+            "criterion_id": "fulfillment",
+            "grade": "E"
+          },
+          "criteria": [
+            {
+              "id": "fulfillment",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Nội dung, thời lượng, các chức năng theo đề.",
+              "levels_vi": {
+                "A": "Hoàn thành các chức năng lời nói một cách phù hợp.",
+                "B": "Đáp ứng phần lớn yêu cầu.",
+                "C": "Đáp ứng một phần yêu cầu.",
+                "D": "Đáp ứng rất ít.",
+                "E": "Không hoàn thành nhiệm vụ hoặc không có nội dung đánh giá được."
+              }
+            },
+            {
+              "id": "interaction",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Trao đổi hai chiều, phản hồi và cách xưng hô.",
+              "levels_vi": {
+                "A": "Vào đề, duy trì, phản hồi và kết thúc tự nhiên, xưng hô phù hợp.",
+                "B": "Phần lớn thực hiện được các chức năng tương tác.",
+                "C": "Chỉ thực hiện được một phần các chức năng.",
+                "D": "Hầu như không duy trì hoặc phản hồi.",
+                "E": "Không có bằng chứng tương tác."
+              }
+            },
+            {
+              "id": "lexis",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Từ vựng đủ rộng, dùng chính xác và thích hợp.",
+              "levels_vi": {
+                "A": "Dùng từ phong phú và chính xác, lỗi lẻ không cản hiểu.",
+                "B": "Từ nhìn chung phù hợp, lỗi chưa cản hiểu.",
+                "C": "Vốn từ hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Vốn từ rất hạn chế, lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng sử dụng từ phù hợp."
+              }
+            },
+            {
+              "id": "structures",
+              "points": {
+                "A": 10,
+                "B": 7.5,
+                "C": 5.0,
+                "D": 2.5,
+                "E": 0
+              },
+              "look_for_vi": "Kiểm soát hình thái và trật tự từ khi nói.",
+              "levels_vi": {
+                "A": "Cấu trúc đa dạng, lỗi lẻ không cản hiểu.",
+                "B": "Cấu trúc phần lớn phù hợp, lỗi chưa cản hiểu.",
+                "C": "Phạm vi hạn chế hoặc lỗi đôi chỗ cản hiểu.",
+                "D": "Rất ít cấu trúc hoặc lỗi cản hiểu đáng kể.",
+                "E": "Không có đủ bằng chứng về khả năng dùng cấu trúc."
+              }
+            }
+          ]
+        }
+      ],
+      "shared_criteria": [
+        {
+          "id": "pronunciation",
+          "points": {
+            "A": 16,
+            "B": 12.0,
+            "C": 8.0,
+            "D": 4.0,
+            "E": 0
+          },
+          "look_for_vi": "Chấm một lần dựa trên toàn bài, cần nghe phần nói.",
+          "levels_vi": {
+            "A": "Âm, trọng âm và ngữ điệu rõ.",
+            "B": "Có khác biệt dễ nhận ra nhưng vẫn nghe hiểu.",
+            "C": "Khó hiểu ở một số chỗ.",
+            "D": "Khó hiểu đáng kể và thường xuyên.",
+            "E": "Không có đủ lời nói để đánh giá phát âm."
+          }
+        }
+      ]
+    }
+  },
+  "notes_vi": [
+    "Điểm chính thức xét từng mô-đun độc lập. Bộ này chỉ trả điểm luyện tập.",
+    "A–E là điểm theo bậc cố định từng tiêu chí. Mô tả tiếng Việt diễn giải để tự học, nên đối chiếu phiếu Goethe khi cần chấm chuẩn.",
+    "Khi Viết kích hoạt lần chấm thứ ba theo §4.3, chuyển sang xử lý của người phụ trách và chờ kết quả thay vì tự suy ra quy tắc gộp.",
+    "Phát âm cần bản thu hoặc người chấm trực tiếp. Chỉ có bản chép lời thì để tiêu chí phát âm chưa chấm."
+  ]
+}

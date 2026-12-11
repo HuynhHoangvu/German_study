@@ -1,0 +1,205 @@
+"use client";
+
+import Link from "next/link";
+import { useState } from "react";
+import { day, rateCard, useGoetheProgress, type Rating } from "@/lib/goetheProgress";
+import type { bank } from "@/data/goethe";
+import { isSpeechSupported, speakGerman } from "@/lib/speech";
+
+type Bank = typeof bank;
+type Props = {
+  themes: Bank["themes"];
+  grammar: Bank["grammar"];
+  redemittel: Bank["redemittel"];
+  chains: Bank["upgrades"]["chains"];
+};
+type Entry = Bank["grammar"][number];
+
+const categories: Record<Entry["kind"], string> = {
+  noun: "Danh từ", nounPhrase: "Cụm danh từ", verb: "Động từ", verbPhrase: "Cụm động từ",
+  verbPreposition: "Động từ + giới từ", nounVerb: "Nomen-Verb-Verbindung",
+  adjective: "Tính từ", inherited: "Từ/cụm từ từ mindmap",
+};
+
+const sections = [
+  ["vocab", "Từ vựng"], ["ideas", "Sơ đồ lập luận"], ["cards", "Flashcard & bài tập"],
+  ["grammar", "Giới từ"], ["upgrade", "A2 · B1 · B2"], ["redemittel", "Redemittel"],
+] as const;
+
+const button = "rounded-xl border border-[var(--border)] px-3 py-2 font-medium hover:bg-[var(--brand-soft)]";
+const panel = "rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4 sm:p-5";
+const normalize = (value: string) => value.normalize("NFC").toLocaleLowerCase("de").trim().replace(/\s+/g, " ");
+const searchKey = (value: string) => normalize(value).normalize("NFD").replace(/[\u0300-\u036f]/g, "").replaceAll("đ", "d");
+
+function LexicalList({ entries }: { entries: Entry[] }) {
+  return (
+    <ul className="grid gap-3 sm:grid-cols-2">
+      {entries.map((entry) => (
+        <li key={entry.id} className={panel}>
+          <p className="text-sm font-medium text-[var(--brand)]">{categories[entry.kind]}</p>
+          <p lang="de" className="mt-1 font-bold">{entry.de}</p>
+          <p>{entry.vi}</p>
+          {entry.grammar && <p className="mt-2 text-sm">{entry.grammar}</p>}
+          {entry.examples?.map((example, index) => (
+            <div key={index} className="mt-2 border-l-2 border-[var(--border)] pl-3">
+              <p lang="de">{example.de}</p>
+              {example.vi && <p className="text-sm">{example.vi}</p>}
+            </div>
+          ))}
+        </li>
+      ))}
+    </ul>
+  );
+}
+
+function Cards({ entries }: { entries: Entry[] }) {
+  const [index, setIndex] = useState(0);
+  const [exercise, setExercise] = useState(false);
+  const [shown, setShown] = useState(false);
+  const [answer, setAnswer] = useState("");
+  const [audioError, setAudioError] = useState(false);
+  const { reviews } = useGoetheProgress();
+  const entry = entries[index % Math.max(entries.length, 1)];
+  if (!entry) return <p>Không có thẻ phù hợp.</p>;
+
+  function reset(nextIndex: number) {
+    setIndex(nextIndex);
+    setAnswer("");
+    setShown(false);
+    setAudioError(false);
+  }
+  const correct = normalize(answer) === normalize(entry.de);
+  return (
+    <div className={panel}>
+      <div className="flex flex-wrap items-center gap-2">
+        <button className={button} type="button" aria-pressed={!exercise} onClick={() => { setExercise(false); reset(index); }}>Đức → Việt</button>
+        <button className={button} type="button" aria-pressed={exercise} onClick={() => { setExercise(true); reset(index); }}>Gõ tiếng Đức</button>
+        <span className="ml-auto">{index + 1}/{entries.length}</span>
+      </div>
+      <p lang={exercise ? "vi" : "de"} className="my-5 text-2xl font-semibold">{exercise ? entry.vi : entry.de}</p>
+      {exercise && <form onSubmit={(event) => { event.preventDefault(); setShown(true); }} className="flex flex-wrap gap-2">
+        <label className="sr-only" htmlFor="goethe-answer">Đáp án tiếng Đức</label>
+        <input id="goethe-answer" lang="de" autoComplete="off" className={button} value={answer} onChange={(event) => { setAnswer(event.target.value); setShown(false); }} required />
+        <button className={button}>Kiểm tra</button>
+      </form>}
+      <div className="mt-3 flex flex-wrap gap-2">
+        <button className={button} type="button" onClick={() => setShown(!shown)}>{shown ? "Ẩn đáp án" : "Xem đáp án"}</button>
+        {(!exercise || shown) && <button className={button} type="button" onClick={() => {
+          if (isSpeechSupported()) speakGerman(entry.de);
+          else setAudioError(true);
+        }}>Nghe tiếng Đức</button>}
+        <button className={button} type="button" onClick={() => reset((index + 1) % entries.length)}>Thẻ tiếp theo</button>
+      </div>
+      {shown && <div className="mt-4 space-y-1" aria-live="polite">
+        {exercise && answer && <p>{correct ? "Khớp đáp án." : "Đối chiếu với đáp án mẫu. Cách diễn đạt tương đương có thể vẫn đúng."}</p>}
+        <p className="font-bold" lang={exercise ? "de" : "vi"}>{exercise ? entry.de : entry.vi}</p>
+        {entry.grammar && <p>{entry.grammar}</p>}
+        {entry.examples?.[0] && <p lang="de">{entry.examples[0].de}</p>}
+        <div className="mt-3 flex flex-wrap gap-2" aria-label="Lập lịch ôn">
+          {(["Again", "Hard", "Good", "Easy"] as Rating[]).map((rating) =>
+            <button key={rating} type="button" className={button} onClick={() => rateCard(entry.id, rating)}>{rating}</button>
+          )}
+        </div>
+        {reviews[entry.id] && <p role="status">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
+      </div>}
+      {audioError && <p role="status">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
+    </div>
+  );
+}
+
+export default function GoetheBank({ themes, grammar, redemittel, chains }: Props) {
+  const [topic, setTopic] = useState(themes[0].id);
+  const [section, setSection] = useState<typeof sections[number][0]>("vocab");
+  const [query, setQuery] = useState("");
+  const [coreOnly, setCoreOnly] = useState(false);
+  const [kind, setKind] = useState<Entry["kind"] | "all">("all");
+  const [dueQueue, setDueQueue] = useState<Entry[] | null>(null);
+  const { reviews } = useGoetheProgress();
+  const theme = themes.find((item) => item.id === topic) ?? themes[0];
+  const filtered = theme.entries.filter((item) =>
+    (!coreOnly || item.tier === "core") && (kind === "all" || item.kind === kind) && searchKey(item.de + " " + item.vi).includes(searchKey(query))
+  );
+
+  return (
+    <section className="space-y-5" aria-label="Học theo chủ đề">
+      <div className={panel}>
+        <label htmlFor="goethe-topic" className="block font-semibold">Chủ đề</label>
+        <select id="goethe-topic" className="mt-2 w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2" value={topic}
+          onChange={(event) => { setTopic(event.target.value); setQuery(""); setKind("all"); }}>
+          {themes.map((item) => <option key={item.id} value={item.id}>{item.vi} · {item.de}</option>)}
+        </select>
+        <nav className="mt-4 flex flex-wrap gap-2" aria-label="Chế độ học">
+          {sections.map(([id, label]) => (
+            <button key={id} className={button + (id === section ? " bg-[var(--brand-soft)] text-[var(--brand)]" : "")}
+              type="button" aria-pressed={section === id} onClick={() => setSection(id)}>{label}</button>
+          ))}
+        </nav>
+      </div>
+      <h2 className="text-2xl font-bold">{theme.vi} <span lang="de" className="block text-base font-medium">{theme.de}</span></h2>
+      {(section === "vocab" || section === "cards") && <>
+        <p>Học chủ động bằng cách tự dùng từ trong câu hoặc gõ tiếng Đức. Học tiếp nhận bằng cách nhận diện nghĩa khi đọc, nghe và lật mặt Đức → Việt.</p>
+        <label className="flex gap-2"><input type="checkbox" checked={coreOnly} onChange={(event) => setCoreOnly(event.target.checked)} />Chỉ kho từ chuẩn hóa bàn giao</label>
+        <div className="flex flex-wrap gap-3">
+          <label className="grow">Tìm trong chủ đề
+            <input value={query} onChange={(event) => setQuery(event.target.value)} className={button + " mt-1 block w-full bg-[var(--surface)]"} placeholder="Tiếng Đức hoặc tiếng Việt" />
+          </label>
+          <label>Loại từ/cụm
+            <select value={kind} onChange={(event) => setKind(event.target.value as typeof kind)} className={button + " mt-1 block bg-[var(--surface)]"}>
+              <option value="all">Tất cả</option>
+              {Object.entries(categories).map(([id, label]) => <option key={id} value={id}>{label}</option>)}
+            </select>
+          </label>
+        </div>
+        {section === "vocab" && <>
+          <p role="status">{filtered.length} mục</p>
+          {filtered.length ? <LexicalList entries={filtered} /> : <p>Không tìm thấy mục phù hợp.</p>}
+        </>}
+        {section === "cards" && <>
+          <label className="flex gap-2"><input type="checkbox" checked={dueQueue !== null} onChange={(event) =>
+            setDueQueue(event.target.checked ? [...themes.flatMap((item) => item.entries), ...grammar].filter((entry) => reviews[entry.id]?.due <= day()) : null)
+          } />Ôn các thẻ đến hạn trong kho</label>
+          <Cards key={theme.id + ":" + kind + ":" + query + ":" + coreOnly + ":" + (dueQueue !== null)} entries={dueQueue ?? filtered} />
+        </>}
+      </>}
+      {section === "ideas" && <>
+        <div className="mx-auto max-w-xl rounded-2xl bg-[var(--brand-soft)] p-5 text-center font-bold" lang="de">{theme.question}</div>
+        <ul className="grid gap-3 sm:grid-cols-3">
+          {theme.ideas.map((idea) => <li className={panel} key={idea.type}>
+            <h3 className="font-bold text-[var(--brand)]">{idea.type}</h3>
+            <p className="mt-2 font-medium" lang="de">{idea.de}</p><p className="mt-1">{idea.vi}</p>
+          </li>)}
+        </ul>
+        <ul className="grid gap-2 sm:grid-cols-2">
+          {theme.subtopics.map((item) => <li key={item.id} className="rounded-lg bg-[var(--brand-soft)] px-4 py-2"><span lang="de">{item.de}</span> · {item.vi}</li>)}
+        </ul>
+        {theme.sourceTopics.length ? <ul className="flex flex-wrap gap-3">
+          {theme.sourceTopics.map((item) => <li key={item.id}>
+            <Link className="underline" href={"/goethe-b2/mindmap/" + item.id}>Mindmap · {item.vi}</Link>
+          </li>)}
+        </ul> : theme.existingMindmap && <Link className="inline-block underline" href={"/topics/" + theme.id}>Mở mindmap từ vựng chi tiết</Link>}
+        {theme.sourceTopics.some((item) => item.id === theme.id) && <Link className="underline" href={"/goethe-b2/bai-tap?topic=" + theme.id}>Bài tập theo chủ đề</Link>}
+      </>}
+      {section === "grammar" && <LexicalList entries={grammar} />}
+      {section === "upgrade" && <>
+        <p>Chọn cách diễn đạt theo tình huống. Các mức dưới đây là gợi ý luyện tập theo ngữ cảnh. Từ nền tảng A1–A2 và vốn từ B1 vẫn hữu ích trong bài thi. Ở B2, hãy ưu tiên chọn đúng từ, kết hợp tự nhiên và lập luận rõ.</p>
+        {[...chains].sort((a, b) => Number(b.themeId === topic) - Number(a.themeId === topic)).map((chain) => <article key={chain.id} className={panel}>
+          <dl className="grid gap-3 sm:grid-cols-3">
+            {(["a2", "b1", "b2"] as const).map((level) => <div key={level}>
+              <dt className="font-bold uppercase text-[var(--brand)]">{level}</dt><dd lang="de">{chain[level]}</dd>
+            </div>)}
+          </dl>
+          <p className="mt-3">{chain.vi}</p><p lang="de" className="italic">{chain.example}</p>
+          {chain.exampleVi && <p>{chain.exampleVi}</p>}{chain.note && <p className="mt-2 text-sm font-medium">{chain.note}</p>}
+        </article>)}
+        <Link className="inline-block underline" href="/nang-cap-tu#bang-nang-cap">Mở bảng cặp từ A1/A2–B2</Link>
+      </>}
+      {section === "redemittel" && <ul className="grid gap-3 sm:grid-cols-2">
+        {redemittel.map((item) => <li className={panel} key={item.id}>
+          <p className="text-sm font-semibold text-[var(--brand)]">{item.skill}</p>
+          <p lang="de" className="mt-1 font-bold">{item.de}</p><p>{item.vi}</p>
+          {item.function && <p className="mt-2 text-sm">{item.function}</p>}
+        </li>)}
+      </ul>}
+    </section>
+  );
+}

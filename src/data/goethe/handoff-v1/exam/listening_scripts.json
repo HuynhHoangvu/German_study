@@ -1,0 +1,94 @@
+{
+  "exam_id": "M01",
+  "audio_status": "script_only",
+  "audio_url": null,
+  "locale": "de-DE",
+  "segments": [
+    {
+      "id": "h1",
+      "title_de": "Bibliothek",
+      "text_de": "Durchsage: Sie hatten vor, heute Ihre ausgeliehenen Bücher in der Stadtteilbibliothek am Markt zurückzugeben? Der Lesesaal schließt wegen einer internen Fortbildung bereits um sechzehn Uhr. Die Rückgabe am Automaten neben dem Eingang funktioniert trotzdem bis zwanzig Uhr. Die für heute angekündigte Lesung wurde weder abgesagt noch auf nächste Woche verschoben. Wir treffen uns zur gewohnten Uhrzeit im gegenüberliegenden Bürgerhaus. Die Eintrittskarten behalten ihre Gültigkeit. Wer noch keine Karte hat, kann an der Abendkasse nachfragen. Allerdings sind dort nur wenige Restplätze verfügbar.",
+      "part": 1,
+      "plays": 1,
+      "preview_seconds": 15,
+      "after_seconds": 12,
+      "between_plays_seconds": 0
+    },
+    {
+      "id": "h2",
+      "title_de": "Werkstatt",
+      "text_de": "Sven: Für die Einweisung am Freitag habe ich die Namensliste fertig. Können diesmal auch Kolleginnen teilnehmen, die schon in der alten Werkstatt gearbeitet haben?\nMina: Ja. Die Sicherheitsregeln für die neue Maschine betreffen alle, auch diejenigen mit Erfahrung. Der erste Termin war eigentlich als reine Online-Schulung geplant. Bei der Probe haben wir aber festgestellt, dass man die Pedale am Bildschirm schlecht erklären kann. Deswegen führen wir den praktischen Teil direkt an der Maschine vor. Die Unterlagen könnt ihr vorher lesen, das ist freiwillig. Wer wegen der Spätschicht verhindert ist, meldet sich bitte für den Ersatztermin an.",
+      "part": 1,
+      "plays": 1,
+      "preview_seconds": 15,
+      "after_seconds": 12,
+      "between_plays_seconds": 0
+    },
+    {
+      "id": "h3",
+      "title_de": "Bahnhof",
+      "text_de": "Durchsage: Fahrgäste nach Oberried beachten bitte: Der Regionalzug um achtzehn Uhr fünfzehn fährt bis Brückenfeld nach Plan. Wegen Bauarbeiten an der Strecke besteht erst dort Anschluss an einen Ersatzbus. Anders als gestern wartet der Bus nicht vor dem Empfangsgebäude. Gehen Sie durch die Unterführung zum Ausgang Süd und folgen Sie den gelben Markierungen. Die Fahrkarten gelten auch im Bus. Da der Platz für Fahrräder dort begrenzt ist, können wir deren Mitnahme nicht garantieren. Wer ein Rad dabeihat, sollte sich vor dem Einstieg beim Personal erkundigen.",
+      "part": 1,
+      "plays": 1,
+      "preview_seconds": 15,
+      "after_seconds": 12,
+      "between_plays_seconds": 0
+    },
+    {
+      "id": "h4",
+      "title_de": "Kursbüro",
+      "text_de": "Frau Leitner: Guten Tag, kann ich mich noch für den Fotografiekurs anmelden? Auf Ihrer Seite steht, der Kurs sei ausgebucht.\nHerr Boos: Für den Donnerstag stimmt das. Am Dienstag haben wir wegen der Nachfrage eine zusätzliche Gruppe eröffnet. Inhalt und Preis bleiben gleich, obwohl ein anderer Dozent unterrichtet. Sie brauchen keine eigene Kamera mitzubringen. Allerdings leihen wir die Geräte nur während des Unterrichts aus. Wenn Sie die Übungen am Wochenende wiederholen möchten, müssen Sie dafür selbst ein Gerät organisieren. Die Entscheidung über den Termin können Sie bis morgen treffen.",
+      "part": 1,
+      "plays": 1,
+      "preview_seconds": 15,
+      "after_seconds": 12,
+      "between_plays_seconds": 0
+    },
+    {
+      "id": "h5",
+      "title_de": "Nachbarschaftsfest",
+      "text_de": "Lea: Das Programm für unser Fest steht schon. Um fünf spielt die Jugendband, um sieben beginnt der Tanzkurs. Nur die Kuchenliste ist noch nicht ganz voll.\nOmar: Ich könnte beim Aufbau helfen, aber am Samstag bin ich erst gegen vier da.\nLea: Zum Aufbau reicht das nicht, der beginnt mittags. Was wir noch brauchen, ist jemand am Eingang, der den Besuchern ab halb fünf den Weg zum Saal zeigt. Der Eingang im Hof sieht aus wie eine private Tür, deshalb laufen viele zuerst zur Küche.\nOmar: Kein Problem, ich übernehme das.",
+      "part": 1,
+      "plays": 1,
+      "preview_seconds": 15,
+      "after_seconds": 12,
+      "between_plays_seconds": 0
+    },
+    {
+      "id": "h6",
+      "title_de": "Interview mit einer Mobilitätsforscherin",
+      "text_de": "Moderator: Willkommen bei Stadtgespräch. Heute fragen wir, was auf einem Schulweg passiert, wenn vor der Schule morgens eine Straße vorübergehend für Autos gesperrt wird. Dazu begrüße ich die Mobilitätsforscherin Nora Seidel. Frau Seidel, viele denken zuerst an weniger Fahrzeuge. Womit haben Sie begonnen?\nSeidel: Mit der Frage, ob sich die Wege der Kinder verändern. Wir wussten aus einer ersten Beobachtung, dass unmittelbar vor dem Tor weniger Autos halten würden, wenn man dort eine Schranke aufstellt. Interessanter war für uns, ob Familien das Auto ganz stehen lassen oder es lediglich eine Straße weiter abstellen. Deshalb haben wir nicht nur am Tor gezählt. Zwei weitere Teams standen an den benachbarten Kreuzungen, und die Kinder zeichneten ihre üblichen Wege auf Karten ein.\nModerator: Und hat Ihnen das Ergebnis gefallen?\nSeidel: In den ersten Tagen wurde der Verkehr tatsächlich teilweise verlagert. In einer Seitenstraße entstand sogar eine neue Reihe wartender Autos. Erst nach ein paar Wochen änderte sich das. Manche Familien verabredeten ihren Nachwuchs mit anderen Kindern, sodass die letzten zehn Minuten gemeinsam zu Fuß zurückgelegt wurden. Das war weder von uns organisiert noch in den Briefen der Schule vorgeschlagen worden. Für die Eltern war offenbar wichtig, zu wissen, mit wem das Kind unterwegs ist.\nModerator: Wer hatte am meisten Bedenken?\nSeidel: Das waren anfangs vor allem Eltern, deren Arbeitsweg direkt nach dem Absetzen weiterführte. Sie befürchteten, sich zu verspäten. Die Schule reagierte darauf, indem sie den Hof morgens etwas früher öffnete. So wurde die Ankunft über einen längeren Zeitraum verteilt. Die Unterrichtszeit blieb unverändert, genau wie die Länge der Sperrung. Diese kleine organisatorische Veränderung wirkte sich im Alltag stärker aus als zusätzliche Hinweisschilder.\nModerator: Konnten wirklich alle teilnehmen?\nSeidel: Eine Familie musste wegen einer Mobilitätseinschränkung weiterhin bis ans Tor fahren. Zuerst war dafür ein komplizierter schriftlicher Antrag vorgesehen. Wir baten darum, die Ausnahmen direkt mit der Schulleitung zu vereinbaren. Damit die Regel akzeptiert wird, sollte man nachvollziehbare Einzelfälle berücksichtigen. Dasselbe bedeutet übrigens nicht, dass jeder spontane Halt zulässig sein muss. Lieferanten kamen zum Beispiel einfach nach Ende der Sperrzeit.\nModerator: Wenn eine andere Kommune Ihr Modell übernehmen will, worauf sollte sie achten?\nSeidel: Zuerst würde ich die örtlichen Wege prüfen. Bei uns waren die umliegenden Gehwege breit genug und gut beleuchtet. An einer Schule mit einer gefährlichen Querung wäre es wenig überzeugend, bloß die Vorfahrt zum Tor zu sperren. Dort müsste vielleicht zuerst der Übergang verbessert werden. Und ich würde schon vor Beginn festlegen, wer nach einem Monat die Rückmeldungen sammelt. Die erste Woche allein ist zu kurz, um eingeschliffene Routinen zu beurteilen.\nModerator: Das Projekt endet im Herbst. Wird es bis dahin noch Änderungen geben?\nSeidel: Wir möchten den Versuch auch bei schlechtem Wetter beobachten. Der bisherige Zeitraum war überwiegend trocken. Es wäre voreilig, aus den aktuellen Zahlen auf das ganze Schuljahr zu schließen. Die Gemeinde entscheidet nach Auswertung der zweiten Phase darüber, ob die Regel bestehen bleibt.",
+      "part": 2,
+      "plays": 2,
+      "preview_seconds": 90,
+      "after_seconds": 20,
+      "between_plays_seconds": 15
+    },
+    {
+      "id": "h7",
+      "title_de": "Gespräch über ehrenamtliche Sprachcafés",
+      "text_de": "Moderator: Unsere Stadt eröffnet ein zweites Sprachcafé. Bei mir im Studio sind Klara, die dort ehrenamtlich arbeitet, und Malik, der als Besucher angefangen hat. In den Ankündigungen stand bisher hauptsächlich, wann das Café geöffnet ist. Aus meiner Sicht wäre eine kurze Erklärung zum Ablauf aber mindestens ebenso wichtig. Als ich vor der Sendung dort war, blieben zwei Leute vor der Tür stehen, weil sie nicht wussten, ob sie einfach dazukommen dürfen.\nKlara: Das stimmt. Die Vorstellung, alle müssten der Reihe nach einen langen Beitrag liefern, schreckt manche ab. Dabei beginnen wir in kleinen Gruppen. Ich bespreche mit den Helfenden vorher, dass sie nicht jeden sprachlichen Fehler korrigieren sollen. Wir greifen nur ein, wenn etwas unverständlich bleibt oder jemand ausdrücklich um Rückmeldung bittet. Sonst entsteht schnell der Eindruck, man sei wieder in einer Prüfung.\nMalik: Mich hat anfangs überrascht, dass wir auch miteinander sprechen konnten, wenn gerade niemand vom Team am Tisch saß. In einem Kurs hatte ich immer erst gewartet, bis ich aufgerufen wurde. Im Café erzählte mir eine Teilnehmerin, wie die Anmeldung beim Sportverein funktioniert. Am folgenden Tag konnte ich selbst anrufen, weil ich die wichtigsten Ausdrücke von ihr gehört hatte. Das fand ich nützlicher als eine Liste mit dreißig neuen Wörtern.\nModerator: Jetzt soll das neue Café in einem Gebäude neben dem Bahnhof stattfinden. Ich habe den Fahrplan geprüft. Am Abend fährt zwar in der Innenstadt regelmäßig ein Bus. Wer aber weiter draußen wohnt, muss nach dem bisherigen Ende des Treffens fast eine Stunde auf die nächste Verbindung warten. Ich würde deshalb prüfen, ob das Treffen eine halbe Stunde früher enden kann.\nKlara: Wir sollten auch darauf achten, dass die Aufgaben verteilt bleiben. In der ersten Ausgabe brachte dieselbe Person jede Woche die Materialien mit und räumte am Schluss auf. Als sie krank wurde, wusste niemand, wo die Sachen lagen. Jetzt stehen die Aufgaben und Materialorte auf einer für alle sichtbaren Liste. Man kann sich für eine Woche eintragen, ohne sich gleich dauerhaft zu binden.\nMalik: An einer Sache würde ich nichts ändern. Die Themen werden von den Leuten vorgeschlagen, die gerade da sind. Letzte Woche wollten wir über schwierige Telefongespräche sprechen. Wenn eine Liste das Thema für drei Monate vorgibt, passen die Übungen nicht unbedingt zu dem, was ich diese Woche brauche. Für Menschen wie mich war gerade diese Offenheit der Grund wiederzukommen.",
+      "part": 3,
+      "plays": 1,
+      "preview_seconds": 60,
+      "after_seconds": 20,
+      "between_plays_seconds": 0
+    },
+    {
+      "id": "h8",
+      "title_de": "Vortrag: Wie öffentliche Räume im Sommer nutzbar bleiben",
+      "text_de": "Guten Abend. In unserem Projekt ging es darum, eine Einkaufsstraße auch an heißen Tagen als öffentlichen Raum zu erhalten. Wenn Leute an Hitze denken, nennen sie oft den höchsten gemessenen Temperaturwert. Für Menschen, die zu Fuß unterwegs sind, erwies sich jedoch ein anderer Faktor als entscheidend: Wie lange kommen sie ohne Unterbrechung nicht aus der Sonne? Ein etwas kühlerer Weg nützt wenig, wenn man dort nirgendwo stehen bleiben kann und keine Alternative hat.\nUnser erster Versuch bestand darin, Wege mit älteren Anwohnerinnen und Anwohnern abzugehen. Wir hätten einfach eine Online-Befragung verschicken können. Bei einer gemeinsamen Begehung erfuhren wir aber Dinge, nach denen wir vermutlich gar nicht gefragt hätten. Ein Mann erklärte etwa, dass er zwar in der Nähe seiner Wohnung eine Bank habe, diese aber so tief sei, dass er ohne Hilfe kaum wieder aufstehen könne. Die Bank war auf unserem Plan als geeigneter Ruhepunkt eingetragen. Das mussten wir korrigieren.\nZweitens überprüften wir den zeitlichen Verlauf des Schattens. Ein Platz, der morgens kühl erscheint, kann genau dann ohne Schatten sein, wenn viele dort auf den Bus warten. Deshalb hat unser Team dieselben Orte zu mehreren Tageszeiten besucht. Wetterdaten der nächsten Messstation waren dabei nützlich, ersetzten aber keine Beobachtung am Ort selbst.\nAls vorläufige Lösung installierte die Stadt mobile Sonnensegel. Ihr Vorteil lag darin, dass wir die Standorte leicht verändern konnten. Nach den ersten Rückmeldungen wurde ein Segel zwei Straßen weiter aufgebaut, weil am ursprünglichen Standort inzwischen ein Geschäft eine überdachte Sitzmöglichkeit eingerichtet hatte. Mobile Segel sind allerdings kein Ersatz für langfristige Baumplanung. Bei starkem Wind müssen sie abgebaut werden, und sie bieten im Gegensatz zu Bäumen keinen Lebensraum.\nDie neuen Trinkwasserstellen werden inzwischen gut angenommen. Ein Brunnen blieb trotzdem anfangs fast unbenutzt. Eine Prüfung zeigte: Das Wasser war in Ordnung. Die Schwierigkeit bestand darin, dass die Stelle hinter einem Lieferbereich lag und vom Fußweg aus nicht zu sehen war. Ein Wegweiser beseitigte das Problem, ohne dass ein neuer Brunnen gebaut werden musste.\nBei der Auswertung wollten wir vermeiden, bloß Geräte und Einbauten zu zählen. Wir haben daher dieselben Personen beim zweiten Spaziergang gefragt, ob sie eine Strecke nun selbstständig zurücklegen würden, die sie vorher an heißen Tagen vermieden. Einige nannten erstmals den Wochenmarkt. Für die nächste Runde interessieren uns gerade auch jene, deren Antwort sich nicht geändert hat. Sie können meist genauer beschreiben, an welcher Stelle die Kette aus erreichbaren Ruhepunkten noch unterbrochen ist.\nEine Schwierigkeit bleibt die Pflege. Wer eine zusätzliche Sitzgelegenheit aufstellt, muss klären, wer sie reinigt und bei Schäden repariert. In unserem Projekt wurden die Zuständigkeiten erst am Ende besprochen. Das hat die Freigabe verzögert. Anderen Gemeinden würde ich empfehlen, schon bei der Planung die Teams einzubinden, die sich später um die Anlagen kümmern.\nZuletzt bitte ich Sie, das Projekt im Zusammenhang mit anderen Anpassungen zu sehen. Eine kühle Straße ist wertvoll, doch ihre Wirkung reicht nicht weiter als die Wege, die sie verbindet. Auf dem Plan sah zunächst alles ordentlich aus. Erst die Verbindung vom Wohnhaus über die Bushaltestelle bis zum Laden zeigte, wo noch eine Lücke lag. Prüfen Sie in Ihrer Gemeinde daher zunächst einen vollständigen Alltagsweg, bevor Sie einzelne Orte aufwerten.",
+      "part": 4,
+      "plays": 2,
+      "preview_seconds": 90,
+      "after_seconds": 20,
+      "between_plays_seconds": 15
+    }
+  ],
+  "instructions_vi": [
+    "Chỉ người đọc hoặc bên TTS truy cập kịch bản trong lúc làm bài.",
+    "Đọc lời thoại tiếng Đức. Tên trước dấu hai chấm là nhãn giọng, không đọc thành tiếng.",
+    "Cho đọc câu hỏi trước từng đoạn và tuân thủ plays. Các khoảng ngừng trong bộ này là hướng dẫn luyện tập.",
+    "Nếu dùng TTS, hiển thị rõ là giọng tổng hợp. Nếu học bằng cách đọc kịch bản, ghi nhận ở chế độ đọc transcript."
+  ]
+}

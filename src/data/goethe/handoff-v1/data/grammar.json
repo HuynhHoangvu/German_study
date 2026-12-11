@@ -1,0 +1,110 @@
+[
+  {
+    "id": "g01",
+    "de": "Konzessivsatz",
+    "vi": "Nhượng bộ",
+    "rule_vi": "obwohl + động từ cuối mệnh đề, trotzdem + động từ ở vị trí 2.",
+    "example_de": "Obwohl die Miete steigt, ziehen wir nicht um. Trotzdem suchen wir eine günstigere Wohnung.",
+    "example_vi": "Dù tiền thuê tăng, chúng tôi vẫn không chuyển đi. Tuy vậy, chúng tôi tìm một căn rẻ hơn.",
+    "source_id": "original"
+  },
+  {
+    "id": "g02",
+    "de": "Finalsatz",
+    "vi": "Mục đích",
+    "rule_vi": "um ... zu khi hai hành động chung chủ thể, damit cho phép chủ thể khác.",
+    "example_de": "Die Stadt baut Rampen, damit alle das Gebäude betreten können.",
+    "example_vi": "Thành phố xây đường dốc để mọi người vào được tòa nhà.",
+    "source_id": "original"
+  },
+  {
+    "id": "g03",
+    "de": "Passiv mit Modalverb",
+    "vi": "Bị động với động từ tình thái",
+    "rule_vi": "Modalverb + Partizip II + werden.",
+    "example_de": "Der Antrag muss bis Freitag eingereicht werden.",
+    "example_vi": "Đơn phải được nộp trước hoặc vào thứ Sáu.",
+    "source_id": "original"
+  },
+  {
+    "id": "g04",
+    "de": "Relativsatz",
+    "vi": "Mệnh đề quan hệ",
+    "rule_vi": "Giống và số theo danh từ được bổ nghĩa. Cách theo vai trò trong mệnh đề phụ.",
+    "example_de": "Die Kollegin, mit der ich arbeite, kommt aus Köln.",
+    "example_vi": "Đồng nghiệp làm cùng tôi đến từ Köln.",
+    "source_id": "original"
+  },
+  {
+    "id": "g05",
+    "de": "Konjunktiv II",
+    "vi": "Cách nói giả định hoặc lịch sự",
+    "rule_vi": "Könnten Sie ...? dùng khi đề nghị lịch sự. Nếu điều kiện phi thực, có thể dùng wenn + hätte/wäre/würde.",
+    "example_de": "Könnten Sie mir einen Ersatztermin anbieten?",
+    "example_vi": "Ông/bà có thể xếp cho tôi một lịch thay thế không?",
+    "source_id": "original"
+  },
+  {
+    "id": "g06",
+    "de": "Indirekte Frage",
+    "vi": "Câu hỏi gián tiếp",
+    "rule_vi": "Dùng ob cho câu hỏi có/không và giữ từ để hỏi ở câu hỏi mở. Động từ chia đứng cuối.",
+    "example_de": "Ich möchte wissen, ob der Kurs noch Plätze hat.",
+    "example_vi": "Tôi muốn biết khóa học còn chỗ không.",
+    "source_id": "original"
+  },
+  {
+    "id": "g07",
+    "de": "Infinitiv mit zu",
+    "vi": "Động từ nguyên mẫu với zu",
+    "rule_vi": "Với động từ tách được, zu đứng giữa tiền tố và thân động từ.",
+    "example_de": "Ich habe vor, früh aufzustehen.",
+    "example_vi": "Tôi định dậy sớm.",
+    "source_id": "original"
+  },
+  {
+    "id": "g08",
+    "de": "Präpositionalobjekt",
+    "vi": "Bổ ngữ giới từ",
+    "rule_vi": "Học cả giới từ và cách. Khi hỏi về vật hoặc sự việc, có thể dùng wo(r) + giới từ.",
+    "example_de": "Worauf warten Sie? Ich warte auf die Antwort.",
+    "example_vi": "Ông/bà đang chờ gì? Tôi đang chờ câu trả lời.",
+    "source_id": "original"
+  },
+  {
+    "id": "g09",
+    "de": "Nominalisierung",
+    "vi": "Danh từ hóa",
+    "rule_vi": "Khi dùng wegen với danh từ trong văn viết chuẩn, ưu tiên Genitiv.",
+    "example_de": "Wegen des starken Regens wurde das Fest verschoben.",
+    "example_vi": "Vì mưa lớn, lễ hội đã bị hoãn.",
+    "source_id": "original"
+  },
+  {
+    "id": "g10",
+    "de": "Satzverknüpfung",
+    "vi": "Liên kết hệ quả",
+    "rule_vi": "deshalb đứng vị trí 1 và động từ chia đứng ngay sau, còn weil đưa động từ về cuối mệnh đề.",
+    "example_de": "Der Bus fiel aus. Deshalb kam ich später.",
+    "example_vi": "Xe buýt bị hủy chuyến. Vì vậy tôi đến muộn.",
+    "source_id": "original"
+  },
+  {
+    "id": "g11",
+    "de": "Partizipialattribut",
+    "vi": "Định ngữ phân từ",
+    "rule_vi": "Partizip II bổ nghĩa cho danh từ và chia đuôi như tính từ.",
+    "example_de": "Die gestern veröffentlichten Zahlen sind vorläufig.",
+    "example_vi": "Các số liệu công bố hôm qua là tạm thời.",
+    "source_id": "original"
+  },
+  {
+    "id": "g12",
+    "de": "Zweiteilige Konnektoren",
+    "vi": "Liên từ đôi",
+    "rule_vi": "sowohl ... als auch nối cấu trúc song song. Không đặt dấu phẩy chỉ vì có cặp nối này.",
+    "example_de": "Das Angebot ist sowohl günstig als auch leicht zugänglich.",
+    "example_vi": "Dịch vụ vừa rẻ vừa dễ tiếp cận.",
+    "source_id": "original"
+  }
+]

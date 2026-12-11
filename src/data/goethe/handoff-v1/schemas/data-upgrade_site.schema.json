@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/upgrade_site.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "group_id": {
+        "type": "string"
+      },
+      "group_de": {
+        "type": "string"
+      },
+      "section_de": {
+        "type": "string"
+      },
+      "section_vi": {
+        "type": "string"
+      },
+      "use_vi": {
+        "type": "string"
+      },
+      "base_de": {
+        "type": "string"
+      },
+      "base_level_hint": {
+        "type": "string"
+      },
+      "target_de": {
+        "type": "string"
+      },
+      "target_level_hint": {
+        "type": "string"
+      },
+      "vi": {
+        "type": "string"
+      },
+      "relation_type": {
+        "type": "string"
+      },
+      "related_de": {
+        "type": "string"
+      },
+      "example_de": {
+        "type": "string"
+      },
+      "review_status": {
+        "type": "string"
+      },
+      "source_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "group_id",
+      "group_de",
+      "section_de",
+      "section_vi",
+      "use_vi",
+      "base_de",
+      "base_level_hint",
+      "target_de",
+      "target_level_hint",
+      "vi",
+      "relation_type",
+      "related_de",
+      "example_de",
+      "review_status",
+      "source_id"
+    ]
+  }
+}

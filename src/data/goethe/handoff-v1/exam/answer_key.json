@@ -1,0 +1,478 @@
+{
+  "exam_id": "M01",
+  "items": [
+    {
+      "item_id": "M01-L01",
+      "module": "lesen",
+      "correct_option_id": "b",
+      "evidence_de": "Jannis nahm den Umzug zum Anlass, den Besitz zu reduzieren.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L02",
+      "module": "lesen",
+      "correct_option_id": "a",
+      "evidence_de": "Für Mara sind Begegnungen der Hauptgrund.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L03",
+      "module": "lesen",
+      "correct_option_id": "c",
+      "evidence_de": "Elif empfiehlt den Kurs, kann die Ausleihe beruflich aber kaum nutzen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L04",
+      "module": "lesen",
+      "correct_option_id": "d",
+      "evidence_de": "Der Verein von Boris nimmt telefonische Anfragen an.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L05",
+      "module": "lesen",
+      "correct_option_id": "b",
+      "evidence_de": "Jannis schlägt eine Rückgabebox vor.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L06",
+      "module": "lesen",
+      "correct_option_id": "c",
+      "evidence_de": "Elif braucht Geräte spontan für ihre Arbeit.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L07",
+      "module": "lesen",
+      "correct_option_id": "d",
+      "evidence_de": "Seit der neuen Reservierungsregel melden sich mehr Mitglieder.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L08",
+      "module": "lesen",
+      "correct_option_id": "a",
+      "evidence_de": "Mara hilft regelmäßig am Schalter.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L09",
+      "module": "lesen",
+      "correct_option_id": "d",
+      "evidence_de": "Die Reparaturen waren für Boris teurer als erwartet.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L10",
+      "module": "lesen",
+      "correct_option_id": "d",
+      "evidence_de": "Der Satz leitet von erwarteten Protesten zu konstruktiven Vorschlägen über.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L11",
+      "module": "lesen",
+      "correct_option_id": "a",
+      "evidence_de": "Er erklärt den Vergleich zwischen den beiden Vierteln.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L12",
+      "module": "lesen",
+      "correct_option_id": "e",
+      "evidence_de": "Das Sicherheitsgefühl erklärt die anschließende Frage zum Meiden von Wegen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L13",
+      "module": "lesen",
+      "correct_option_id": "c",
+      "evidence_de": "Die Ausnahme bezieht sich auf die frühen Arbeitszeiten.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L14",
+      "module": "lesen",
+      "correct_option_id": "f",
+      "evidence_de": "Der kleine Eingriff meint die zusätzliche Leuchte am Übergang.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L15",
+      "module": "lesen",
+      "correct_option_id": "b",
+      "evidence_de": "Das Beispiel Bahnhof verdeutlicht die begrenzte Übertragbarkeit.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L16",
+      "module": "lesen",
+      "correct_option_id": "c",
+      "evidence_de": "Die Suche schreckte stärker ab als die Kosten.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L17",
+      "module": "lesen",
+      "correct_option_id": "a",
+      "evidence_de": "Bezahlte Spitzenplätze sind ausgeschlossen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L18",
+      "module": "lesen",
+      "correct_option_id": "c",
+      "evidence_de": "Die Rechnung muss von einem teilnehmenden Betrieb stammen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L19",
+      "module": "lesen",
+      "correct_option_id": "a",
+      "evidence_de": "Die Stadt nennt den erwarteten Entscheidungszeitpunkt.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L20",
+      "module": "lesen",
+      "correct_option_id": "c",
+      "evidence_de": "Sie möchte Untersuchungskosten sichtbar machen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L21",
+      "module": "lesen",
+      "correct_option_id": "a",
+      "evidence_de": "Die Stichprobe prüft die weitere Nutzung.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L22",
+      "module": "lesen",
+      "correct_option_id": "f",
+      "evidence_de": "David schlägt eine Zisterne für Regenwasser vor.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L23",
+      "module": "lesen",
+      "correct_option_id": "c",
+      "evidence_de": "Nadine möchte feste Ansprechpersonen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L24",
+      "module": "lesen",
+      "correct_option_id": "e",
+      "evidence_de": "Hochbeete ermöglichen die Teilnahme im Rollstuhl.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L25",
+      "module": "lesen",
+      "correct_option_id": "g",
+      "evidence_de": "Jede Arbeitsgruppe entscheidet für ihren Bereich.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L26",
+      "module": "lesen",
+      "correct_option_id": "b",
+      "evidence_de": "Lutz stellt das Lernen der Kinder vor die Ernte.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L27",
+      "module": "lesen",
+      "correct_option_id": "d",
+      "evidence_de": "Rima möchte die Anwohner über den Standort mitentscheiden lassen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L28",
+      "module": "lesen",
+      "correct_option_id": "d",
+      "evidence_de": "Der Paragraph regelt Absagen und die Folgen für Gutscheine.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L29",
+      "module": "lesen",
+      "correct_option_id": "b",
+      "evidence_de": "Der Paragraph regelt die Sicherung von Projektdateien.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-L30",
+      "module": "lesen",
+      "correct_option_id": "a",
+      "evidence_de": "Der Paragraph regelt Meldung und Freigabe bei einer Störung.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H01",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Der Automat bleibt bis 20 Uhr nutzbar.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H02",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Die Lesung findet im Bürgerhaus statt.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H03",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Die neue Maschine betrifft auch Erfahrene.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H04",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Die Pedale sind am Bildschirm schwer zu erklären.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H05",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Bis Brückenfeld fährt er planmäßig.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H06",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Der Hinweis nennt den Ausgang Süd.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H07",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Eine zusätzliche Gruppe wurde eröffnet.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H08",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Kurskameras stehen nur im Unterricht zur Verfügung.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H09",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Das Programm steht bereits.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H10",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Er übernimmt die Aufgabe am Eingang.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H11",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Die Studie unterscheidet Umstieg und bloße Verlagerung.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H12",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Die Eltern organisierten gemeinsame letzte Wegstücke.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H13",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Die Ankunft wurde durch frühere Öffnung verteilt.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H14",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Seidel schlägt die Absprache mit der Schulleitung vor.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H15",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Sie soll die lokalen Wege und Querungen prüfen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H16",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Bisher wurde überwiegend bei trockenem Wetter beobachtet.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H17",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Der Moderator beobachtete verunsicherte Personen vor der Tür.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H18",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Klara erklärt die zurückhaltende Fehlerkorrektur.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H19",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Malik schildert seinen Anruf beim Sportverein.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H20",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Der Moderator nennt die lange Wartezeit für Menschen außerhalb des Zentrums.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H21",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Klara erklärt die wochenweise Eintragung.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H22",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Malik begründet den Wert der offenen Themenwahl.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H23",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Entscheidend war die Dauer ohne Ausweichmöglichkeit.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H24",
+      "module": "hoeren",
+      "correct_option_id": "a",
+      "evidence_de": "Die zu niedrige Bank war auf dem Plan als Ruhepunkt eingetragen.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H25",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Dieselben Orte wurden mehrmals am Tag geprüft.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H26",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Ein Segel wurde nach Rückmeldung verlegt.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H27",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Ein Lieferbereich verdeckte die Wasserstelle.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H28",
+      "module": "hoeren",
+      "correct_option_id": "c",
+      "evidence_de": "Die Befragung zielte auf selbstständige Nutzung.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H29",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Späte Klärung der Pflege verzögerte die Freigabe.",
+      "raw_points": 1
+    },
+    {
+      "item_id": "M01-H30",
+      "module": "hoeren",
+      "correct_option_id": "b",
+      "evidence_de": "Die Empfehlung ist, einen vollständigen Alltagsweg zu prüfen.",
+      "raw_points": 1
+    }
+  ],
+  "productive_guidance": {
+    "schreiben": [
+      {
+        "id": "M01-W1",
+        "guide_vi": [
+          "Nêu lập trường có điều kiện, chẳng hạn sửa nếu an toàn và chi phí hợp lý.",
+          "Chỉ ra các động cơ mua mới như chẩn đoán lâu hoặc thiếu phụ tùng.",
+          "Phân biệt bảo dưỡng, sửa chuyên nghiệp và dùng chung.",
+          "Gắn từng lợi ích với biện pháp cụ thể."
+        ],
+        "sample_de": "Wenn ein Wasserkocher ausfällt, wird häufig sofort ein neuer bestellt. Meiner Meinung nach sollte man zuerst prüfen, ob sich das alte Gerät noch sicher und zu vertretbaren Kosten reparieren lässt. Bei sehr alten Geräten kann ein Ersatz allerdings sinnvoll sein. Viele Menschen kaufen neu, weil sie schnell wieder ein funktionierendes Gerät brauchen. Außerdem erfahren sie oft erst nach einer Untersuchung, wie viel die Reparatur kostet. Eine Möglichkeit besteht darin, Geräte regelmäßig zu pflegen. Wer zum Beispiel einen Wasserkocher entkalkt, kann manche Störungen von vornherein vermeiden. Bei einem Defekt kann man sich zwecks Diagnose an eine Werkstatt wenden. Sie kann erklären, ob ein günstiges Ersatzteil ausreicht. Für selten genutzte Geräte bietet sich zudem eine gemeinsame Ausleihe an. Auf diese Weise sinken sowohl der Bedarf an neuen Geräten als auch die Kosten für die einzelnen Haushalte. Insgesamt sollten Reparatur und Pflege leichter zugänglich werden, damit ein Neukauf nicht aus reiner Bequemlichkeit erfolgt."
+      },
+      {
+        "id": "M01-W2",
+        "guide_vi": [
+          "Nêu lý do và giờ bị trùng.",
+          "Xin lỗi ngắn gọn.",
+          "Thừa nhận bất tiện cụ thể với nhóm.",
+          "Đưa phương án có lịch và cách bàn giao tài liệu."
+        ],
+        "sample_de": "Sehr geehrte Frau Berger,\nleider kann ich die Einführung am Donnerstag um zehn Uhr nicht übernehmen. Ein Kundentermin, an dem ich teilnehmen muss, wurde kurzfristig auf dieselbe Uhrzeit verlegt. Ich bitte Sie, die Änderung zu entschuldigen. Mir ist bewusst, dass die neuen Mitarbeitenden ihren ersten Arbeitstag bereits geplant haben und eine Verschiebung zusätzlichen Aufwand verursacht. Wäre es möglich, die Einführung am Donnerstag um vierzehn Uhr nachzuholen? Falls die Zeit ungünstig ist, könnte Herr Yilmaz den ersten Teil übernehmen. Die Unterlagen würde ich ihm am Mittwoch schicken und die offenen Fragen später selbst beantworten. Bitte teilen Sie mir mit, welche Lösung Ihnen lieber ist.\nMit freundlichen Grüßen\nLinh Nguyen"
+      }
+    ],
+    "sprechen": {
+      "discussion": {
+        "id": "M01-S2",
+        "guide_vi": [
+          "Nêu quan điểm và lý do, sau đó mời bạn phản hồi.",
+          "Nhắc lại một ý của bạn nói trước khi phản biện.",
+          "Đề xuất ngoại lệ có người trực và thời gian rõ ràng.",
+          "Chốt điểm đồng thuận hoặc điểm còn bất đồng."
+        ],
+        "sample_turns_de": [
+          "A: Ich wäre für eine automatische Ruhezeit, weil sonst viele das Gefühl haben, erreichbar bleiben zu müssen. Wie sehen Sie das?",
+          "B: Grundsätzlich stimme ich zu. Wie soll aber eine Person in der Spätschicht eine dringende Frage klären?",
+          "A: Dafür könnten wir eine Rufbereitschaft festlegen. Nur die eingeteilte Person bekäme dringende Meldungen.",
+          "B: Damit könnte ich leben, sofern die Regel auch für Teams mit unterschiedlichen Arbeitszeiten gilt."
+        ]
+      },
+      "M01-SA1": {
+        "follow_up_de": "Unter welchen Bedingungen würden Sie dauerhaft auf das Auto verzichten?"
+      },
+      "M01-SA2": {
+        "follow_up_de": "Welche Unterstützung sollte der Arbeitgeber dabei anbieten?"
+      },
+      "M01-SB1": {
+        "follow_up_de": "Wie kann man Personen erreichen, die selten zu Treffen kommen?"
+      },
+      "M01-SB2": {
+        "follow_up_de": "Wie könnte man auch Menschen mit wenig Zeit gewinnen?"
+      }
+    }
+  }
+}

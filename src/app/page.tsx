@@ -1,5 +1,6 @@
 import { themaTopics, grammatikTopics, praepositionTopics, countNodes } from "@/data/topics";
 import TopicCard from "@/components/TopicCard";
+import Link from "next/link";
 
 export default function Home() {
   return (
@@ -16,6 +17,9 @@ export default function Home() {
           nghĩa, ghi chú và câu ví dụ kèm phát âm. Tiến độ học được lưu tự động trên trình
           duyệt của bạn.
         </p>
+        <Link href="/goethe-b2/lo-trinh" className="mt-4 inline-block rounded-xl bg-[#2563eb] px-4 py-2 font-semibold text-white">
+          Vào Goethe B2 Master
+        </Link>
       </section>
 
       <section className="mb-10">

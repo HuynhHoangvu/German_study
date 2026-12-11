@@ -3,6 +3,7 @@ import Link from "next/link";
 import { getTopic, topics, countNodes } from "@/data/topics";
 import MindMap from "@/components/MindMap";
 import VisitTracker from "@/components/VisitTracker";
+import { createElement } from "react";
 import { getTopicIcon } from "@/lib/icons";
 
 export function generateStaticParams() {
@@ -19,7 +20,6 @@ export default async function TopicPage({
   if (!topic) notFound();
 
   const nodeCount = countNodes(topic.root);
-  const Icon = getTopicIcon(topic.slug);
 
   return (
     <div className="mx-auto max-w-6xl px-4 sm:px-5 py-6 sm:py-8">
@@ -34,7 +34,7 @@ export default async function TopicPage({
             className="hidden sm:inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl text-white"
             style={{ background: topic.color }}
           >
-            <Icon size={22} strokeWidth={2.25} />
+            {createElement(getTopicIcon(topic.slug), { size: 22, strokeWidth: 2.25 })}
           </div>
           <div>
             <div className="flex items-center gap-2 flex-wrap">
@@ -61,7 +61,7 @@ export default async function TopicPage({
       </p>
 
       <div className="mt-4">
-        <MindMap topic={topic} />
+        <MindMap key={topic.slug} topic={topic} />
       </div>
     </div>
   );

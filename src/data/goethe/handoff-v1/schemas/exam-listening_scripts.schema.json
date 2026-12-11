@@ -1,0 +1,75 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "exam/listening_scripts.json",
+  "type": "object",
+  "properties": {
+    "exam_id": {
+      "type": "string"
+    },
+    "audio_status": {
+      "type": "string"
+    },
+    "audio_url": {
+      "type": "null"
+    },
+    "locale": {
+      "type": "string"
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string"
+          },
+          "title_de": {
+            "type": "string"
+          },
+          "text_de": {
+            "type": "string"
+          },
+          "part": {
+            "type": "integer"
+          },
+          "plays": {
+            "type": "integer"
+          },
+          "preview_seconds": {
+            "type": "integer"
+          },
+          "after_seconds": {
+            "type": "integer"
+          },
+          "between_plays_seconds": {
+            "type": "integer"
+          }
+        },
+        "required": [
+          "id",
+          "title_de",
+          "text_de",
+          "part",
+          "plays",
+          "preview_seconds",
+          "after_seconds",
+          "between_plays_seconds"
+        ]
+      }
+    },
+    "instructions_vi": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  },
+  "required": [
+    "exam_id",
+    "audio_status",
+    "audio_url",
+    "locale",
+    "segments",
+    "instructions_vi"
+  ]
+}

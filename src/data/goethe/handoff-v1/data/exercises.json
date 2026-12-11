@@ -1,0 +1,1236 @@
+[
+  {
+    "id": "ex:noun:gesundheit",
+    "topic_id": "gesundheit",
+    "type": "article_and_plural",
+    "ref_id": "lex:gesundheit:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Vorsorgeuntersuchung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Vorsorgeuntersuchung trong nghĩa “khám dự phòng”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Vorsorgeuntersuchungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:gesundheit",
+    "topic_id": "gesundheit",
+    "type": "preposition_and_case",
+    "ref_id": "lex:gesundheit:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ einer Krankheit erholen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "von",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm sich von einer Krankheit erholen với Dat."
+  },
+  {
+    "id": "ex:noun:kriminalitaet",
+    "topic_id": "kriminalitaet",
+    "type": "article_and_plural",
+    "ref_id": "lex:kriminalitaet:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Zeugenaussage.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Zeugenaussage trong nghĩa “lời khai nhân chứng”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Zeugenaussagen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:kriminalitaet",
+    "topic_id": "kriminalitaet",
+    "type": "preposition_and_case",
+    "ref_id": "lex:kriminalitaet:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ Betrug warnen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "vor",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm vor Betrug warnen với Dat."
+  },
+  {
+    "id": "ex:noun:verkehr",
+    "topic_id": "verkehr",
+    "type": "article_and_plural",
+    "ref_id": "lex:verkehr:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Umleitung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Umleitung trong nghĩa “đường chuyển hướng”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Umleitungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:verkehr",
+    "topic_id": "verkehr",
+    "type": "preposition_and_case",
+    "ref_id": "lex:verkehr:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ öffentliche Verkehrsmittel umsteigen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "auf",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm auf öffentliche Verkehrsmittel umsteigen với Akk."
+  },
+  {
+    "id": "ex:noun:umwelt",
+    "topic_id": "umwelt",
+    "type": "article_and_plural",
+    "ref_id": "lex:umwelt:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Kreislaufwirtschaft.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Kreislaufwirtschaft trong nghĩa “kinh tế tuần hoàn”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Kreislaufwirtschaften"
+    },
+    "feedback_vi": "Dạng số nhiều ít dùng trong ngữ cảnh này."
+  },
+  {
+    "id": "ex:prep:umwelt",
+    "topic_id": "umwelt",
+    "type": "preposition_and_case",
+    "ref_id": "lex:umwelt:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ geringeren Emissionen beitragen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "zu",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm zu geringeren Emissionen beitragen với Dat."
+  },
+  {
+    "id": "ex:noun:arbeit",
+    "topic_id": "arbeit",
+    "type": "article_and_plural",
+    "ref_id": "lex:arbeit:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Arbeitsbelastung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Arbeitsbelastung trong nghĩa “khối lượng và áp lực công việc”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Arbeitsbelastungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:arbeit",
+    "topic_id": "arbeit",
+    "type": "preposition_and_case",
+    "ref_id": "lex:arbeit:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ eine Stelle bewerben.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "um",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm sich um eine Stelle bewerben với Akk."
+  },
+  {
+    "id": "ex:noun:bildung",
+    "topic_id": "bildung",
+    "type": "article_and_plural",
+    "ref_id": "lex:bildung:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Weiterbildung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Weiterbildung trong nghĩa “bồi dưỡng chuyên môn”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Weiterbildungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:bildung",
+    "topic_id": "bildung",
+    "type": "preposition_and_case",
+    "ref_id": "lex:bildung:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ einer Fortbildung teilnehmen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "an",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm an einer Fortbildung teilnehmen với Dat."
+  },
+  {
+    "id": "ex:noun:familie",
+    "topic_id": "familie",
+    "type": "article_and_plural",
+    "ref_id": "lex:familie:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Betreuungslücke.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Betreuungslücke trong nghĩa “khoảng trống trong việc trông nom”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Betreuungslücken"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:familie",
+    "topic_id": "familie",
+    "type": "preposition_and_case",
+    "ref_id": "lex:familie:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ Angehörige kümmern.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "um",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm sich um Angehörige kümmern với Akk."
+  },
+  {
+    "id": "ex:noun:wohnen",
+    "topic_id": "wohnen",
+    "type": "article_and_plural",
+    "ref_id": "lex:wohnen:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Nebenkostenabrechnung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Nebenkostenabrechnung trong nghĩa “bảng quyết toán chi phí phụ”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Nebenkostenabrechnungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:wohnen",
+    "topic_id": "wohnen",
+    "type": "preposition_and_case",
+    "ref_id": "lex:wohnen:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ der Hausverwaltung beschweren.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "bei",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm sich bei der Hausverwaltung beschweren với Dat."
+  },
+  {
+    "id": "ex:noun:reisen",
+    "topic_id": "reisen",
+    "type": "article_and_plural",
+    "ref_id": "lex:reisen:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Reiseversicherung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Reiseversicherung trong nghĩa “bảo hiểm du lịch”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Reiseversicherungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:reisen",
+    "topic_id": "reisen",
+    "type": "preposition_and_case",
+    "ref_id": "lex:reisen:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ einer Verbindung erkundigen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "nach",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm sich nach einer Verbindung erkundigen với Dat."
+  },
+  {
+    "id": "ex:noun:technologie",
+    "topic_id": "technologie",
+    "type": "article_and_plural",
+    "ref_id": "lex:technologie:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Sicherheitslücke.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Sicherheitslücke trong nghĩa “lỗ hổng bảo mật”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Sicherheitslücken"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:technologie",
+    "topic_id": "technologie",
+    "type": "preposition_and_case",
+    "ref_id": "lex:technologie:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ persönliche Daten zugreifen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "auf",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm auf persönliche Daten zugreifen với Akk."
+  },
+  {
+    "id": "ex:noun:ernaehrung",
+    "topic_id": "ernaehrung",
+    "type": "article_and_plural",
+    "ref_id": "lex:ernaehrung:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Unverträglichkeit.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Unverträglichkeit trong nghĩa “chứng không dung nạp”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Unverträglichkeiten"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:ernaehrung",
+    "topic_id": "ernaehrung",
+    "type": "preposition_and_case",
+    "ref_id": "lex:ernaehrung:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ zugesetzten Zucker verzichten.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "auf",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm auf zugesetzten Zucker verzichten với Akk."
+  },
+  {
+    "id": "ex:noun:freizeit",
+    "topic_id": "freizeit",
+    "type": "article_and_plural",
+    "ref_id": "lex:freizeit:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Freizeitgestaltung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Freizeitgestaltung trong nghĩa “cách tổ chức thời gian rảnh”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Freizeitgestaltungen"
+    },
+    "feedback_vi": "Dạng số nhiều ít dùng trong ngữ cảnh này."
+  },
+  {
+    "id": "ex:prep:freizeit",
+    "topic_id": "freizeit",
+    "type": "preposition_and_case",
+    "ref_id": "lex:freizeit:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ einen Kurs anmelden.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "für",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm sich für einen Kurs anmelden với Akk."
+  },
+  {
+    "id": "ex:noun:kultur",
+    "topic_id": "kultur",
+    "type": "article_and_plural",
+    "ref_id": "lex:kultur:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Kulturveranstaltung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Kulturveranstaltung trong nghĩa “sự kiện văn hóa”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Kulturveranstaltungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:kultur",
+    "topic_id": "kultur",
+    "type": "preposition_and_case",
+    "ref_id": "lex:kultur:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ einem Kunstwerk auseinandersetzen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "mit",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm sich mit einem Kunstwerk auseinandersetzen với Dat."
+  },
+  {
+    "id": "ex:noun:konsum",
+    "topic_id": "konsum",
+    "type": "article_and_plural",
+    "ref_id": "lex:konsum:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Kaufentscheidung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Kaufentscheidung trong nghĩa “quyết định mua hàng”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Kaufentscheidungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:konsum",
+    "topic_id": "konsum",
+    "type": "preposition_and_case",
+    "ref_id": "lex:konsum:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ zwei Angeboten entscheiden.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "zwischen",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm sich zwischen zwei Angeboten entscheiden với Dat."
+  },
+  {
+    "id": "ex:noun:sport",
+    "topic_id": "sport",
+    "type": "article_and_plural",
+    "ref_id": "lex:sport:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Überlastung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Überlastung trong nghĩa “tình trạng quá tải”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Überlastungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:sport",
+    "topic_id": "sport",
+    "type": "preposition_and_case",
+    "ref_id": "lex:sport:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ einen Wettkampf vorbereiten.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "auf",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm sich auf einen Wettkampf vorbereiten với Akk."
+  },
+  {
+    "id": "ex:noun:sprache",
+    "topic_id": "sprache",
+    "type": "article_and_plural",
+    "ref_id": "lex:sprache:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Redewendung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Redewendung trong nghĩa “cách nói cố định”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Redewendungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:sprache",
+    "topic_id": "sprache",
+    "type": "preposition_and_case",
+    "ref_id": "lex:sprache:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ einen großen Wortschatz verfügen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "über",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm über einen großen Wortschatz verfügen với Akk."
+  },
+  {
+    "id": "ex:noun:politik",
+    "topic_id": "politik",
+    "type": "article_and_plural",
+    "ref_id": "lex:politik:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Bürgerbeteiligung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Bürgerbeteiligung trong nghĩa “sự tham gia của người dân”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Bürgerbeteiligungen"
+    },
+    "feedback_vi": "Dạng số nhiều ít dùng trong ngữ cảnh này."
+  },
+  {
+    "id": "ex:prep:politik",
+    "topic_id": "politik",
+    "type": "preposition_and_case",
+    "ref_id": "lex:politik:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ einen Vorschlag abstimmen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "über",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm über einen Vorschlag abstimmen với Akk."
+  },
+  {
+    "id": "ex:noun:krankenpflege",
+    "topic_id": "krankenpflege",
+    "type": "article_and_plural",
+    "ref_id": "lex:krankenpflege:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Übergabe.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Übergabe trong nghĩa “việc bàn giao”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Übergaben"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:krankenpflege",
+    "topic_id": "krankenpflege",
+    "type": "preposition_and_case",
+    "ref_id": "lex:krankenpflege:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ dem Pflegeteam Rücksprache halten.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "mit",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm mit dem Pflegeteam Rücksprache halten với Dat."
+  },
+  {
+    "id": "ex:noun:koerper",
+    "topic_id": "koerper",
+    "type": "article_and_plural",
+    "ref_id": "lex:koerper:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Schulterblatt.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Schulterblatt trong nghĩa “xương bả vai”.",
+    "answer": {
+      "article": "das",
+      "plural_de": "Schulterblätter"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:koerper",
+    "topic_id": "koerper",
+    "type": "preposition_and_case",
+    "ref_id": "lex:koerper:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ Verspannungen leiden.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "unter",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm unter Verspannungen leiden với Dat."
+  },
+  {
+    "id": "ex:noun:notfall",
+    "topic_id": "notfall",
+    "type": "article_and_plural",
+    "ref_id": "lex:notfall:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Einsatzstelle.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Einsatzstelle trong nghĩa “hiện trường nơi lực lượng ứng cứu làm nhiệm vụ”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Einsatzstellen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:notfall",
+    "topic_id": "notfall",
+    "type": "preposition_and_case",
+    "ref_id": "lex:notfall:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ einer Gefahrenzone fliehen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "aus",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm aus einer Gefahrenzone fliehen với Dat."
+  },
+  {
+    "id": "ex:noun:person",
+    "topic_id": "person",
+    "type": "article_and_plural",
+    "ref_id": "lex:person:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Charaktereigenschaft.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Charaktereigenschaft trong nghĩa “đặc điểm tính cách”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Charaktereigenschaften"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:person",
+    "topic_id": "person",
+    "type": "preposition_and_case",
+    "ref_id": "lex:person:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ Geduld auszeichnen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "durch",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm sich durch Geduld auszeichnen với Akk."
+  },
+  {
+    "id": "ex:noun:stadtland",
+    "topic_id": "stadtland",
+    "type": "article_and_plural",
+    "ref_id": "lex:stadtland:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Nahversorgung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Nahversorgung trong nghĩa “mạng lưới dịch vụ thiết yếu gần nơi ở”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Nahversorgungen"
+    },
+    "feedback_vi": "Dạng số nhiều ít dùng trong ngữ cảnh này."
+  },
+  {
+    "id": "ex:prep:stadtland",
+    "topic_id": "stadtland",
+    "type": "preposition_and_case",
+    "ref_id": "lex:stadtland:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ einer guten Anbindung profitieren.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "von",
+      "governed_case": "Dat"
+    },
+    "feedback_vi": "Học cả cụm von einer guten Anbindung profitieren với Dat."
+  },
+  {
+    "id": "ex:noun:ehrenamt",
+    "topic_id": "ehrenamt",
+    "type": "article_and_plural",
+    "ref_id": "lex:ehrenamt:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Aufwandsentschädigung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Aufwandsentschädigung trong nghĩa “khoản bù đắp chi phí và công sức”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Aufwandsentschädigungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:ehrenamt",
+    "topic_id": "ehrenamt",
+    "type": "preposition_and_case",
+    "ref_id": "lex:ehrenamt:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ den Verein engagieren.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "für",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm sich für den Verein engagieren với Akk."
+  },
+  {
+    "id": "ex:noun:haustiere",
+    "topic_id": "haustiere",
+    "type": "article_and_plural",
+    "ref_id": "lex:haustiere:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Tierheim.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Tierheim trong nghĩa “trạm cứu hộ động vật”.",
+    "answer": {
+      "article": "das",
+      "plural_de": "Tierheime"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:haustiere",
+    "topic_id": "haustiere",
+    "type": "preposition_and_case",
+    "ref_id": "lex:haustiere:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ ein Haustier sorgen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "für",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm für ein Haustier sorgen với Akk."
+  },
+  {
+    "id": "ex:noun:aussehen",
+    "topic_id": "aussehen",
+    "type": "article_and_plural",
+    "ref_id": "lex:aussehen:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Kleiderordnung.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Kleiderordnung trong nghĩa “quy định trang phục”.",
+    "answer": {
+      "article": "die",
+      "plural_de": "Kleiderordnungen"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:aussehen",
+    "topic_id": "aussehen",
+    "type": "preposition_and_case",
+    "ref_id": "lex:aussehen:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: sich ___ einen Dresscode halten.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "an",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm sich an einen Dresscode halten với Akk."
+  },
+  {
+    "id": "ex:noun:beziehungen",
+    "topic_id": "beziehungen",
+    "type": "article_and_plural",
+    "ref_id": "lex:beziehungen:1",
+    "prompt_de": "Ergänzen Sie den bestimmten Artikel und bilden Sie den Plural: Missverständnis.",
+    "prompt_vi": "Điền mạo từ xác định và dạng số nhiều của Missverständnis trong nghĩa “sự hiểu lầm”.",
+    "answer": {
+      "article": "das",
+      "plural_de": "Missverständnisse"
+    },
+    "feedback_vi": "Ghi nhớ danh từ cùng mạo từ và dạng số nhiều."
+  },
+  {
+    "id": "ex:prep:beziehungen",
+    "topic_id": "beziehungen",
+    "type": "preposition_and_case",
+    "ref_id": "lex:beziehungen:2",
+    "prompt_de": "Ergänzen Sie die Präposition und benennen Sie den Kasus: ___ die Bedürfnisse anderer eingehen.",
+    "prompt_vi": "Điền giới từ và xác định cách do giới từ chi phối.",
+    "answer": {
+      "preposition_de": "auf",
+      "governed_case": "Akk"
+    },
+    "feedback_vi": "Học cả cụm auf die Bedürfnisse anderer eingehen với Akk."
+  },
+  {
+    "id": "ex:g01",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g01",
+    "prompt_de": "Obwohl die Miete ___, bleiben wir. (steigen)",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "steigt"
+      ]
+    },
+    "feedback_vi": "obwohl + động từ cuối mệnh đề, trotzdem + động từ ở vị trí 2."
+  },
+  {
+    "id": "ex:g02",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g02",
+    "prompt_de": "Die Stadt baut Rampen, ___ alle das Gebäude betreten können.",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "damit"
+      ]
+    },
+    "feedback_vi": "um ... zu khi hai hành động chung chủ thể, damit cho phép chủ thể khác."
+  },
+  {
+    "id": "ex:g03",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g03",
+    "prompt_de": "Die Unterlagen müssen morgen geprüft ___.",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "werden"
+      ]
+    },
+    "feedback_vi": "Modalverb + Partizip II + werden."
+  },
+  {
+    "id": "ex:g04",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g04",
+    "prompt_de": "Das ist der Kollege, mit ___ ich arbeite.",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "dem"
+      ]
+    },
+    "feedback_vi": "Giống và số theo danh từ được bổ nghĩa. Cách theo vai trò trong mệnh đề phụ."
+  },
+  {
+    "id": "ex:g05",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g05",
+    "prompt_de": "___ Sie mir bitte die Unterlagen schicken? (können, Konjunktiv II)",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "Könnten"
+      ]
+    },
+    "feedback_vi": "Könnten Sie ...? dùng khi đề nghị lịch sự. Nếu điều kiện phi thực, có thể dùng wenn + hätte/wäre/würde."
+  },
+  {
+    "id": "ex:g06",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g06",
+    "prompt_de": "Ich würde gern wissen, ___ noch Plätze frei sind.",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "ob"
+      ]
+    },
+    "feedback_vi": "Dùng ob cho câu hỏi có/không và giữ từ để hỏi ở câu hỏi mở. Động từ chia đứng cuối."
+  },
+  {
+    "id": "ex:g07",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g07",
+    "prompt_de": "Ich habe vor, früher ___. (aufstehen)",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "aufzustehen"
+      ]
+    },
+    "feedback_vi": "Với động từ tách được, zu đứng giữa tiền tố và thân động từ."
+  },
+  {
+    "id": "ex:g08",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g08",
+    "prompt_de": "___ warten Sie? — Auf die Antwort.",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "Worauf"
+      ]
+    },
+    "feedback_vi": "Học cả giới từ và cách. Khi hỏi về vật hoặc sự việc, có thể dùng wo(r) + giới từ."
+  },
+  {
+    "id": "ex:g09",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g09",
+    "prompt_de": "Wegen ___ starken Regens wurde abgesagt. (Artikel)",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "des"
+      ]
+    },
+    "feedback_vi": "Khi dùng wegen với danh từ trong văn viết chuẩn, ưu tiên Genitiv."
+  },
+  {
+    "id": "ex:g10",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g10",
+    "prompt_de": "Der Bus fiel aus. Deshalb ___ ich später. (kommen, Präteritum)",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "kam"
+      ]
+    },
+    "feedback_vi": "deshalb đứng vị trí 1 và động từ chia đứng ngay sau, còn weil đưa động từ về cuối mệnh đề."
+  },
+  {
+    "id": "ex:g11",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g11",
+    "prompt_de": "Die gestern veröffentlicht___ Zahlen sind vorläufig. (Endung)",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "en"
+      ]
+    },
+    "feedback_vi": "Partizip II bổ nghĩa cho danh từ và chia đuôi như tính từ."
+  },
+  {
+    "id": "ex:g12",
+    "topic_id": null,
+    "type": "gap",
+    "ref_id": "g12",
+    "prompt_de": "Das Angebot ist sowohl günstig ___ leicht zugänglich.",
+    "prompt_vi": "Điền thành phần còn thiếu.",
+    "answer": {
+      "accepted_de": [
+        "als auch"
+      ]
+    },
+    "feedback_vi": "sowohl ... als auch nối cấu trúc song song. Không đặt dấu phẩy chỉ vì có cặp nối này."
+  },
+  {
+    "id": "ex:argument:gesundheit",
+    "topic_id": "gesundheit",
+    "type": "argument_90s",
+    "ref_id": "node:gesundheit:root",
+    "prompt_de": "Sollten Betriebe während der Arbeitszeit kurze Bewegungspausen anbieten?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Produktivität",
+      "Freiwilligkeit",
+      "eine konkrete Umsetzung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:kriminalitaet",
+    "topic_id": "kriminalitaet",
+    "type": "argument_90s",
+    "ref_id": "node:kriminalitaet:root",
+    "prompt_de": "Was kann ein Stadtviertel gegen Fahrraddiebstahl tun?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "sichere Abstellplätze",
+      "Beleuchtung",
+      "Grenzen der Kontrolle"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:verkehr",
+    "topic_id": "verkehr",
+    "type": "argument_90s",
+    "ref_id": "node:verkehr:root",
+    "prompt_de": "Welche Alternative zum Auto ist auf einem täglichen Arbeitsweg realistisch?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Kosten",
+      "Zuverlässigkeit",
+      "Umstiegsmöglichkeiten"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:umwelt",
+    "topic_id": "umwelt",
+    "type": "argument_90s",
+    "ref_id": "node:umwelt:root",
+    "prompt_de": "Sollte eine Stadt Mehrwegsysteme bei Veranstaltungen fördern?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Abfall",
+      "Reinigung",
+      "Rückgabe"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:arbeit",
+    "topic_id": "arbeit",
+    "type": "argument_90s",
+    "ref_id": "node:arbeit:root",
+    "prompt_de": "Wie lassen sich Aufgaben in einer stressigen Arbeitswoche fair verteilen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Prioritäten",
+      "Zuständigkeiten",
+      "Rückmeldung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:bildung",
+    "topic_id": "bildung",
+    "type": "argument_90s",
+    "ref_id": "node:bildung:root",
+    "prompt_de": "Sollten berufliche Kurse stärker auf praktische Projekte setzen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Praxistransfer",
+      "Theorie",
+      "Bewertung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:familie",
+    "topic_id": "familie",
+    "type": "argument_90s",
+    "ref_id": "node:familie:root",
+    "prompt_de": "Wie kann eine Familie Betreuungsaufgaben gerechter verteilen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Arbeitszeiten",
+      "Absprachen",
+      "Unterstützung von außen"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:wohnen",
+    "topic_id": "wohnen",
+    "type": "argument_90s",
+    "ref_id": "node:wohnen:root",
+    "prompt_de": "Wie können Nachbarn mit Lärmkonflikten umgehen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Gespräch",
+      "Ruhezeiten",
+      "Vermittlung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:reisen",
+    "topic_id": "reisen",
+    "type": "argument_90s",
+    "ref_id": "node:reisen:root",
+    "prompt_de": "Was spricht für eine Reise außerhalb der Hauptsaison?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Kosten",
+      "Angebot",
+      "Auswirkungen auf den Ort"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:technologie",
+    "topic_id": "technologie",
+    "type": "argument_90s",
+    "ref_id": "node:technologie:root",
+    "prompt_de": "Welche Daten braucht eine App wirklich?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Funktionsumfang",
+      "Einwilligung",
+      "Alternativen"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:ernaehrung",
+    "topic_id": "ernaehrung",
+    "type": "argument_90s",
+    "ref_id": "node:ernaehrung:root",
+    "prompt_de": "Wie kann eine Kantine weniger Lebensmittel verschwenden?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Portionsgröße",
+      "Planung",
+      "Weitergabe"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:freizeit",
+    "topic_id": "freizeit",
+    "type": "argument_90s",
+    "ref_id": "node:freizeit:root",
+    "prompt_de": "Wie könnten Freizeitangebote am Wochenende zugänglicher werden?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Kosten",
+      "Anfahrt",
+      "Anmeldung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:kultur",
+    "topic_id": "kultur",
+    "type": "argument_90s",
+    "ref_id": "node:kultur:root",
+    "prompt_de": "Sollten Museen für alle regelmäßig kostenlos geöffnet sein?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Teilhabe",
+      "Kapazität",
+      "Finanzierung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:konsum",
+    "topic_id": "konsum",
+    "type": "argument_90s",
+    "ref_id": "node:konsum:root",
+    "prompt_de": "Wann lohnt es sich, gebrauchte Gegenstände zu kaufen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Haltbarkeit",
+      "Preisvergleich",
+      "Reparierbarkeit"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:sport",
+    "topic_id": "sport",
+    "type": "argument_90s",
+    "ref_id": "node:sport:root",
+    "prompt_de": "Wie kann ein Verein Erwachsene für regelmäßiges Training gewinnen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Einstieg",
+      "Trainingsziele",
+      "Gruppenkultur"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:sprache",
+    "topic_id": "sprache",
+    "type": "argument_90s",
+    "ref_id": "node:sprache:root",
+    "prompt_de": "Was hilft mehr beim Sprechenlernen: Regeln wiederholen oder Gespräche führen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Ziel",
+      "Feedback",
+      "Kombination"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:politik",
+    "topic_id": "politik",
+    "type": "argument_90s",
+    "ref_id": "node:politik:root",
+    "prompt_de": "Wie kann eine Gemeinde mehr Menschen an einer Entscheidung beteiligen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Zeitpunkt",
+      "Beteiligungswege",
+      "Veröffentlichung der Ergebnisse"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:krankenpflege",
+    "topic_id": "krankenpflege",
+    "type": "argument_90s",
+    "ref_id": "node:krankenpflege:root",
+    "prompt_de": "Wie kann ein Team die Schichtübergabe übersichtlicher machen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "feste Struktur",
+      "kurze Rückfragen",
+      "Dokumentation"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:koerper",
+    "topic_id": "koerper",
+    "type": "argument_90s",
+    "ref_id": "node:koerper:root",
+    "prompt_de": "Wie lässt sich ein Schreibtisch für verschiedene Nutzer sinnvoll einrichten?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Einstellbarkeit",
+      "Gewohnheiten",
+      "Platzbedarf"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:notfall",
+    "topic_id": "notfall",
+    "type": "argument_90s",
+    "ref_id": "node:notfall:root",
+    "prompt_de": "Welche Informationen sollte ein öffentliches Gebäude für den Notfall gut sichtbar machen?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Ansprechperson",
+      "Ausgänge",
+      "verständliche Hinweise"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:person",
+    "topic_id": "person",
+    "type": "argument_90s",
+    "ref_id": "node:person:root",
+    "prompt_de": "Welche Eigenschaften helfen bei der Arbeit in einem neu gebildeten Team?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Zuhören",
+      "Eigeninitiative",
+      "Umgang mit Fehlern"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:stadtland",
+    "topic_id": "stadtland",
+    "type": "argument_90s",
+    "ref_id": "node:stadtland:root",
+    "prompt_de": "Was sollte eine kleine Gemeinde zuerst verbessern, um junge Erwachsene zu halten?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Wohnraum",
+      "Verkehr",
+      "Arbeitsmöglichkeiten"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:ehrenamt",
+    "topic_id": "ehrenamt",
+    "type": "argument_90s",
+    "ref_id": "node:ehrenamt:root",
+    "prompt_de": "Wie wird ein Ehrenamt auch für Menschen mit wenig Zeit möglich?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "kurze Einsätze",
+      "Einarbeitung",
+      "Anerkennung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:haustiere",
+    "topic_id": "haustiere",
+    "type": "argument_90s",
+    "ref_id": "node:haustiere:root",
+    "prompt_de": "Was sollte man vor der Aufnahme eines Haustiers bedenken?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Tierwohl",
+      "laufende Kosten",
+      "Betreuung im Urlaub"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:aussehen",
+    "topic_id": "aussehen",
+    "type": "argument_90s",
+    "ref_id": "node:aussehen:root",
+    "prompt_de": "Wann ist eine Kleiderordnung am Arbeitsplatz sinnvoll?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Sicherheit",
+      "Kundenkontakt",
+      "persönliche Freiheit"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  },
+  {
+    "id": "ex:argument:beziehungen",
+    "topic_id": "beziehungen",
+    "type": "argument_90s",
+    "ref_id": "node:beziehungen:root",
+    "prompt_de": "Wie kann man ein Missverständnis klären, bevor es zum Streit kommt?",
+    "prompt_vi": "Chuẩn bị 60 giây, sau đó nói 90 giây. Nêu ý kiến, cân nhắc các khía cạnh và đưa ra một đề xuất cụ thể.",
+    "answer": null,
+    "cues_de": [
+      "Nachfragen",
+      "Perspektivwechsel",
+      "konkrete Vereinbarung"
+    ],
+    "feedback_vi": "Tự kiểm: quan điểm rõ, ít nhất hai khía cạnh được phân tích, ví dụ cụ thể, kết luận hợp lý. Nhờ bạn hỏi thêm một câu."
+  }
+]

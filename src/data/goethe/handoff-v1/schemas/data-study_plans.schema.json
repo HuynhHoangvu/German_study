@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/study_plans.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "plan_days": {
+        "type": "integer"
+      },
+      "day": {
+        "type": "integer"
+      },
+      "total_minutes": {
+        "type": "integer"
+      },
+      "topic_ids": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "skill": {
+        "type": "string"
+      },
+      "exam_resource": {
+        "anyOf": [
+          {
+            "type": "null"
+          },
+          {
+            "type": "string"
+          }
+        ]
+      },
+      "activities": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "minutes": {
+              "type": "integer"
+            },
+            "task_vi": {
+              "type": "string"
+            },
+            "resource_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "minutes",
+            "task_vi",
+            "resource_ids"
+          ]
+        }
+      }
+    },
+    "required": [
+      "id",
+      "plan_days",
+      "day",
+      "total_minutes",
+      "topic_ids",
+      "skill",
+      "exam_resource",
+      "activities"
+    ]
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "id": "goethe_format",
+    "kind": "official",
+    "url": "https://www.goethe.de/ins/de/de/prf/gzb2.cfm",
+    "checked_on": "2026-12-11",
+    "use_vi": "Thời lượng và mô tả 4 kỹ năng."
+  },
+  {
+    "id": "goethe_rules",
+    "kind": "official",
+    "url": "https://www.goethe.de/pro/relaunch/prf/de/Durchfuehrungsbestimmungen_B2.pdf",
+    "version": "2025-09-01",
+    "checked_on": "2026-12-11",
+    "use_vi": "§§4–6, cách tính điểm, ngưỡng đỗ, chấm lần ba."
+  },
+  {
+    "id": "goethe_model",
+    "kind": "official",
+    "url": "https://www.goethe.de/pro/relaunch/prf/materialien/B2/b2_modellsatz_erwachsene.pdf",
+    "version": "Vs1.5_160426",
+    "checked_on": "2026-12-11",
+    "use_vi": "Format các Teil, lượt nghe, số từ mục tiêu và mức điểm trên phiếu chấm."
+  },
+  {
+    "id": "goethe_results",
+    "kind": "official",
+    "url": "https://www.goethe.de/de/m/spr/prf/pes/pab2.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Xếp loại điểm từng mô-đun."
+  },
+  {
+    "id": "goethe_practice",
+    "kind": "official",
+    "url": "https://www.goethe.de/ins/de/de/prf/gzb2/ue9.html",
+    "checked_on": "2026-12-11",
+    "use_vi": "Đường dẫn luyện và audio Modellsatz chính thức tương ứng với đề Goethe."
+  },
+  {
+    "id": "reference_site",
+    "kind": "website",
+    "url": "https://german-study-9ay7.vercel.app/nang-cap-tu",
+    "checked_on": "2026-12-11",
+    "use_vi": "Trang tải HTTP 200. HTML có tổng 566 cặp, năm nhóm và bảng A1/A2 → B2; ≈/↔, nghĩa và ví dụ."
+  },
+  {
+    "id": "local_topics",
+    "kind": "local_project",
+    "path": "D:/derek/German_study/src/data/topics",
+    "repo_head": "06abb591a7c00c991d1e7c6d294636611b5982fa",
+    "use_vi": "Trích cây chủ đề từ bản làm việc cục bộ tại thời điểm xuất. Mỗi node có định danh theo đường dẫn trong cây."
+  },
+  {
+    "id": "local_upgrade",
+    "kind": "local_project",
+    "path": "D:/derek/German_study/src/data/wortUpgrade.ts",
+    "repo_head": "06abb591a7c00c991d1e7c6d294636611b5982fa",
+    "use_vi": "Trích dữ liệu cục bộ theo nhóm và mục. Đối chiếu số dòng với trang triển khai."
+  },
+  {
+    "id": "original",
+    "kind": "new_study_material",
+    "use_vi": "Nội dung biên soạn cho lần bàn giao. Đề luyện nguyên bản, thang độ khó chưa hiệu chuẩn."
+  }
+]

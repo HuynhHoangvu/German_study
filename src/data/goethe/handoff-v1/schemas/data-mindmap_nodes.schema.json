@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "data/mindmap_nodes.json",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1
+      },
+      "topic_id": {
+        "type": "string"
+      },
+      "node_type": {
+        "type": "string"
+      },
+      "de": {
+        "type": "string"
+      },
+      "vi": {
+        "type": "string"
+      },
+      "definition_de": {
+        "type": "null"
+      },
+      "related_de": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        }
+      },
+      "note_original": {
+        "anyOf": [
+          {
+            "type": "null"
+          },
+          {
+            "type": "string"
+          }
+        ]
+      },
+      "examples": {
+        "type": "array",
+        "items": {}
+      },
+      "source_id": {
+        "type": "string"
+      }
+    },
+    "required": [
+      "id",
+      "topic_id",
+      "node_type",
+      "de",
+      "vi",
+      "definition_de",
+      "related_de",
+      "note_original",
+      "examples",
+      "source_id"
+    ]
+  }
+}

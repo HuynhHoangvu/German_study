@@ -30,9 +30,12 @@ export default function DashboardPage() {
   const [allProgress, setAllProgress] = useState<TopicProgressInfo[]>([]);
 
   useEffect(() => {
-    setStats(getOverallStats(topics, countNodes));
-    setSuggestions(getSuggestions(topics, countNodes, 3));
-    setAllProgress(getAllTopicsProgress(topics, countNodes));
+    const frame = requestAnimationFrame(() => {
+      setStats(getOverallStats(topics, countNodes));
+      setSuggestions(getSuggestions(topics, countNodes, 3));
+      setAllProgress(getAllTopicsProgress(topics, countNodes));
+    });
+    return () => cancelAnimationFrame(frame);
   }, []);
 
   return (
