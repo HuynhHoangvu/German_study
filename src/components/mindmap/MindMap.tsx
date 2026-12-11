@@ -14,10 +14,10 @@ import { BookMarked, TrendingUp, Maximize2, Minimize2 } from "lucide-react";
 import "reactflow/dist/style.css";
 import { Topic, VocabNode } from "@/types/topic";
 import {
-  buildFlow,
+  buildFlow, buildTwoSidedFlow,
   buildRadialFlow,
   FlowNodeData,
-  getDefaultCollapsed,
+
   getAllCollapsibleIds,
 } from "@/lib/layout";
 import VocabNodeComponent from "@/components/mindmap/VocabNode";
@@ -62,7 +62,13 @@ export default function MindMap({ topic }: { topic: Topic }) {
   const allCollapsibleIds = useMemo(() => getAllCollapsibleIds(topic.root), [topic]);
 
   const [selectedId, setSelectedId] = useState<string | null>(null);
-  const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => getDefaultCollapsed(topic.root));
+  const [collapsedIds, setCollapsedIds] = useState<Set<string>>(() => {
+    const collapsed = new Set(getAllCollapsibleIds(topic.root));
+    collapsed.delete(topic.root.id);
+    const first = topic.root.children?.[0];
+    if (first) collapsed.delete(first.id);
+    return collapsed;
+  });
   const restored = useRef(false);
   const openKey = "german-study:mindmap-open:v1";
 
@@ -130,8 +136,8 @@ export default function MindMap({ topic }: { topic: Topic }) {
     () =>
       topic.layout === "radial"
         ? buildRadialFlow(topic.root, topic.color, collapsedIds)
-        : buildFlow(topic.root, topic.color, collapsedIds),
-    [topic, collapsedIds]
+        : isMobile ? buildFlow(topic.root, topic.color, collapsedIds) : buildTwoSidedFlow(topic.root, topic.color, collapsedIds),
+    [topic, collapsedIds, isMobile]
   );
 
   const nodes: Node<FlowNodeData>[] = useMemo(

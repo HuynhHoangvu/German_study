@@ -25,7 +25,7 @@ Rủi ro mất nội dung: không xoá dữ liệu nào trong các phase đã l�
 | 0 | Audit, checkpoint, baseline build/test | Completed |
 | 1 | Hợp nhất dữ liệu và tiến độ | In progress: một nơi lưu mức nhớ (`reviews`), alias 45 id trùng; chưa gộp dữ liệu nguồn thành một file, chưa có schema v2 |
 | 2 | AppShell và Design System | In progress: sidebar chỉ mở nhóm đang dùng (mũi tên để tự mở), hiện chủ đề đang học và số thẻ đến hạn; chưa tách component dùng chung |
-| 3 | Trải nghiệm từ vựng | In progress: Kho từ, Danh sách, Học riêng nhóm, nhớ trạng thái mở nhánh mindmap; chưa có mindmap hai phía |
+| 3 | Trải nghiệm từ vựng | In progress: Kho từ, Danh sách, Học riêng nhóm, nhớ trạng thái mở nhánh mindmap; mindmap hai phía trên máy tính đã có (điện thoại dùng Danh sách) |
 | 4 | Lộ trình, trang Hôm nay | In progress: có thẻ "Tiếp tục đang học dở" |
 | 5 | Ngữ pháp, luyện thi, sổ lỗi | In progress: bài tập ngữ pháp nhớ vị trí và kết quả, hiện làm/đúng từng chuyên đề; Flashcard chấm Quên/Khó vào sổ lỗi (chấm Nhớ/Dễ tự đánh dấu đã sửa); Hören bảng số câu, Schreiben tự lưu, Sprechen đồng hồ có sẵn; chưa có trang lý thuyết ngữ pháp riêng từng module |
 | 6 | Dashboard tiến độ | In progress: `/dashboard` có tổng quan, chủ đề, kỹ năng, 7 ngày; chưa có lịch sử chi tiết |
