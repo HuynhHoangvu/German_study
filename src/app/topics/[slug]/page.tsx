@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { getTopic, topics, countNodes } from "@/data/topics";
-import MindMap from "@/components/mindmap/MindMap";
+import TopicStudy from "@/components/mindmap/TopicStudy";
 import VisitTracker from "@/components/topics/VisitTracker";
 import { createElement } from "react";
 import { getTopicIcon } from "@/lib/icons";
@@ -61,7 +61,7 @@ export default async function TopicPage({
       </p>
 
       <div className="mt-4">
-        <MindMap key={topic.slug} topic={topic} />
+        <TopicStudy topic={topic} />
       </div>
     </div>
   );
