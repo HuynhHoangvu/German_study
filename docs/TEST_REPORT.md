@@ -21,5 +21,7 @@ M01 có khoảng 17 phút 52 giây lời đọc tổng hợp khi tính đủ lư
 - tsc, eslint, `next build` sạch; smoke test `tests/goethe-b2-smoke.mjs` PASS.
 - Quét 13 trang chính ở 9 độ rộng (320, 375, 390, 430, 768, 1024, 1280, 1440, 1920): không tràn ngang, không lỗi console (sau khi sửa `/chu-de`).
 - Kiểm bằng trình duyệt: nhớ vị trí Flashcard/chủ đề, tìm kiếm tiếng Việt không dấu ở `/tu-vung`, lọc mức nhớ, Học riêng nhóm.
-- Dung lượng Flashcard: dữ liệu thẻ `/tu-vung/du-lieu` đo được 683.744 byte chưa nén trên máy local (trước đây trang nhúng ~840 KB). Chưa đo bản nén trên Vercel.
+- Dung lượng Flashcard: `/tu-vung/du-lieu` là 683.307 byte thô, 137.776 byte qua mạng trên Vercel (đo bằng curl, có nén); trang `/flashcard` ~5 KB (trước đây trang nhúng ~840 KB).
 - Chưa kiểm: âm thanh dự phòng Google trên máy người dùng; migration bằng dữ liệu cũ thật (chỉ chạy được trên dữ liệu giả lập, chưa viết test tự động).
+
+- `tests/restructure-check.mjs` PASS: chuyển trạng thái cũ sang lịch ôn, Quên vào sổ lỗi, nhớ vị trí bài tập sau tải lại, nhớ nhánh mindmap đã mở rộng. Test migration chỉ xác nhận có tạo lịch ôn cho chủ đề, chưa so từng id.

@@ -25,11 +25,11 @@ Rủi ro mất nội dung: không xoá dữ liệu nào trong các phase đã l�
 | 0 | Audit, checkpoint, baseline build/test | Completed |
 | 1 | Hợp nhất dữ liệu và tiến độ | In progress: một nơi lưu mức nhớ (`reviews`), alias 45 id trùng; chưa gộp dữ liệu nguồn thành một file, chưa có schema v2 |
 | 2 | AppShell và Design System | In progress: sidebar chỉ mở nhóm đang dùng (mũi tên để tự mở), hiện chủ đề đang học và số thẻ đến hạn; chưa tách component dùng chung |
-| 3 | Trải nghiệm từ vựng | In progress: có Kho từ vựng, Danh sách, Học riêng nhóm; chưa có mindmap hai phía, chưa lưu trạng thái mở/đóng nhánh mindmap |
+| 3 | Trải nghiệm từ vựng | In progress: Kho từ, Danh sách, Học riêng nhóm, nhớ trạng thái mở nhánh mindmap; chưa có mindmap hai phía |
 | 4 | Lộ trình, trang Hôm nay | In progress: có thẻ "Tiếp tục đang học dở" |
-| 5 | Ngữ pháp, luyện thi, sổ lỗi | In progress: Hören có bảng số câu, Schreiben tự lưu và đếm từ, Sprechen có đồng hồ và ghi âm (đã có từ trước); chưa gom sổ lỗi từ mọi nguồn, chưa có tiến độ từng chuyên đề ngữ pháp |
+| 5 | Ngữ pháp, luyện thi, sổ lỗi | In progress: bài tập ngữ pháp nhớ vị trí và kết quả, hiện làm/đúng từng chuyên đề; Flashcard chấm Quên/Khó vào sổ lỗi (chấm Nhớ/Dễ tự đánh dấu đã sửa); Hören bảng số câu, Schreiben tự lưu, Sprechen đồng hồ có sẵn; chưa có trang lý thuyết ngữ pháp riêng từng module |
 | 6 | Dashboard tiến độ | In progress: `/dashboard` có tổng quan, chủ đề, kỹ năng, 7 ngày; chưa có lịch sử chi tiết |
-| 7 | Tối ưu và QA | In progress: đã quét 9 độ rộng; chưa test tự động migration, chưa đo hiệu suất trên Vercel |
+| 7 | Tối ưu và QA | In progress: quét 9 độ rộng, `tests/restructure-check.mjs` (migration, sổ lỗi, vị trí bài tập, mindmap); JSON thẻ ~138 KB qua mạng trên Vercel |
 
 ### Đã làm trong đợt này (3a, 1 một phần, 4 một phần)
 - `src/lib/resume.ts`: lưu vị trí đang học (chủ đề, nhóm, từ gần nhất; bộ Flashcard và số thẻ).
