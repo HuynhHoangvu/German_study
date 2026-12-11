@@ -20,7 +20,7 @@ type Entry = Bank["grammar"][number];
 const categories: Record<Entry["kind"], string> = {
   noun: "Danh từ", nounPhrase: "Cụm danh từ", verb: "Động từ", verbPhrase: "Cụm động từ",
   verbPreposition: "Động từ + giới từ", nounVerb: "Nomen-Verb-Verbindung",
-  adjective: "Tính từ", adverb: "Trạng từ", inherited: "Từ/cụm từ từ mindmap",
+  adjective: "Tính từ", adverb: "Trạng từ", structure: "Cấu trúc và câu mẫu", inherited: "Từ/cụm từ từ mindmap",
 };
 
 const sections = [

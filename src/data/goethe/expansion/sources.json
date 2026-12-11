@@ -124,5 +124,12 @@
     "url": "https://www.goethe.de/pro/relaunch/prf/de/Goethe-Zertifikat_B1_Wortliste.pdf",
     "checked_on": "2026-12-11",
     "use_vi": "Danh sách từ vựng Goethe-Zertifikat B1. Đối chiếu với bản PDF lưu trong dự án."
+  },
+  {
+    "id": "deutschvn-b2-grammatik",
+    "kind": "third_party_learning_site",
+    "url": "https://deutsch.vn/b2niveau",
+    "checked_on": "2026-12-11",
+    "use_vi": "Bảng cấu trúc và câu mẫu trong 22 bài Grammatik B2 của deutsch.vn, trích để ôn tập cá nhân. Chưa được đối chiếu với nguồn chính thức, nên gắn nhãn chưa kiểm chứng. Trang Vokabular của site này chưa có danh sách từ."
   }
 ]

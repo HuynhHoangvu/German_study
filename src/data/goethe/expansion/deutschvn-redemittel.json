@@ -1,0 +1,218 @@
+[
+ {
+  "id": "exp:deutschvn-redemittel:001",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Meiner Meinung nach …",
+  "meaning_vi": "Theo ý kiến của tôi",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:002",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Ich bin der Meinung, dass …",
+  "meaning_vi": "Tôi cho rằng…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:003",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Aus meiner Sicht …",
+  "meaning_vi": "Từ góc nhìn của tôi",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:004",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Ich vertrete die Auffassung, dass …",
+  "meaning_vi": "Tôi giữ quan điểm rằng… (trang trọng)",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:005",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Es lässt sich nicht leugnen, dass …",
+  "meaning_vi": "Không thể phủ nhận rằng…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:006",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Deshalb / Daher …",
+  "meaning_vi": "Vì vậy",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:007",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Aus diesem Grund …",
+  "meaning_vi": "Vì lý do này",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:008",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Das liegt daran, dass …",
+  "meaning_vi": "Điều này là do…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:009",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Folglich / Infolgedessen …",
+  "meaning_vi": "Do đó / Kết quả là…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:010",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Im Gegensatz dazu …",
+  "meaning_vi": "Trái ngược với điều đó…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:011",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Dennoch / Trotzdem …",
+  "meaning_vi": "Tuy nhiên…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:012",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Auf der einen Seite … auf der anderen Seite …",
+  "meaning_vi": "Một mặt … mặt khác",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:013",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Im Vergleich zu …",
+  "meaning_vi": "So với…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:014",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Im Gegensatz zu …",
+  "meaning_vi": "Trái với…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:015",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Zum Beispiel / Beispielsweise …",
+  "meaning_vi": "Ví dụ như…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:016",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Ein gutes Beispiel dafür ist …",
+  "meaning_vi": "Một ví dụ điển hình cho điều đó là…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:017",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Besonders wichtig ist …",
+  "meaning_vi": "Điều đặc biệt quan trọng là…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:018",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Man sollte nicht vergessen, dass …",
+  "meaning_vi": "Không nên quên rằng…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:019",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Es ist zu betonen, dass …",
+  "meaning_vi": "Cần nhấn mạnh rằng…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:020",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Entscheidend ist, dass …",
+  "meaning_vi": "Điều mang tính quyết định là…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:021",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Abschließend lässt sich sagen, dass …",
+  "meaning_vi": "Kết luận lại có thể nói rằng…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:022",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Zusammenfassend kann man feststellen, dass …",
+  "meaning_vi": "Tổng kết lại có thể khẳng định rằng…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:023",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Insgesamt betrachtet …",
+  "meaning_vi": "Nhìn chung…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:024",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Letztendlich …",
+  "meaning_vi": "Cuối cùng thì…",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:025",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Ich denke, der Umwelt ist wichtig.",
+  "meaning_vi": "Umwelt là giống cái (die Umwelt); có dass thì động từ đứng cuối",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:026",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Deswegen ich bin dafür.",
+  "meaning_vi": "Đảo ngữ sau trạng từ liên kết",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ },
+ {
+  "id": "exp:deutschvn-redemittel:027",
+  "function_vi": "Lập luận (deutsch.vn)",
+  "form_de": "Ich bin Meinung, das ist nicht gut.",
+  "meaning_vi": "Sai cấu trúc danh từ",
+  "source_id": "deutschvn-b2-grammatik",
+  "verification_status": "unverified"
+ }
+]

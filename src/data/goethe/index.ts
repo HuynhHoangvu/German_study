@@ -34,6 +34,7 @@ export const categories = {
   nounVerb: "Nomen-Verb-Verbindung",
   adjective: "Tính từ",
   adverb: "Trạng từ",
+  structure: "Cấu trúc và câu mẫu",
   inherited: "Từ/cụm từ từ mindmap",
 };
 
@@ -109,7 +110,7 @@ const redemittel = unique([
 
 const expansionKinds: Record<string, Entry["kind"]> = {
   noun: "noun", noun_phrase: "nounPhrase", verb: "verb", verb_phrase: "verbPhrase", verb_preposition: "verbPreposition",
-  noun_verb_connection: "nounVerb", adjective: "adjective", adverb: "adverb",
+  noun_verb_connection: "nounVerb", adjective: "adjective", adverb: "adverb", structure: "structure",
 };
 
 function expansionFor(topicId: string): Entry[] {
