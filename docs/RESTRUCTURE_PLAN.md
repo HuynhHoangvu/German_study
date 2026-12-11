@@ -23,9 +23,9 @@ Rủi ro mất nội dung: không xoá dữ liệu nào trong các phase đã l�
 | Phase | Nội dung | Trạng thái |
 |---|---|---|
 | 0 | Audit, checkpoint, baseline build/test | Completed |
-| 1 | Hợp nhất dữ liệu và tiến độ | In progress: mới nối trạng thái, chưa hợp nhất ID |
-| 2 | AppShell và Design System | In progress: menu, bottom nav, token màu đã có; chưa có sidebar thu gọn, chưa tách component dùng chung |
-| 3 | Trải nghiệm từ vựng | In progress (3a xong, 3b chưa) |
+| 1 | Hợp nhất dữ liệu và tiến độ | In progress: một nơi lưu mức nhớ (`reviews`), alias 45 id trùng; chưa gộp dữ liệu nguồn thành một file, chưa có schema v2 |
+| 2 | AppShell và Design System | In progress: sidebar chỉ mở nhóm đang dùng (mũi tên để tự mở), hiện chủ đề đang học và số thẻ đến hạn; chưa tách component dùng chung |
+| 3 | Trải nghiệm từ vựng | In progress: có Kho từ vựng `/tu-vung` (tìm, lọc, phân trang); chưa có Focus Mode, mindmap hai phía |
 | 4 | Lộ trình, trang Hôm nay | In progress: có thẻ "Tiếp tục đang học dở" |
 | 5 | Ngữ pháp, luyện thi, sổ lỗi | Not started |
 | 6 | Dashboard tiến độ | Not started |
@@ -48,9 +48,17 @@ Rủi ro mất nội dung: không xoá dữ liệu nào trong các phase đã l�
 6. Hören: bảng số câu; Schreiben: tự lưu bản nháp, đếm từ; Sprechen: đồng hồ, dàn ý.
 7. Kiểm thử mọi kích thước (320 đến 1920 px), hydration, hiệu suất trước/sau.
 
+### Đã làm thêm (đợt 2)
+- Một nguồn mức nhớ duy nhất: `goetheProgress.reviews`. Mức hiển thị suy ra: chưa có review = Chưa học, interval < 3 ngày = Đang nhớ, từ 3 ngày trở lên = Đã thuộc. Nút Chưa thuộc / Đang nhớ / Đã thuộc ở mindmap ghi thẳng vào lịch ôn. Khoá cũ `german-study:vocab-status:v1` được chuyển sang một lần (cờ `german-study:vocab-migrated:v1`), không xoá.
+- ID từ của mindmap trùng ID thẻ trong kho (`slug:nodeId`), nên Flashcard và mindmap chung một trạng thái.
+- Số liệu kho (đo từ dữ liệu thật): 5.222 mục, 5.177 từ sau khi gộp 45 id trùng hẳn (cùng từ, cùng nghĩa, trong 27 nhóm). 54 nhóm đồng âm khác nghĩa (ví dụ der See / die See) giữ tách riêng. 1.522 mục chưa kiểm chứng, 5.171 mục chưa có ví dụ.
+- `scripts/build-vocab-aliases.mjs <bank.json>` sinh `src/data/vocabAliases.json`; chạy lại khi thêm từ. Ghi một mức nhớ thì ghi cho mọi id trong nhóm alias.
+- Route `/tu-vung` và `/tu-vung/du-lieu` (JSON tĩnh nạp khi mở trang, không nằm trong gói JS).
+- Kiểm bằng trình duyệt ở 390 và 1280 px: tìm tiếng Việt không dấu, lọc mức nhớ, sidebar; không tràn ngang, không lỗi console.
+
 ## 3. Mâu thuẫn cần anh quyết
 
-- Prompt muốn sidebar chỉ mở nhóm đang dùng; trước đó anh đã phàn nàn "giấu ẩn" nên menu hiện mở sẵn mọi mục con. Em giữ mở sẵn cho đến khi anh nói đổi.
+- Sidebar: anh đã chọn chỉ mở nhóm đang dùng (xong).
 - Prompt muốn bỏ hàng chip mục con trên mobile; hiện đó là lối vào duy nhất tới Nâng cấp A2 → B2, Flashcard từ mobile. Em giữ cho đến khi có điều hướng thay thế trong từng trang.
 
 ## 4. Tiêu chí nghiệm thu mỗi phase

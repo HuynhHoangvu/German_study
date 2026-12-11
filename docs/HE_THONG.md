@@ -17,6 +17,7 @@ Công nghệ: Next.js 16 (App Router), React 19, Tailwind 4, lucide-react. Tri�
 | `/chu-de` | Lưới chủ đề (các mindmap) | Trang chủ cũ |
 | `/topics/[slug]` | Một chủ đề: 3 chế độ Mindmap, Danh sách, Flashcard; trạng thái thuộc từ | Mới làm, mobile mặc định Danh sách |
 | `/nang-cap-tu` | Bảng nâng cấp từ A2 sang B2, lọc theo `?chu-de=` | |
+| `/tu-vung` | Kho từ vựng: tìm tiếng Đức/Việt, lọc chủ đề, loại từ, mức nhớ, phân trang 50 từ | Nạp từ `/tu-vung/du-lieu` |
 | `/flashcard` | Thẻ lật, chọn bộ theo chủ đề hoặc "thẻ đến hạn", lịch ôn Quên/Khó/Nhớ/Dễ | `/goethe-b2` tự chuyển về đây |
 | `/goethe-b2/bai-tap` | Bài tập ngữ pháp, từng câu một, có danh sách câu | |
 | `/goethe-b2/de-thi` | Danh sách 12 đề | |
@@ -53,7 +54,8 @@ File `src/data/journey.ts` (dữ liệu thuần) và `src/lib/journey.ts` (hook)
 | `german-study:journey:v1` | Bước đã xong, Unit đang học |
 | `deutsch-mindmap:goethe-b2:v1` | Lịch ôn thẻ, sổ lỗi, bài làm của phần Goethe |
 | `german-mindmap-progress` | Nút mindmap đã xem, lần ghé chủ đề |
-| `german-study:vocab-status:v1` | Chưa thuộc / Đang nhớ / Đã thuộc theo từng nút mindmap (mới) |
+| `german-study:vocab-status:v1` | Cũ, chỉ còn để chuyển sang `reviews` một lần |
+| `german-study:resume:v1`, `german-study:flashcard-last:v1` | Vị trí đang học (chủ đề, nhóm, từ, bộ thẻ, số thẻ) |
 | `wort-upgrade-highlights` | Đánh dấu bảng A2 → B2 |
 | `german-study:tour:v1` | Đã xem hướng dẫn mở đầu |
 

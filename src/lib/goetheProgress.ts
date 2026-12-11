@@ -1,6 +1,9 @@
 "use client";
 
 import { useSyncExternalStore } from "react";
+import aliasData from "@/data/vocabAliases.json";
+
+const aliases = aliasData as Record<string, string[]>;
 
 export type Skill = "lesen" | "hoeren" | "schreiben" | "sprechen";
 export type Rating = "Again" | "Hard" | "Good" | "Easy";
@@ -119,11 +122,47 @@ export function rateCard(id: string, rating: Rating) {
       due: day(interval), interval, count: (previous?.count ?? 0) + 1,
       ease: Math.max(1.3, Math.min(3, ease + { Again: -0.2, Hard: -0.15, Good: 0, Easy: 0.15 }[rating])),
     };
+    const written = { ...progress.reviews };
+    for (const same of aliases[id] ?? [id]) written[same] = review;
     return {
-      ...progress, reviews: { ...progress.reviews, [id]: review },
+      ...progress, reviews: written,
       activity: previous?.due && previous.due > day() ? progress.activity : addActivity(progress, 2),
     };
   });
+}
+
+export type WordState = "new" | "learning" | "known";
+
+export function wordState(review?: Review): WordState {
+  return !review ? "new" : review.interval >= 3 ? "known" : "learning";
+}
+
+export function setWordState(id: string, state: WordState) {
+  if (state === "new") {
+    update((progress) => {
+      const reviews = { ...progress.reviews };
+      for (const same of aliases[id] ?? [id]) delete reviews[same];
+      return { ...progress, reviews };
+    });
+  } else {
+    rateCard(id, state === "known" ? "Easy" : "Hard");
+  }
+}
+
+export function migrateOldWordStatus() {
+  const flag = "german-study:vocab-migrated:v1";
+  try {
+    if (window.localStorage.getItem(flag)) return;
+    const old = JSON.parse(window.localStorage.getItem("german-study:vocab-status:v1") ?? "{}") as Record<string, Record<string, string>>;
+    const reviews = snapshot().reviews;
+    for (const [slug, words] of Object.entries(old)) {
+      for (const [node, state] of Object.entries(words)) {
+        const id = slug + ":" + node;
+        if (!reviews[id] && (state === "known" || state === "learning")) setWordState(id, state);
+      }
+    }
+    window.localStorage.setItem(flag, "1");
+  } catch {}
 }
 
 export function saveResults(results: Omit<Result, "date">[], mistakes: Omit<LearningError, "count" | "due" | "fixed">[]) {

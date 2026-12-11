@@ -4,16 +4,14 @@ import Link from "next/link";
 import { ArrowRight, Check, Layers } from "lucide-react";
 import { openTourEvent } from "@/components/layout/Tour";
 import { completeStep, useJourney } from "@/lib/journey";
-import { day, useGoetheProgress } from "@/lib/goetheProgress";
+import { day, useGoetheProgress, wordState } from "@/lib/goetheProgress";
 import { useResume } from "@/lib/resume";
-import { useVocabStates } from "@/lib/vocabStatus";
 
 export default function Home() {
   const { unit, index, step } = useJourney();
   const { reviews, errors } = useGoetheProgress();
   const resume = useResume();
-  const vocabStates = useVocabStates(resume.vocab?.slug ?? "");
-  const knownWords = Object.values(vocabStates).filter((state) => state === "known").length;
+  const knownWords = Object.entries(reviews).filter(([id, review]) => resume.vocab && id.startsWith(resume.vocab.slug + ":") && wordState(review) === "known").length;
   const today = day();
   const dueCards = Object.values(reviews).filter((review) => review.due <= today).length;
   const dueErrors = Object.values(errors).filter((error) => error.due <= today && !error.fixed).length;

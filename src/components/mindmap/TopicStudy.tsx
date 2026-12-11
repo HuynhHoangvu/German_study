@@ -1,12 +1,12 @@
 "use client";
 
-import { useMemo, useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { ChevronDown, ChevronRight, Eye, EyeOff, Volume2, X } from "lucide-react";
 import type { Topic, VocabNode } from "@/types/topic";
 import MindMap from "@/components/mindmap/MindMap";
 import NodeDetailPanel from "@/components/mindmap/NodeDetailPanel";
 import { Cards, type CardEntry } from "@/components/goethe/GoetheBank";
-import { setVocabState, useVocabStates, type VocabState } from "@/lib/vocabStatus";
+import { migrateOldWordStatus, setWordState, useGoetheProgress, wordState, type WordState as VocabState } from "@/lib/goetheProgress";
 import { markNodeStudied } from "@/lib/progress";
 import { speakGerman } from "@/lib/speech";
 import { setResume, useResume } from "@/lib/resume";
@@ -36,7 +36,10 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
   const mobile = useIsMobile();
   const [picked, setPicked] = useState<Mode | null>(null);
   const mode = picked ?? (mobile ? "list" : "mindmap");
-  const status = useVocabStates(topic.slug);
+  const { reviews } = useGoetheProgress();
+  const wid = (node: VocabNode) => topic.slug + ":" + node.id;
+  const status = useMemo(() => Object.fromEntries(Object.entries(reviews).filter(([id]) => id.startsWith(topic.slug + ":")).map(([id, review]) => [id.slice(topic.slug.length + 1), wordState(review)])) as Record<string, VocabState>, [reviews, topic.slug]);
+  useEffect(() => { migrateOldWordStatus(); }, []);
   const [filter, setFilter] = useState<Filter>("all");
   const [hideMeaning, setHideMeaning] = useState(false);
   const resume = useResume().vocab;
@@ -52,7 +55,7 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
   const all = useMemo(() => leaves(topic.root).filter((node) => node.id !== topic.root.id), [topic]);
   const known = all.filter((node) => status[node.id] === "known").length;
   const entries: CardEntry[] = useMemo(() => all.map((node) => ({
-    id: "mm:" + topic.slug + ":" + node.id,
+    id: topic.slug + ":" + node.id,
     de: node.label,
     vi: node.meaning ?? node.definition ?? "",
     examples: node.examples,
@@ -67,7 +70,7 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
     const nextKnown = all.filter((item) => status[item.id] === "known").length;
     setResume({ vocab: { slug: topic.slug, title: topic.title, group: group.id, groupLabel: group.label, node: node.id, label: node.label, known: nextKnown, total: all.length } });
     markNodeStudied(topic.slug, node.id);
-    if (!status[node.id]) setVocabState(topic.slug, node.id, "learning");
+    if (!status[node.id]) setWordState(wid(node), "learning");
     speakGerman(node.label);
   }
 
@@ -147,7 +150,7 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
           <div className="mt-3 grid grid-cols-3 gap-2" aria-label="Trạng thái học">
             {states.map(([id, label]) => (
               <button key={id} type="button" aria-pressed={(status[selected.id] ?? "new") === id}
-                onClick={() => setVocabState(topic.slug, selected.id, id)}
+                onClick={() => setWordState(wid(selected), id)}
                 className="min-h-11 rounded-xl border border-[var(--border)] text-sm font-semibold">{label}</button>
             ))}
           </div>

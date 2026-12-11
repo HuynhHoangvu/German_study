@@ -5,7 +5,6 @@ import { useState } from "react";
 import { day, rateCard, useGoetheProgress, type Rating } from "@/lib/goetheProgress";
 import type { bank } from "@/data/goethe";
 import { isSpeechSupported, speakGerman } from "@/lib/speech";
-import { setVocabState } from "@/lib/vocabStatus";
 
 type Bank = typeof bank;
 type Props = {
@@ -110,8 +109,6 @@ export function Cards({ entries, startAt = 0, onPosition }: { entries: CardEntry
         {([["Again", "Quên"], ["Hard", "Khó"], ["Good", "Nhớ"], ["Easy", "Dễ"]] as [Rating, string][]).map(([rating, label]) =>
           <button key={rating} type="button" className={button} onClick={() => {
             rateCard(entry.id, rating);
-            const mm = entry.id.match(/^mm:([^:]+):(.+)$/);
-            if (mm) setVocabState(mm[1], mm[2], rating === "Good" || rating === "Easy" ? "known" : "learning");
             go(index + 1);
           }}>{label}</button>
         )}
