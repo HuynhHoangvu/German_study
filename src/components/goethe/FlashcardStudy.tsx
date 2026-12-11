@@ -1,27 +1,66 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useSyncExternalStore } from "react";
 import { Cards, type CardEntry } from "@/components/goethe/GoetheBank";
 import { day, useGoetheProgress } from "@/lib/goetheProgress";
 
 type Deck = { id: string; vi: string; de: string; entries: CardEntry[] };
 
+const LAST = "german-study:flashcard-last:v1";
+const noop = () => () => {};
+const readLast = () => window.localStorage.getItem(LAST);
+
 export default function FlashcardStudy({ decks, initial }: { decks: Deck[]; initial?: string }) {
   const { reviews } = useGoetheProgress();
-  const due = decks.flatMap((deck) => deck.entries).filter((entry) => reviews[entry.id]?.due <= day());
-  const [choice, setChoice] = useState(decks.some((deck) => deck.id === initial) ? initial! : "due");
+  const last = useSyncExternalStore(noop, readLast, () => null);
+  const [picked, setPicked] = useState<string | null | undefined>(
+    decks.some((deck) => deck.id === initial) ? initial : undefined,
+  );
+  const choice = picked === undefined ? last : picked;
+  const today = day();
+  const due = decks.flatMap((deck) => deck.entries).filter((entry) => reviews[entry.id]?.due <= today);
   const deck = decks.find((item) => item.id === choice);
-  const entries = deck ? deck.entries : due;
+  const entries = deck ? deck.entries : choice === "due" ? due : null;
 
-  return <div className="space-y-4">
-    <label className="block font-semibold">Bộ thẻ
-      <select className="mt-2 block w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] p-3" value={choice} onChange={(event) => setChoice(event.target.value)}>
-        <option value="due">Thẻ đến hạn ôn hôm nay ({due.length})</option>
-        {decks.map((item) => <option key={item.id} value={item.id}>{item.vi} · {item.de} ({item.entries.length})</option>)}
-      </select>
-    </label>
-    {entries.length === 0 && choice === "due"
-      ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Chưa có thẻ đến hạn. Chọn một chủ đề ở trên để học thẻ mới.</p>
-      : <Cards key={choice + ":" + entries.length} entries={entries} />}
+  function pick(id: string | null) {
+    setPicked(id);
+    if (id) window.localStorage.setItem(LAST, id);
+    else window.localStorage.removeItem(LAST);
+  }
+
+  if (entries) {
+    const start = Math.max(0, entries.findIndex((entry) => !reviews[entry.id]));
+    const done = entries.filter((entry) => reviews[entry.id]).length;
+    return <div className="space-y-4">
+      <div className="flex flex-wrap items-center gap-3">
+        <button type="button" onClick={() => pick(null)} className="min-h-11 rounded-xl border border-[var(--border)] px-4 font-semibold">← Tất cả bộ thẻ</button>
+        <p className="font-semibold">{deck ? deck.vi : "Thẻ đến hạn hôm nay"} <span className="font-normal opacity-70">· đã ôn {done}/{entries.length}</span></p>
+      </div>
+      {entries.length === 0
+        ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Chưa có thẻ đến hạn. Chọn một bộ thẻ khác để học thẻ mới.</p>
+        : <Cards key={choice} entries={entries} startAt={start} />}
+    </div>;
+  }
+
+  return <div className="space-y-3">
+    <button type="button" onClick={() => pick("due")} className="flex min-h-14 w-full items-center justify-between rounded-2xl bg-[var(--brand)] px-4 py-3 text-left font-semibold text-white">
+      <span>Thẻ đến hạn ôn hôm nay</span><span>{due.length} thẻ</span>
+    </button>
+    <ul className="grid gap-2 sm:grid-cols-2">
+      {decks.map((item) => {
+        const done = item.entries.filter((entry) => reviews[entry.id]).length;
+        const pct = item.entries.length ? Math.round((done / item.entries.length) * 100) : 0;
+        return <li key={item.id}>
+          <button type="button" onClick={() => pick(item.id)} className="w-full rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-3 text-left hover:bg-[var(--brand-soft)]">
+            <span className="flex items-center justify-between gap-2">
+              <span className="font-semibold">{item.vi}</span>
+              {last === item.id && <span className="rounded-full bg-[var(--accent-soft)] px-2 py-0.5 text-xs font-bold">Học gần nhất</span>}
+            </span>
+            <span className="block text-sm opacity-70">{item.de} · đã ôn {done}/{item.entries.length}</span>
+            <span className="mt-2 block h-1.5 overflow-hidden rounded-full bg-[var(--brand-soft)]"><span className="block h-full bg-[var(--ok)]" style={{ width: pct + "%" }} /></span>
+          </button>
+        </li>;
+      })}
+    </ul>
   </div>;
 }

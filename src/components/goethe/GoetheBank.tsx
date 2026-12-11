@@ -63,8 +63,8 @@ function LexicalList({ entries }: { entries: Entry[] }) {
 
 export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples">;
 
-export function Cards({ entries }: { entries: CardEntry[] }) {
-  const [index, setIndex] = useState(0);
+export function Cards({ entries, startAt = 0 }: { entries: CardEntry[]; startAt?: number }) {
+  const [index, setIndex] = useState(startAt);
   const [flipped, setFlipped] = useState(false);
   const [reverse, setReverse] = useState(false);
   const [audioError, setAudioError] = useState(false);
