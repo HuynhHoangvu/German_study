@@ -25,9 +25,9 @@ export default function TopicCard({ topic, totalNodes }: { topic: Topic; totalNo
       >
         {createElement(getTopicIcon(topic.slug), { size: 20, strokeWidth: 2.25 })}
       </div>
-      <div className="flex items-center gap-2">
-        <h3 className="font-semibold text-base">{topic.title}</h3>
-        <span className="text-[10px] font-semibold px-1.5 py-0.5 rounded-full bg-[var(--brand-soft)] text-[var(--brand)]">
+      <div className="flex flex-wrap items-center gap-x-2">
+        <h3 className="min-w-0 break-words font-semibold text-base">{topic.title}</h3>
+        <span className="text-xs font-semibold px-2 py-0.5 rounded-full bg-[var(--brand-soft)] text-[var(--brand)]">
           {topic.level}
         </span>
       </div>

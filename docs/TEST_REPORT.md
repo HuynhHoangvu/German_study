@@ -16,3 +16,10 @@ Kiểm tra bản build cục bộ của `codex/goethe-b2-master` trên Windows, 
 | Xuất dữ liệu | JSON và TSV phản hồi thành công, 944 ID thẻ riêng biệt, định dạng sai trả 404 |
 
 M01 có khoảng 17 phút 52 giây lời đọc tổng hợp khi tính đủ lượt lặp. Thời lượng này chưa tính phần xem trước câu hỏi, khoảng nghỉ, thời gian thao tác hoặc chuyển đáp án. Chưa chạy toàn bộ 40 phút với người học. Chưa kiểm trên Safari/iOS hoặc với microphone vật lý. Chưa hiệu chuẩn độ khó theo thí sinh hoặc nhờ giáo viên rà mọi mục từ, câu hỏi và bài mẫu.
+
+## Kiểm tra đợt tái cấu trúc
+- tsc, eslint, `next build` sạch; smoke test `tests/goethe-b2-smoke.mjs` PASS.
+- Quét 13 trang chính ở 9 độ rộng (320, 375, 390, 430, 768, 1024, 1280, 1440, 1920): không tràn ngang, không lỗi console (sau khi sửa `/chu-de`).
+- Kiểm bằng trình duyệt: nhớ vị trí Flashcard/chủ đề, tìm kiếm tiếng Việt không dấu ở `/tu-vung`, lọc mức nhớ, Học riêng nhóm.
+- Dung lượng Flashcard: dữ liệu thẻ `/tu-vung/du-lieu` đo được 683.744 byte chưa nén trên máy local (trước đây trang nhúng ~840 KB). Chưa đo bản nén trên Vercel.
+- Chưa kiểm: âm thanh dự phòng Google trên máy người dùng; migration bằng dữ liệu cũ thật (chỉ chạy được trên dữ liệu giả lập, chưa viết test tự động).

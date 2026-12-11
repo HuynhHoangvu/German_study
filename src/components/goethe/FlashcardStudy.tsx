@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Cards, type CardEntry } from "@/components/goethe/GoetheBank";
 import { day, useGoetheProgress } from "@/lib/goetheProgress";
 import { setResume, useResume } from "@/lib/resume";
@@ -11,7 +11,26 @@ const LAST = "german-study:flashcard-last:v1";
 const noop = () => () => {};
 const readLast = () => window.localStorage.getItem(LAST);
 
-export default function FlashcardStudy({ decks, initial }: { decks: Deck[]; initial?: string }) {
+type Source = { themes: Record<string, string>; themesDe: Record<string, string>; words: { i: string; d: string; v: string; t: string; g?: string; e?: string; ev?: string }[] };
+
+export default function FlashcardStudy({ initial }: { initial?: string }) {
+  const [source, setSource] = useState<Source | null>(null);
+  const [failed, setFailed] = useState(false);
+  useEffect(() => {
+    fetch("/tu-vung/du-lieu").then((response) => response.json()).then(setSource).catch(() => setFailed(true));
+  }, []);
+  const decks = useMemo<Deck[]>(() => source ? Object.keys(source.themes).map((id) => ({
+    id, vi: source.themes[id], de: source.themesDe[id],
+    entries: source.words.filter((word) => word.t === id).map((word) => ({
+      id: word.i, de: word.d, vi: word.v, grammar: word.g, examples: word.e ? [{ de: word.e, vi: word.ev }] : undefined,
+    })),
+  })) : [], [source]);
+  if (failed) return <p role="alert" className="rounded-xl border border-[var(--border)] p-4">Không tải được thẻ. Tải lại trang để thử lại.</p>;
+  if (!source) return <p className="p-4">Đang tải bộ thẻ...</p>;
+  return <Study decks={decks} initial={initial} />;
+}
+
+function Study({ decks, initial }: { decks: Deck[]; initial?: string }) {
   const { reviews } = useGoetheProgress();
   const last = useSyncExternalStore(noop, readLast, () => null);
   const [picked, setPicked] = useState<string | null | undefined>(

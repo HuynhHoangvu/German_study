@@ -51,6 +51,7 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
     setOpenIds((prev) => new Set(prev).add(resumed.group));
   }
   const [selected, setSelected] = useState<VocabNode | null>(null);
+  const [focus, setFocus] = useState<VocabNode | null>(null);
 
   const all = useMemo(() => leaves(topic.root).filter((node) => node.id !== topic.root.id), [topic]);
   const known = all.filter((node) => status[node.id] === "known").length;
@@ -91,7 +92,8 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
             </span>
             <span className="text-sm opacity-70">{done}/{items.length}</span>
           </button>
-          {isOpen && <div className="space-y-1 pb-2">{node.children.map((child) => renderNode(child, depth + 1, group))}</div>}
+          {isOpen && <div className="space-y-1 pb-2">
+            {depth === 0 && <button type="button" onClick={() => setFocus(node)} className="ml-3 min-h-11 rounded-xl border border-[var(--border)] px-4 text-sm font-semibold">Học riêng nhóm này ({items.filter((item) => item.meaning).length} từ)</button>}{node.children.map((child) => renderNode(child, depth + 1, group))}</div>}
         </div>
       );
     }
@@ -124,7 +126,17 @@ export default function TopicStudy({ topic }: { topic: Topic }) {
 
       {mode === "mindmap" && <MindMap key={topic.slug} topic={topic} />}
       {mode === "cards" && <Cards key={topic.slug} entries={entries.filter((e) => e.vi)} />}
-      {mode === "list" && (
+      {mode === "list" && focus && (
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center gap-3">
+            <button type="button" onClick={() => setFocus(null)} className="min-h-11 rounded-xl border border-[var(--border)] px-4 font-semibold">← Tất cả nhóm</button>
+            <p className="font-semibold" style={{ color: topic.color }}>{focus.label}</p>
+          </div>
+          <Cards key={focus.id} entries={entries.filter((entry) => entry.vi && leaves(focus).some((node) => wid(node) === entry.id))}
+            onPosition={() => setResume({ vocab: { slug: topic.slug, title: topic.title, group: focus.id, groupLabel: focus.label, node: "", label: focus.label, known, total: all.length } })} />
+        </div>
+      )}
+      {mode === "list" && !focus && (
         <>
           <div className="flex flex-wrap items-center gap-2">
             {([["all", "Tất cả"], ...states] as [Filter, string][]).map(([id, label]) => (

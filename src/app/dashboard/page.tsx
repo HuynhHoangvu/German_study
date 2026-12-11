@@ -14,6 +14,7 @@ import {
   type Suggestion,
   type TopicProgressInfo,
 } from "@/lib/progress";
+import ProgressOverview from "@/components/goethe/ProgressOverview";
 import { skillStrategies, redemittel, fourWeekSprint, recommendedMaterials } from "@/data/examPrep";
 
 const skillIcons = [BookOpen, Headphones, PenLine, Mic];
@@ -40,15 +41,17 @@ export default function DashboardPage() {
 
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-5 py-10 sm:py-12">
+      <ProgressOverview />
+      <h2 className="mb-4 text-2xl font-bold">Gợi ý ôn tập và chiến lược thi</h2>
       <section className="mb-8">
         <span className="inline-block text-xs font-semibold tracking-wide uppercase text-[var(--brand)] bg-[var(--brand-soft)] px-3 py-1 rounded-full mb-4">
           Bảng điều khiển ôn tập
         </span>
         <div className="flex items-start justify-between flex-wrap gap-4">
           <div>
-            <h1 className="text-3xl sm:text-4xl font-bold tracking-tight max-w-2xl">
+            <p className="text-2xl font-bold tracking-tight max-w-2xl">
               Gợi ý học tập cho bạn
-            </h1>
+            </p>
             <p className="mt-3 text-neutral-500 max-w-xl">
               Theo dõi tiến độ toàn bộ chủ đề và nhận gợi ý nên ôn tiếp theo — dựa trên chủ
               đề đang học dở, chưa bắt đầu, hoặc đã lâu chưa xem lại.

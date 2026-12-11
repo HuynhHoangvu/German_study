@@ -27,8 +27,8 @@ const sections = [
     ],
   },
   {
-    id: "progress", label: "Tiến độ", icon: ChartColumn, href: "/goethe-b2/lo-trinh", match: ["/goethe-b2/lo-trinh", "/dashboard", "/goethe-b2/mindmap"],
-    links: [{ label: "Lộ trình và sổ lỗi", href: "/goethe-b2/lo-trinh" }, { label: "Tiến độ chủ đề", href: "/dashboard" }],
+    id: "progress", label: "Tiến độ", icon: ChartColumn, href: "/dashboard", match: ["/goethe-b2/lo-trinh", "/dashboard", "/goethe-b2/mindmap"],
+    links: [{ label: "Tổng quan tiến độ", href: "/dashboard" }, { label: "Lộ trình và sổ lỗi", href: "/goethe-b2/lo-trinh" }],
   },
 ];
 

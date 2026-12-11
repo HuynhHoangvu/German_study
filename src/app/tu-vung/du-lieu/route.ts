@@ -14,7 +14,9 @@ export function GET() {
   }).map(({ entry, theme }) => ({
     i: entry.id, d: entry.de, v: entry.vi, k: entry.kind, t: theme.id,
     ...(entry.status === "unverified" ? { u: 1 } : {}),
-    ...(entry.examples?.[0] ? { e: entry.examples[0].de } : {}),
+    ...(entry.examples?.[0] ? { e: entry.examples[0].de, ev: entry.examples[0].vi } : {}),
+    ...(entry.grammar ? { g: entry.grammar } : {}),
   }));
-  return Response.json({ themes, kinds: categories, words }, { headers: { "Cache-Control": "public, max-age=3600" } });
+  const themesDe = Object.fromEntries(bank.themes.map((theme) => [theme.id, theme.de]));
+  return Response.json({ themes, themesDe, kinds: categories, words }, { headers: { "Cache-Control": "public, max-age=3600" } });
 }
