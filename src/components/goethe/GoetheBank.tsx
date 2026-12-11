@@ -61,7 +61,9 @@ function LexicalList({ entries }: { entries: Entry[] }) {
   );
 }
 
-function Cards({ entries }: { entries: Entry[] }) {
+export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples">;
+
+export function Cards({ entries }: { entries: CardEntry[] }) {
   const [index, setIndex] = useState(0);
   const [exercise, setExercise] = useState(false);
   const [shown, setShown] = useState(false);
@@ -130,7 +132,7 @@ export default function GoetheBank({ themes, grammar, redemittel, chains, initia
   );
 
   return (
-    <section className="space-y-5" aria-label="Học theo chủ đề">
+    <section id="kho-hoc" className="scroll-mt-16 space-y-5" aria-label="Học theo chủ đề">
       <div className={panel}>
         <label htmlFor="goethe-topic" className="block font-semibold">Chủ đề</label>
         <select id="goethe-topic" className="mt-2 w-full rounded-xl border border-[var(--border)] bg-[var(--surface)] p-2" value={topic}

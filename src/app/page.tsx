@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowRight, Check } from "lucide-react";
+import { ArrowRight, Check, Layers } from "lucide-react";
 import { openTourEvent } from "@/components/layout/Tour";
 import { completeStep, useJourney } from "@/lib/journey";
 import { day, useGoetheProgress } from "@/lib/goetheProgress";
@@ -48,12 +48,22 @@ export default function Home() {
         </section>
       )}
 
-      {(dueCards > 0 || dueErrors > 0) && <p className="mt-8 text-sm text-neutral-500">
-        Cần ôn hôm nay:{" "}
-        {dueCards > 0 && <Link href="/goethe-b2?muc=cards" className="underline">{dueCards} thẻ</Link>}
-        {dueCards > 0 && dueErrors > 0 && " · "}
-        {dueErrors > 0 && <Link href="/goethe-b2/lo-trinh#so-loi" className="underline">{dueErrors} lỗi sai</Link>}
-      </p>}
+      <div className="mt-8 grid grid-cols-2 gap-3">
+        <Link href="/flashcard" className="flex items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 hover:bg-[var(--brand-soft)]">
+          <Layers size={22} strokeWidth={1.5} aria-hidden />
+          <span>
+            <span className="block font-semibold">Flashcard</span>
+            <span className="text-sm text-neutral-500">{dueCards > 0 ? dueCards + " thẻ đến hạn" : "Ôn từ vựng"}</span>
+          </span>
+        </Link>
+        <Link href="/goethe-b2/lo-trinh#so-loi" className="flex items-center gap-3 rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4 hover:bg-[var(--brand-soft)]">
+          <Check size={22} strokeWidth={1.5} aria-hidden />
+          <span>
+            <span className="block font-semibold">Sổ lỗi</span>
+            <span className="text-sm text-neutral-500">{dueErrors > 0 ? dueErrors + " lỗi cần ôn" : "Ôn câu đã sai"}</span>
+          </span>
+        </Link>
+      </div>
 
       <div className="mt-12 flex flex-wrap gap-5 text-sm">
         <Link href="/hanh-trinh" className="underline">Đổi chủ đề</Link>

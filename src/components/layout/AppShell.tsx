@@ -10,8 +10,8 @@ import RandomTopicButton from "@/components/topics/RandomTopicButton";
 const sections = [
   { id: "home", label: "Hôm nay", icon: House, href: "/", match: ["/hanh-trinh"], links: [{ label: "Việc hôm nay", href: "/" }, { label: "Đổi chủ đề", href: "/hanh-trinh" }] },
   {
-    id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu", "=/goethe-b2"],
-    links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }, { label: "Kho từ Goethe B2", href: "/goethe-b2" }],
+    id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu", "/flashcard", "=/goethe-b2"],
+    links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }, { label: "Flashcard", href: "/flashcard" }, { label: "Kho từ Goethe B2", href: "/goethe-b2" }],
   },
   {
     id: "grammar", label: "Ngữ pháp", icon: SpellCheck, href: "/goethe-b2/bai-tap", match: ["/goethe-b2/bai-tap"],
@@ -53,7 +53,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
                   <section.icon size={18} strokeWidth={1.75} aria-hidden />
                   {section.label}
                 </Link>
-                {active && section.links.length > 1 && (
+                {section.links.length > 1 && (
                   <ul className="ml-4 mt-1 border-l border-[var(--border)] pl-3">
                     {section.links.map((link) => (
                       <li key={link.href}>
@@ -78,6 +78,16 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col pb-16 md:pb-0">
+        {sections.filter((section) => isActive(pathname, section) && section.links.length > 1).map((section) => (
+          <nav key={section.label} aria-label={section.label} className="flex gap-2 overflow-x-auto border-b border-[var(--border)] bg-[var(--surface)] px-4 py-2 md:hidden">
+            {section.links.map((link) => (
+              <Link key={link.href} href={link.href} aria-current={pathname === link.href ? "page" : undefined}
+                className={"shrink-0 rounded-full border px-3 py-1.5 text-sm " + (pathname === link.href ? "border-[var(--foreground)] font-semibold" : "border-[var(--border)] text-neutral-500")}>
+                {link.label}
+              </Link>
+            ))}
+          </nav>
+        ))}
         <JourneyBar />
         <main className="flex-1">{children}</main>
         <footer className="border-t border-[var(--border)] py-6 text-center text-xs text-neutral-400">
