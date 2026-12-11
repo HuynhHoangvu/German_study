@@ -4,6 +4,7 @@ export type Unit = { id: string; title: string; vi: string; steps: Step[]; words
 const lessonSteps = (topic: string, exam: string): Step[] => [
   { label: "Học từ", href: `/topics/${topic}` },
   { label: "Nâng cấp từ", href: `/nang-cap-tu?chu-de=${topic}` },
+  { label: "Ôn thẻ", href: `/goethe-b2?chu-de=${topic}&muc=cards` },
   { label: "Ngữ pháp", href: `/goethe-b2/bai-tap?topic=${topic}` },
   { label: "Làm đề", href: `/goethe-b2/de-thi/${exam}` },
   { label: "Ôn lỗi", href: "/goethe-b2/lo-trinh#so-loi" },

@@ -12,6 +12,8 @@ type Props = {
   grammar: Bank["grammar"];
   redemittel: Bank["redemittel"];
   chains: Bank["upgrades"]["chains"];
+  initialTopic?: string;
+  initialSection?: string;
 };
 type Entry = Bank["grammar"][number];
 
@@ -95,7 +97,7 @@ function Cards({ entries }: { entries: Entry[] }) {
           if (isSpeechSupported()) speakGerman(entry.de);
           else setAudioError(true);
         }}>Nghe tiếng Đức</button>}
-        <button className={button} type="button" onClick={() => reset((index + 1) % entries.length)}>Thẻ tiếp theo</button>
+        <button className={reviews[entry.id] ? "rounded-xl bg-[var(--brand)] px-3 py-2 font-semibold text-white" : button} type="button" onClick={() => reset((index + 1) % entries.length)}>Thẻ tiếp theo</button>
       </div>
       {shown && <div className="mt-4 space-y-1" aria-live="polite">
         {exercise && answer && <p>{correct ? "Khớp đáp án." : "Đối chiếu với đáp án mẫu. Cách diễn đạt tương đương có thể vẫn đúng."}</p>}
@@ -103,8 +105,8 @@ function Cards({ entries }: { entries: Entry[] }) {
         {entry.grammar && <p>{entry.grammar}</p>}
         {entry.examples?.[0] && <p lang="de">{entry.examples[0].de}</p>}
         <div className="mt-3 flex flex-wrap gap-2" aria-label="Lập lịch ôn">
-          {(["Again", "Hard", "Good", "Easy"] as Rating[]).map((rating) =>
-            <button key={rating} type="button" className={button} onClick={() => rateCard(entry.id, rating)}>{rating}</button>
+          {([["Again", "Quên"], ["Hard", "Khó"], ["Good", "Nhớ"], ["Easy", "Dễ"]] as [Rating, string][]).map(([rating, label]) =>
+            <button key={rating} type="button" className={button} onClick={() => rateCard(entry.id, rating)}>{label}</button>
           )}
         </div>
         {reviews[entry.id] && <p role="status">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
@@ -114,9 +116,9 @@ function Cards({ entries }: { entries: Entry[] }) {
   );
 }
 
-export default function GoetheBank({ themes, grammar, redemittel, chains }: Props) {
-  const [topic, setTopic] = useState(themes[0].id);
-  const [section, setSection] = useState<typeof sections[number][0]>("vocab");
+export default function GoetheBank({ themes, grammar, redemittel, chains, initialTopic, initialSection }: Props) {
+  const [topic, setTopic] = useState(themes.some((item) => item.id === initialTopic) ? initialTopic! : themes[0].id);
+  const [section, setSection] = useState<typeof sections[number][0]>(sections.some(([id]) => id === initialSection) ? (initialSection as typeof sections[number][0]) : "vocab");
   const [query, setQuery] = useState("");
   const [coreOnly, setCoreOnly] = useState(false);
   const [kind, setKind] = useState<Entry["kind"] | "all">("all");

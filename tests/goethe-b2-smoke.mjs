@@ -45,7 +45,7 @@ async function run() {
     await page.getByLabel("Đáp án tiếng Đức").fill("die Stichprobe");
     await page.getByRole("button", { name: "Kiểm tra", exact: true }).click();
     await page.getByText("Khớp đáp án.").waitFor();
-    await page.getByRole("button", { name: "Good", exact: true }).click();
+    await page.getByRole("button", { name: "Nhớ", exact: true }).click();
     await page.getByText("Lần ôn tiếp theo:", { exact: false }).waitFor();
 
     await page.getByRole("link", { name: "Luyện đề 4 kỹ năng" }).click();

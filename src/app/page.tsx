@@ -4,9 +4,14 @@ import Link from "next/link";
 import { ArrowRight, Check } from "lucide-react";
 import { openTourEvent } from "@/components/layout/Tour";
 import { completeStep, useJourney } from "@/lib/journey";
+import { day, useGoetheProgress } from "@/lib/goetheProgress";
 
 export default function Home() {
   const { unit, index, step } = useJourney();
+  const { reviews, errors } = useGoetheProgress();
+  const today = day();
+  const dueCards = Object.values(reviews).filter((review) => review.due <= today).length;
+  const dueErrors = Object.values(errors).filter((error) => error.due <= today && !error.fixed).length;
   return (
     <div className="mx-auto max-w-xl px-4 py-10 sm:py-16">
       <p className="text-sm text-neutral-500">Goethe B2</p>
@@ -42,6 +47,13 @@ export default function Home() {
           <p className="mt-2 text-neutral-500">Bạn đã đi hết lộ trình. Vào Chủ đề để học lại.</p>
         </section>
       )}
+
+      {(dueCards > 0 || dueErrors > 0) && <p className="mt-8 text-sm text-neutral-500">
+        Cần ôn hôm nay:{" "}
+        {dueCards > 0 && <Link href="/goethe-b2?muc=cards" className="underline">{dueCards} thẻ</Link>}
+        {dueCards > 0 && dueErrors > 0 && " · "}
+        {dueErrors > 0 && <Link href="/goethe-b2/lo-trinh#so-loi" className="underline">{dueErrors} lỗi sai</Link>}
+      </p>}
 
       <div className="mt-12 flex flex-wrap gap-5 text-sm">
         <Link href="/hanh-trinh" className="underline">Đổi chủ đề</Link>

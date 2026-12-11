@@ -45,7 +45,7 @@ function save(next: State) {
 export { units };
 export type { Unit };
 
-export const stepId = (unit: Unit, index: number) => unit.id + ":" + index;
+export const stepId = (unit: Unit, index: number) => unit.id + ":" + unit.steps[index].label;
 
 export function useJourney() {
   const state = useSyncExternalStore(subscribe, snapshot, () => empty);

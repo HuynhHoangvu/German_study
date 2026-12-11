@@ -7,7 +7,8 @@ export const metadata = {
   description: "Tra cứu từ vựng, luyện flashcard và lập luận theo 26 nhóm chủ đề Goethe B2.",
 };
 
-export default function GoethePage() {
+export default async function GoethePage({ searchParams }: { searchParams: Promise<{ "chu-de"?: string; muc?: string }> }) {
+  const { "chu-de": initialTopic, muc: initialSection } = await searchParams;
   const { counts } = bank;
   return (
     <div className="mx-auto max-w-6xl space-y-8 px-4 py-8 sm:px-6 sm:py-12">
@@ -30,7 +31,7 @@ export default function GoethePage() {
           </div>
         ))}
       </dl>
-      <GoetheBank themes={bank.themes} grammar={bank.grammar} redemittel={bank.redemittel} chains={bank.upgrades.chains} />
+      <GoetheBank themes={bank.themes} grammar={bank.grammar} redemittel={bank.redemittel} chains={bank.upgrades.chains} initialTopic={initialTopic} initialSection={initialSection} />
       <footer className="border-t border-[var(--border)] pt-4 text-sm">
         26 nhóm là khung ôn tập của Deutsch Mindmap. Tham khảo{" "}
         <a className="underline" href={bank.official.materials}>tài liệu Goethe-Institut</a> và{" "}
