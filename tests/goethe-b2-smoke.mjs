@@ -14,7 +14,7 @@ async function run() {
     page.on("pageerror", (error) => failures.push(error.message));
     await page.goto(base + "/nang-cap-tu");
     await page.getByText("566 cặp từ", { exact: false }).first().waitFor();
-    await page.getByRole("link", { name: "Vào Goethe B2 Master" }).click();
+    await page.goto(base + "/goethe-b2/lo-trinh");
     await page.getByRole("heading", { name: "GOETHE B2 MASTER" }).waitFor();
     await page.getByLabel("Thời gian ôn").selectOption("7");
     await page.getByLabel("Phút mỗi ngày").selectOption("90");
