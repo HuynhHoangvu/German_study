@@ -10,7 +10,7 @@ type Step = { target?: string; title: string; text: string; cta?: { label: strin
 
 const steps: Step[] = [
   { title: "Chào mừng đến German Study", text: "Web giúp bạn ôn thi Goethe-Zertifikat B2. Hướng dẫn này mất khoảng 1 phút và có thể mở lại bất cứ lúc nào." },
-  { target: "nav-home", title: "Hôm nay", text: "Trang bắt đầu mỗi ngày. Hiện số ngày còn lại đến kỳ thi, số thẻ và lỗi cần ôn, và nhiệm vụ trong ngày." },
+  { target: "nav-home", title: "Hôm nay", text: "Mỗi lúc chỉ có một việc: bấm nút lớn để làm, xong thì sang bước tiếp. Mỗi chủ đề có 5 bước, học lần lượt." },
   { target: "nav-vocab", title: "Từ vựng", text: "Hai phần: mindmap theo chủ đề (bấm vào từng nhánh để xem nghĩa, ví dụ và nghe phát âm) và bảng nâng cấp từ A2 → B2." },
   { target: "nav-grammar", title: "Ngữ pháp", text: "Các điểm ngữ pháp B2 và bài tập. Làm sai sẽ được ghi vào sổ lỗi để ôn lại." },
   { target: "nav-exam", title: "Luyện thi", text: "Đề thi đủ 4 kỹ năng: Lesen (Đọc), Hören (Nghe), Schreiben (Viết), Sprechen (Nói). Có bấm giờ, audio và chấm điểm." },

@@ -3,11 +3,12 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { BookOpen, ChartColumn, CircleHelp, GraduationCap, House, SpellCheck } from "lucide-react";
+import JourneyBar from "@/components/layout/JourneyBar";
 import Tour, { openTourEvent } from "@/components/layout/Tour";
 import RandomTopicButton from "@/components/topics/RandomTopicButton";
 
 const sections = [
-  { id: "home", label: "Hôm nay", icon: House, href: "/", match: [] as string[], links: [{ label: "Tổng quan", href: "/" }] },
+  { id: "home", label: "Hôm nay", icon: House, href: "/", match: ["/hanh-trinh"], links: [{ label: "Việc hôm nay", href: "/" }, { label: "Đổi chủ đề", href: "/hanh-trinh" }] },
   {
     id: "vocab", label: "Từ vựng", icon: BookOpen, href: "/chu-de", match: ["/chu-de", "/topics", "/nang-cap-tu"],
     links: [{ label: "Chủ đề và mindmap", href: "/chu-de" }, { label: "Nâng cấp A2 → B2", href: "/nang-cap-tu" }],
@@ -31,7 +32,7 @@ const sections = [
 ];
 
 function isActive(pathname: string, section: (typeof sections)[number]) {
-  if (section.href === "/") return pathname === "/";
+  if (section.href === "/" && pathname === "/") return true;
   return section.match.some((prefix) => pathname === prefix || pathname.startsWith(prefix + "/"));
 }
 
@@ -79,6 +80,7 @@ export default function AppShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col pb-16 md:pb-0">
+        <JourneyBar />
         <main className="flex-1">{children}</main>
         <footer className="border-t border-[var(--border)] py-6 text-center text-xs text-neutral-400">
           German Study · Tài liệu tự tổng hợp phục vụ ôn luyện tiếng Đức B2

@@ -1,98 +1,53 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useState } from "react";
-import { ArrowRight, CircleHelp, BookOpen, ChartColumn, GraduationCap, SpellCheck } from "lucide-react";
+import { ArrowRight, Check } from "lucide-react";
 import { openTourEvent } from "@/components/layout/Tour";
-import { topics, countNodes } from "@/data/topics";
-import { getOverallStats } from "@/lib/progress";
-import { day, daysUntil, useGoetheProgress } from "@/lib/goetheProgress";
-
-const sections = [
-  { title: "Từ vựng", text: "Mindmap chủ đề, 566 cặp A2 → B2.", href: "/chu-de", icon: BookOpen },
-  { title: "Ngữ pháp", text: "Điểm ngữ pháp B2 và bài tập.", href: "/goethe-b2/bai-tap", icon: SpellCheck },
-  { title: "Luyện thi", text: "Đề 4 kỹ năng, Sprachcoach.", href: "/goethe-b2/de-thi", icon: GraduationCap },
-  { title: "Tiến độ", text: "Lộ trình, thẻ đến hạn, sổ lỗi.", href: "/goethe-b2/lo-trinh", icon: ChartColumn },
-];
-
-const tile = "rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4";
+import { completeStep, useJourney } from "@/lib/journey";
 
 export default function Home() {
-  const { plan, reviews, errors, tasks, results } = useGoetheProgress();
-  const today = day();
-  const dueCards = Object.values(reviews).filter((review) => review.due <= today).length;
-  const dueErrors = Object.values(errors).filter((error) => error.due <= today).length;
-  const doneToday = (tasks[today] ?? []).length;
-  const [topicStats, setTopicStats] = useState<ReturnType<typeof getOverallStats> | null>(null);
-  useEffect(() => {
-    const frame = requestAnimationFrame(() => setTopicStats(getOverallStats(topics, countNodes)));
-    return () => cancelAnimationFrame(frame);
-  }, []);
-  const lastResult = results.at(-1);
-  const stats = [
-    { label: "Từ đã học", value: topicStats ? topicStats.overallPercent + "%" : "-" },
-    { label: "Thẻ đến hạn", value: String(dueCards) },
-    { label: "Lỗi cần ôn", value: String(dueErrors) },
-    { label: "Làm hôm nay", value: String(doneToday) + " việc" },
-  ];
-
+  const { unit, index, step } = useJourney();
   return (
-    <div className="mx-auto max-w-4xl px-4 py-8 sm:px-6 sm:py-12">
-      <p className="text-sm text-neutral-500">Goethe-Zertifikat B2</p>
-      <h1 className="mt-1 text-3xl font-bold tracking-tight">Hôm nay học gì?</h1>
+    <div className="mx-auto max-w-xl px-4 py-10 sm:py-16">
+      <p className="text-sm text-neutral-500">Goethe B2</p>
+      {unit && step ? (
+        <section className="mt-1">
+          <h1 className="text-3xl font-bold tracking-tight">{unit.title}</h1>
+          <p className="text-neutral-500">{unit.vi}</p>
 
-      <section className={tile + " mt-6 flex flex-wrap items-center justify-between gap-4"}>
-        {plan ? (
-          <div>
-            <p className="font-semibold">Còn {daysUntil(plan.target)} ngày đến kỳ thi</p>
-            <p className="text-sm text-neutral-500">{plan.minutes} phút mỗi ngày</p>
-          </div>
-        ) : (
-          <div>
-            <p className="font-semibold">Chưa có lộ trình</p>
-            <p className="text-sm text-neutral-500">Chọn ngày thi để có nhiệm vụ mỗi ngày.</p>
-          </div>
-        )}
-        <Link href="/goethe-b2/lo-trinh" className="inline-flex items-center gap-2 rounded-lg bg-[var(--brand)] px-4 py-2 text-sm font-semibold text-white">
-          {plan ? "Tiếp tục học" : "Tạo lộ trình"}
-          <ArrowRight size={16} aria-hidden />
-        </Link>
-      </section>
+          <ol className="mt-8 flex gap-2" aria-label="Các bước">
+            {unit.steps.map((item, number) => (
+              <li key={item.label} className="flex-1">
+                <div className={"h-1.5 rounded-full " + (number <= index ? "bg-[var(--foreground)]" : "bg-[var(--border)]")} />
+                <p className={"mt-2 text-xs " + (number === index ? "font-semibold" : "text-neutral-500")}>{item.label}</p>
+              </li>
+            ))}
+          </ol>
 
-      <section aria-label="Số liệu" className="mt-4 grid grid-cols-2 gap-3 sm:grid-cols-4">
-        {stats.map((item) => (
-          <div key={item.label} className={tile}>
-            <p className="text-2xl font-bold tabular-nums">{item.value}</p>
-            <p className="text-xs text-neutral-500">{item.label}</p>
-          </div>
-        ))}
-      </section>
-
-      {lastResult && (
-        <p className="mt-4 text-sm text-neutral-500">
-          Kết quả gần nhất: {lastResult.skill} {lastResult.points}/{lastResult.total}
-        </p>
+          <Link href={step.href} className="mt-8 flex items-center justify-between rounded-2xl bg-[var(--brand)] px-6 py-5 text-white">
+            <span>
+              <span className="block text-xs opacity-70">Bước {index + 1}/{unit.steps.length}</span>
+              <span className="block text-xl font-bold">{step.label}</span>
+            </span>
+            <ArrowRight aria-hidden />
+          </Link>
+          <button type="button" onClick={() => completeStep(unit, index)} className="mt-3 inline-flex items-center gap-1.5 text-sm text-neutral-500 hover:underline">
+            <Check size={16} aria-hidden />
+            Đã làm xong bước này
+          </button>
+        </section>
+      ) : (
+        <section className="mt-1">
+          <h1 className="text-3xl font-bold tracking-tight">Hoàn thành</h1>
+          <p className="mt-2 text-neutral-500">Bạn đã đi hết lộ trình. Vào Chủ đề để học lại.</p>
+        </section>
       )}
 
-      <div className="mt-6 flex flex-wrap gap-4 text-sm">
-        <button type="button" onClick={() => window.dispatchEvent(new Event(openTourEvent))} className="inline-flex items-center gap-1.5 underline">
-          <CircleHelp size={16} aria-hidden />
-          Xem hướng dẫn sử dụng
-        </button>
+      <div className="mt-12 flex flex-wrap gap-5 text-sm">
+        <Link href="/hanh-trinh" className="underline">Đổi chủ đề</Link>
+        <button type="button" onClick={() => window.dispatchEvent(new Event(openTourEvent))} className="underline">Hướng dẫn</button>
         <Link href="/huong-dan" className="underline">Thuật ngữ</Link>
       </div>
-
-      <section aria-label="Các mục" className="mt-8 grid gap-3 sm:grid-cols-2">
-        {sections.map((section) => (
-          <Link key={section.href} href={section.href} className={tile + " flex items-start gap-3 transition-colors hover:bg-[var(--brand-soft)]"}>
-            <section.icon size={22} strokeWidth={1.5} className="mt-0.5 shrink-0" aria-hidden />
-            <span>
-              <span className="block font-semibold">{section.title}</span>
-              <span className="text-sm text-neutral-500">{section.text}</span>
-            </span>
-          </Link>
-        ))}
-      </section>
     </div>
   );
 }
