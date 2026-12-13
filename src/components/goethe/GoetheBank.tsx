@@ -2,7 +2,8 @@
 
 import Link from "next/link";
 import { useState } from "react";
-import { day, rateCard, trackWordMistake, useGoetheProgress, type Rating } from "@/lib/goetheProgress";
+import { day, rateCard, trackWordMistake, useGoetheProgress, wordState, type Rating } from "@/lib/goetheProgress";
+import { Eye, EyeOff } from "lucide-react";
 import type { bank } from "@/data/goethe";
 import { isSpeechSupported, speakGerman } from "@/lib/speech";
 
@@ -63,20 +64,51 @@ function LexicalList({ entries }: { entries: Entry[] }) {
 
 export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples">;
 
-export function Cards({ entries, startAt = 0, onPosition }: { entries: CardEntry[]; startAt?: number; onPosition?: (index: number) => void }) {
+type CardFilter = "all" | "new" | "again" | "known";
+const cardFilters: [CardFilter, string][] = [["all", "Tất cả"], ["new", "Chưa học"], ["again", "Cần ôn lại"], ["known", "Đã thuộc"]];
+
+function shuffled<T>(list: T[]) {
+  const copy = [...list];
+  for (let i = copy.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export function Cards({ entries: source, startAt = 0, onPosition }: { entries: CardEntry[]; startAt?: number; onPosition?: (index: number) => void }) {
   const [index, setIndex] = useState(startAt);
   const [flipped, setFlipped] = useState(false);
   const [reverse, setReverse] = useState(false);
+  const [showTranslation, setShowTranslation] = useState(false);
   const [audioError, setAudioError] = useState(false);
+  const [filter, setFilter] = useState<CardFilter>("all");
+  const [random, setRandom] = useState(false);
+  const [queue, setQueue] = useState<CardEntry[] | null>(null);
   const { reviews } = useGoetheProgress();
+  const entries = queue ?? source;
   const entry = entries[index];
-  if (!entry) return <p>Không có thẻ phù hợp.</p>;
+  const custom = queue !== null;
 
+  function rebuild(nextFilter: CardFilter, nextRandom: boolean) {
+    setFilter(nextFilter);
+    setRandom(nextRandom);
+    const matches = (item: CardEntry) => {
+      const state = wordState(reviews[item.id]);
+      return nextFilter === "all" || (nextFilter === "new" ? state === "new" : nextFilter === "known" ? state === "known" : state === "learning");
+    };
+    const list = source.filter(matches);
+    setQueue(nextFilter === "all" && !nextRandom ? null : nextRandom ? shuffled(list) : list);
+    setIndex(0);
+    setFlipped(false);
+    setShowTranslation(false);
+  }
   function go(next: number) {
     const target = (next + entries.length) % entries.length;
     setIndex(target);
-    onPosition?.(target);
+    if (!custom) onPosition?.(target);
     setFlipped(false);
+    setShowTranslation(false);
     setAudioError(false);
   }
   function listen() {
@@ -84,19 +116,36 @@ export function Cards({ entries, startAt = 0, onPosition }: { entries: CardEntry
     else setAudioError(true);
   }
   const showGerman = reverse ? flipped : !flipped;
+  const example = entry?.examples?.[0];
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2">
         <button className={button} type="button" aria-pressed={!reverse} onClick={() => { setReverse(false); setFlipped(false); }}>Đức → Việt</button>
         <button className={button} type="button" aria-pressed={reverse} onClick={() => { setReverse(true); setFlipped(false); }}>Việt → Đức</button>
+        <button className={button} type="button" aria-pressed={random} onClick={() => rebuild(filter, !random)}>Ngẫu nhiên</button>
       </div>
+      <div className="flex flex-wrap items-center gap-2" aria-label="Lọc thẻ để ôn">
+        {cardFilters.map(([id, label]) => <button key={id} type="button" aria-pressed={filter === id} onClick={() => rebuild(id, random)}
+          className="min-h-11 rounded-full border border-[var(--border)] px-4 text-sm font-semibold">{label}</button>)}
+      </div>
+      {!entry ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Không có thẻ nào ở mục này. Chọn mục khác ở trên.</p> : <>
       <div role="button" tabIndex={0} aria-label="Bấm để lật thẻ" onClick={() => setFlipped(!flipped)}
         onKeyDown={(event) => { if (event.key === " " || event.key === "Enter") { event.preventDefault(); setFlipped(!flipped); } }}
         className="flex min-h-72 cursor-pointer flex-col items-center justify-center rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center shadow-sm">
         <span className="mb-4 rounded-full bg-[var(--brand-soft)] px-3 py-1 text-xs font-bold uppercase tracking-wide">{flipped ? "Đáp án" : "Câu hỏi"}</span>
         <p lang={showGerman ? "de" : "vi"} className="text-3xl font-bold">{showGerman ? entry.de : entry.vi}</p>
         {flipped && entry.grammar && <p className="mt-3">{entry.grammar}</p>}
-        {flipped && entry.examples?.[0] && <p lang="de" className="mt-4 border-t border-[var(--border)] pt-3">{entry.examples[0].de}{entry.examples[0].vi ? " — " + entry.examples[0].vi : ""}</p>}
+        {flipped && example && <div className="mt-4 w-full border-t border-[var(--border)] pt-3">
+          <div className="flex items-start justify-center gap-2">
+            <p lang="de">{example.de}</p>
+            {example.vi && <button type="button" aria-pressed={showTranslation} aria-label={showTranslation ? "Ẩn bản dịch ví dụ" : "Xem bản dịch ví dụ"}
+              onClick={(event) => { event.stopPropagation(); setShowTranslation(!showTranslation); }}
+              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--border)]">
+              {showTranslation ? <EyeOff size={18} /> : <Eye size={18} />}
+            </button>}
+          </div>
+          {showTranslation && example.vi && <p lang="vi" className="mt-2 text-neutral-500">{example.vi}</p>}
+        </div>}
         <span className="mt-6 text-sm opacity-70">Bấm vào thẻ để lật</span>
       </div>
       <div className="flex items-center justify-center gap-3">
@@ -116,6 +165,7 @@ export function Cards({ entries, startAt = 0, onPosition }: { entries: CardEntry
       </div>}
       {reviews[entry.id] && <p role="status" className="text-center text-sm">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
       {audioError && <p role="status" className="text-center">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
+      </>}
     </div>
   );
 }

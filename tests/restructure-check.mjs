@@ -28,6 +28,27 @@ try {
   const errorNotebook = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("deutsch-mindmap:goethe-b2:v1")).errors));
   assert.ok(errorNotebook.some((id) => id.startsWith("vocab:gesundheit:")), "chấm Quên phải vào sổ lỗi");
 
+  await page.getByRole("button", { name: "Ngẫu nhiên" }).click();
+  await page.getByRole("button", { name: "Cần ôn lại", exact: true }).click();
+  await page.getByText(/^\d+ \/ \d+$/).first().waitFor();
+  await page.getByRole("button", { name: "Tất cả", exact: true }).click();
+  await page.goto(base + "/topics/praep-an");
+  await page.getByRole("button", { name: /Học riêng nhóm này/ }).first().click();
+  let eyeTested = false;
+  for (let card = 0; card < 8 && !eyeTested; card++) {
+    await page.getByRole("button", { name: "Bấm để lật thẻ" }).click();
+    const eye = page.getByRole("button", { name: "Xem bản dịch ví dụ" });
+    if (await eye.count()) {
+      const before = await page.locator("p[lang=vi]").count();
+      await eye.click();
+      assert.equal(await page.locator("p[lang=vi]").count(), before + 1, "bấm mắt phải hiện thêm bản dịch ví dụ");
+      await page.getByRole("button", { name: "Ẩn bản dịch ví dụ" }).click();
+      assert.equal(await page.locator("p[lang=vi]").count(), before, "bấm mắt lần nữa phải ẩn lại");
+      eyeTested = true;
+    } else await page.getByRole("button", { name: "Thẻ sau" }).click();
+  }
+  assert.ok(eyeTested, "phải có thẻ có ví dụ để thử nút mắt");
+
   await page.goto(base + "/goethe-b2/bai-tap?topic=umwelt");
   await page.getByRole("button", { name: "Câu tiếp theo" }).click();
   await page.reload();
