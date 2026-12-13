@@ -49,6 +49,13 @@ try {
   }
   assert.ok(eyeTested, "phải có thẻ có ví dụ để thử nút mắt");
 
+  await page.goto(base + "/flashcard");
+  const weak = page.getByRole("button", { name: /Ôn lại thẻ Quên và Khó/ });
+  await weak.waitFor();
+  assert.match(await weak.innerText(), /[1-9]\d* thẻ/, "thẻ vừa chấm Quên phải nằm trong bộ Quên và Khó");
+  await weak.click();
+  await page.getByRole("button", { name: "Bấm để lật thẻ" }).waitFor();
+
   await page.goto(base + "/goethe-b2/bai-tap?topic=umwelt");
   await page.getByRole("button", { name: "Câu tiếp theo" }).click();
   await page.reload();

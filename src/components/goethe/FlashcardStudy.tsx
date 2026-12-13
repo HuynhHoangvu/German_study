@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
 import { Cards, type CardEntry } from "@/components/goethe/GoetheBank";
-import { day, useGoetheProgress } from "@/lib/goetheProgress";
+import { day, useGoetheProgress, wordState } from "@/lib/goetheProgress";
 import { setResume, useResume } from "@/lib/resume";
 
 type Deck = { id: string; vi: string; de: string; entries: CardEntry[] };
@@ -34,15 +34,24 @@ function Study({ decks, initial }: { decks: Deck[]; initial?: string }) {
   const { reviews } = useGoetheProgress();
   const last = useSyncExternalStore(noop, readLast, () => null);
   const [picked, setPicked] = useState<string | null | undefined>(
-    decks.some((deck) => deck.id === initial) || initial === "due" ? initial : undefined,
+    decks.some((deck) => deck.id === initial) || initial === "due" || initial === "weak" ? initial : undefined,
   );
   const choice = picked === undefined ? last : picked;
   const saved = useResume().flashcard;
   const ready = useSyncExternalStore(noop, () => true, () => false);
   const today = day();
-  const due = decks.flatMap((deck) => deck.entries).filter((entry) => reviews[entry.id]?.due <= today);
+  const every = useMemo(() => [...new Map(decks.flatMap((item) => item.entries).map((entry) => [entry.id, entry])).values()], [decks]);
+  const isDue = (entry: CardEntry) => reviews[entry.id]?.due <= today;
+  const isWeak = (entry: CardEntry) => !!reviews[entry.id] && wordState(reviews[entry.id]) === "learning";
+  const dueCount = every.filter(isDue).length;
+  const weakCount = every.filter(isWeak).length;
   const deck = decks.find((item) => item.id === choice);
-  const entries = deck ? deck.entries : choice === "due" ? due : null;
+  // shortcut: danh sách đặc biệt chốt lúc mở bộ, không tính lại khi chấm thẻ, để thẻ không nhảy vị trí
+  /* eslint-disable react-hooks/exhaustive-deps */
+  const frozen = useMemo(() => choice === "due" ? every.filter(isDue) : choice === "weak"
+    ? every.filter(isWeak).sort((a, b) => reviews[a.id].ease - reviews[b.id].ease) : null, [choice, every]);
+  /* eslint-enable react-hooks/exhaustive-deps */
+  const entries = deck ? deck.entries : frozen;
 
   function pick(id: string | null) {
     setPicked(id);
@@ -54,15 +63,16 @@ function Study({ decks, initial }: { decks: Deck[]; initial?: string }) {
   if (entries) {
     const firstNew = Math.max(0, entries.findIndex((entry) => !reviews[entry.id]));
     const start = saved && saved.deck === choice && saved.index < entries.length ? saved.index : firstNew;
-    const label = deck ? deck.vi : "Thẻ đến hạn hôm nay";
+    const special = choice === "weak" ? "Thẻ Quên và Khó" : "Thẻ đến hạn hôm nay";
+    const label = deck ? deck.vi : special;
     const done = entries.filter((entry) => reviews[entry.id]).length;
     return <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-3">
         <button type="button" onClick={() => pick(null)} className="min-h-11 rounded-xl border border-[var(--border)] px-4 font-semibold">← Tất cả bộ thẻ</button>
-        <p className="font-semibold">{deck ? deck.vi : "Thẻ đến hạn hôm nay"} <span className="font-normal opacity-70">· đã ôn {done}/{entries.length}</span></p>
+        <p className="font-semibold">{label} <span className="font-normal opacity-70">· đã ôn {done}/{entries.length}</span></p>
       </div>
       {entries.length === 0
-        ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Chưa có thẻ đến hạn. Chọn một bộ thẻ khác để học thẻ mới.</p>
+        ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">{choice === "weak" ? "Chưa có thẻ nào bạn chấm Quên hoặc Khó. Học một bộ thẻ trước rồi quay lại đây." : "Chưa có thẻ đến hạn. Chọn một bộ thẻ khác để học thẻ mới."}</p>
         : <Cards key={choice} entries={entries} startAt={start}
           onPosition={(index) => setResume({ flashcard: { deck: choice!, deckLabel: label, index, total: entries.length } })} />}
     </div>;
@@ -70,7 +80,10 @@ function Study({ decks, initial }: { decks: Deck[]; initial?: string }) {
 
   return <div className="space-y-3">
     <button type="button" onClick={() => pick("due")} className="flex min-h-14 w-full items-center justify-between rounded-2xl bg-[var(--brand)] px-4 py-3 text-left font-semibold text-white">
-      <span>Thẻ đến hạn ôn hôm nay</span><span>{due.length} thẻ</span>
+      <span>Thẻ đến hạn ôn hôm nay</span><span>{dueCount} thẻ</span>
+    </button>
+    <button type="button" onClick={() => pick("weak")} className="flex min-h-14 w-full items-center justify-between rounded-2xl border-2 border-[var(--bad)] bg-[var(--surface)] px-4 py-3 text-left font-semibold">
+      <span>Ôn lại thẻ Quên và Khó</span><span>{weakCount} thẻ</span>
     </button>
     <ul className="grid gap-2 sm:grid-cols-2">
       {decks.map((item) => {
