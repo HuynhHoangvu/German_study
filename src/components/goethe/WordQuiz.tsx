@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Volume2 } from "lucide-react";
 import { rateCard, trackWordMistake } from "@/lib/goetheProgress";
 import { speakGerman } from "@/lib/speech";
-import { landscape } from "./study-ui";
+import { landscape, landscapeFor } from "./study-ui";
 import type { CardEntry } from "./GoetheBank";
 
 type Mode = "de-vi" | "vi-de" | "listen" | "cloze" | "article";
@@ -107,14 +107,17 @@ function newSession(kind: Kind, entries: CardEntry[], only?: CardEntry[]): Sessi
 export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
   const [session, setSession] = useState<Session | null>(null);
   const [kind, setKind] = useState<Kind>("mixed");
+  const [instant, setInstant] = useState(true); // chấm ngay sau mỗi câu, tắt thì làm hết rồi nộp
   // Chỉ tạo đề sau khi vào trang, vì đề được xáo ngẫu nhiên.
   const current = session ?? (entries.length > 3 ? null : undefined);
 
   function start(nextKind: Kind, only?: CardEntry[]) { setKind(nextKind); setSession(newSession(nextKind, entries, only)); }
   function pick(choice: number) {
-    setSession((prev) => prev && !prev.done && prev.items[prev.at].q.options[choice] ? { ...prev, answers: prev.answers.map((value, i) => i === prev.at ? choice : value) } : prev);
+    if (instant && session && !session.done && session.answers[session.at] === null) speakGerman(session.items[session.at].entry.de);
+    setSession((prev) => prev && !prev.done && prev.items[prev.at].q.options[choice] && !(instant && prev.answers[prev.at] !== null) ? { ...prev, answers: prev.answers.map((value, i) => i === prev.at ? choice : value) } : prev);
   }
   function move(delta: number) { setSession((prev) => prev && { ...prev, at: Math.min(Math.max(prev.at + delta, 0), prev.items.length - 1) }); }
+  function advance() { if (session && session.at < session.items.length - 1) move(1); else submit(); }
   function submit() {
     if (!session) return;
     session.items.forEach(({ entry, q }, i) => {
@@ -131,16 +134,18 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
       if (!session || session.done || /INPUT|SELECT|TEXTAREA/.test((event.target as HTMLElement).tagName)) return;
       const choice = "1234".indexOf(event.key);
       if (choice >= 0) pick(choice);
-      else if (event.key === "ArrowRight") move(1);
-      else if (event.key === "ArrowLeft") move(-1);
+      else if (instant && (event.key === "Enter" || event.key === " ") && session.answers[session.at] !== null) { event.preventDefault(); advance(); }
+      else if (!instant && event.key === "ArrowRight") move(1);
+      else if (!instant && event.key === "ArrowLeft") move(-1);
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   });
 
   if (entries.length < 4) return <p className="rounded-xl border border-[var(--border)] p-4">Cần ít nhất 4 thẻ để làm trắc nghiệm.</p>;
+  const toggle = <button type="button" aria-pressed={instant} onClick={() => setInstant(!instant)} className={"min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium" + (instant ? " bg-[var(--brand-soft)] font-bold" : "")}>Chấm ngay</button>;
   const tabs = <div className="flex flex-wrap gap-2" aria-label="Kiểu đề">
-    {modes.map(([id, label]) => <button key={id} type="button" className={"min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium" + (kind === id ? " bg-[var(--brand-soft)] font-bold" : "")} aria-pressed={kind === id} onClick={() => start(id)}>{label}</button>)}
+    {toggle}{modes.map(([id, label]) => <button key={id} type="button" className={"min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium" + (kind === id ? " bg-[var(--brand-soft)] font-bold" : "")} aria-pressed={kind === id} onClick={() => start(id)}>{label}</button>)}
   </div>;
   const big = "min-h-12 rounded-2xl px-6 font-bold";
   if (!current) return <div className="space-y-4">{tabs}
@@ -190,7 +195,7 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
         </div>
         <span className="text-sm font-semibold">Câu {at + 1} / {items.length}</span>
       </div>
-      <div className="flex min-h-56 flex-col items-center justify-center gap-3 rounded-3xl p-5 text-center shadow-md" style={landscape}>
+      <div className="flex min-h-56 flex-col items-center justify-center gap-3 rounded-3xl p-5 text-center shadow-md" style={landscapeFor(entry.topic)}>
         <div className="flex w-full justify-end">
           <button type="button" aria-label="Nghe" className="flex h-11 w-11 items-center justify-center rounded-full bg-white/80" onClick={() => speakGerman(entry.de)}><Volume2 size={20} /></button>
         </div>
@@ -199,10 +204,19 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
       </div>
       <p className="text-lg font-bold">{q.title}</p>
       <div className="grid gap-3 sm:grid-cols-2">
-        {q.options.map((option, i) => <button key={option.label} type="button" lang={q.optionLang} aria-pressed={answers[at] === i} onClick={() => pick(i)}
-          className={"flex min-h-16 items-center gap-3 rounded-2xl border-2 bg-[var(--surface)] px-3 text-left text-lg font-semibold " + (answers[at] === i ? "border-[var(--brand)] bg-[var(--brand-soft)]" : "border-[var(--border)]")}>
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[var(--brand-soft)] font-bold">{letters[i]}</span>{option.label}</button>)}
+        {q.options.map((option, i) => {
+          const shown = instant && answers[at] !== null;
+          const style = shown ? (option.ok ? "border-[var(--ok)] bg-[var(--ok-soft)]" : answers[at] === i ? "border-[var(--bad)] bg-[var(--bad-soft)]" : "border-[var(--border)] opacity-60")
+            : answers[at] === i ? "border-[var(--brand)] bg-[var(--brand-soft)]" : "border-[var(--border)]";
+          return <button key={option.label} type="button" lang={q.optionLang} aria-pressed={answers[at] === i} disabled={shown} onClick={() => pick(i)}
+          className={"flex min-h-16 items-center gap-3 rounded-2xl border-2 bg-[var(--surface)] px-3 text-left text-lg font-semibold " + style}>
+          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[var(--brand-soft)] font-bold">{letters[i]}</span>{option.label}</button>;
+        })}
       </div>
+      {instant ? <div className="flex flex-wrap items-center justify-between gap-3">
+        <p role="status" className="font-bold">{answers[at] === null ? "" : q.options[answers[at]!].ok ? "Chính xác!" : "Đáp án đúng là " + q.options.find((option) => option.ok)?.label}</p>
+        <button type="button" disabled={answers[at] === null} onClick={advance} className={big + " bg-[var(--brand)] text-[var(--surface)] disabled:opacity-40"}>{at === items.length - 1 ? "Xem kết quả" : "Câu tiếp theo"}</button>
+      </div> : <>
       <div className="flex flex-wrap gap-1.5" aria-label="Danh sách câu">
         {items.map((_, i) => <button key={i} type="button" aria-label={"Câu " + (i + 1)} aria-current={i === at} onClick={() => setSession({ ...current, at: i })}
           className={"h-9 w-9 rounded-lg border text-sm font-semibold " + (i === at ? "border-[var(--brand)] bg-[var(--brand)] text-[var(--surface)]" : answers[i] !== null ? "border-[var(--ok)] bg-[var(--ok-soft)]" : "border-[var(--border)]")}>{i + 1}</button>)}
@@ -211,7 +225,7 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
         <button type="button" className={big + " border border-[var(--border)]"} disabled={at === 0} onClick={() => move(-1)}>Câu trước</button>
         <button type="button" className={big + " border border-[var(--border)]"} disabled={at === items.length - 1} onClick={() => move(1)}>Câu sau</button>
         <button type="button" className={big + " ml-auto bg-[var(--brand)] text-[var(--surface)]"} onClick={submit}>Nộp bài và chấm{answered < items.length ? " (" + answered + "/" + items.length + ")" : ""}</button>
-      </div>
+      </div></>}
     </div>
   );
 }

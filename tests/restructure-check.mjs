@@ -29,9 +29,9 @@ try {
   assert.ok(errorNotebook.some((id) => id.startsWith("vocab:gesundheit:")), "chấm Quên phải vào sổ lỗi");
 
   await page.getByRole("button", { name: "Ngẫu nhiên" }).click();
-  await page.getByRole("button", { name: "Cần ôn lại", exact: true }).click();
+  await page.getByRole("button", { name: /^Chưa thuộc/ }).click();
   await page.getByText(/^\d+ \/ \d+$/).first().waitFor();
-  await page.getByRole("button", { name: "Tất cả", exact: true }).click();
+  await page.getByRole("button", { name: /^Tất cả/ }).click();
   await page.goto(base + "/topics/praep-an");
   await page.getByRole("button", { name: /Học riêng nhóm này/ }).first().click();
   let eyeTested = false;
@@ -45,7 +45,7 @@ try {
       await page.getByRole("button", { name: "Ẩn bản dịch ví dụ" }).click();
       assert.equal(await page.locator("p[lang=vi]").count(), before, "bấm mắt lần nữa phải ẩn lại");
       eyeTested = true;
-    } else await page.getByRole("button", { name: "Thẻ sau" }).click();
+    } else await page.getByRole("button", { name: "Đã nhớ" }).click();
   }
   assert.ok(eyeTested, "phải có thẻ có ví dụ để thử nút mắt");
 

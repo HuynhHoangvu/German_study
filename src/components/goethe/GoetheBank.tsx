@@ -3,8 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { day, rateCard, trackWordMistake, useGoetheProgress, wordState } from "@/lib/goetheProgress";
-import { Bookmark, Check, Eye, EyeOff, RefreshCw, Shuffle, Undo2, Volume2, X } from "lucide-react";
-import { landscape } from "./study-ui";
+import { ArrowLeftRight, Bookmark, Check, Eye, EyeOff, RefreshCw, Shuffle, Undo2, Volume2, X } from "lucide-react";
+import { landscapeFor } from "./study-ui";
 import { toggleSaved, useSavedWords } from "@/lib/savedWords";
 import WordQuiz from "./WordQuiz";
 import type { bank } from "@/data/goethe";
@@ -65,10 +65,10 @@ function LexicalList({ entries }: { entries: Entry[] }) {
   );
 }
 
-export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples"> & { kind?: string };
+export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples"> & { kind?: string; topic?: string };
 
-type CardFilter = "all" | "new" | "again" | "known";
-const cardFilters: [CardFilter, string][] = [["all", "Tất cả"], ["new", "Chưa học"], ["again", "Cần ôn lại"], ["known", "Đã thuộc"]];
+type CardFilter = "all" | "todo" | "known";
+const cardFilters: [CardFilter, string][] = [["all", "Tất cả"], ["todo", "Chưa thuộc"], ["known", "Đã thuộc"]];
 
 function shuffled<T>(list: T[]) {
   const copy = [...list];
@@ -100,7 +100,7 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
     setRandom(nextRandom);
     const matches = (item: CardEntry) => {
       const state = wordState(reviews[item.id]);
-      return nextFilter === "all" || (nextFilter === "new" ? state === "new" : nextFilter === "known" ? state === "known" : state === "learning");
+      return nextFilter === "all" || (nextFilter === "known" ? state === "known" : state !== "known");
     };
     const list = source.filter(matches);
     setQueue(nextFilter === "all" && !nextRandom ? null : nextRandom ? shuffled(list) : list);
@@ -145,7 +145,6 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
   });
   const tab = "flex min-h-11 items-center gap-2 rounded-full px-4 font-semibold border border-[var(--border)]";
   const round = "flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--surface)]";
-  const chip = "min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium";
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2" aria-label="Kiểu học">
@@ -153,6 +152,17 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
         <button type="button" className={tab + (quiz ? " bg-[var(--brand)] text-[var(--surface)]" : "")} aria-pressed={quiz} onClick={() => setQuiz(true)}>Trắc nghiệm</button>
         {onOpenSaved && <button type="button" className={tab + " ml-auto"} onClick={onOpenSaved}><Bookmark size={18} />Từ đã lưu <span className="rounded-full bg-[var(--brand-soft)] px-2 text-sm">{saved.length}</span></button>}
       </div>
+      {!quiz && <div className="flex items-center gap-2" aria-label="Lọc thẻ">
+        <div className="flex grow rounded-full border border-[var(--border)] p-1">
+          {cardFilters.map(([id, label]) => {
+            const count = id === "all" ? source.length : source.filter((item) => (wordState(reviews[item.id]) === "known") === (id === "known")).length;
+            return <button key={id} type="button" aria-pressed={filter === id} onClick={() => rebuild(id, random)}
+              className={"min-h-9 grow rounded-full px-3 text-sm font-semibold " + (filter === id ? "bg-[var(--brand)] text-[var(--surface)]" : "")}>{label} <span className="opacity-70">{count}</span></button>;
+          })}
+        </div>
+        <button type="button" aria-pressed={reverse} aria-label={reverse ? "Đang học Việt sang Đức" : "Đang học Đức sang Việt"} onClick={() => { setReverse(!reverse); setFlipped(false); }}
+          className="flex min-h-11 items-center gap-1 rounded-full border border-[var(--border)] px-3 text-sm font-semibold"><ArrowLeftRight size={16} />{reverse ? "Việt → Đức" : "Đức → Việt"}</button>
+      </div>}
       {quiz ? <WordQuiz key={entries.length + ":" + filter + random} entries={entries} /> : !entry
         ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Không có thẻ nào ở mục này. Chọn mục khác ở dưới.</p> : <>
       <div className="flex items-center gap-3">
@@ -163,7 +173,7 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
       </div>
       <div role="button" tabIndex={0} aria-label="Bấm để lật thẻ" onClick={() => setFlipped(!flipped)}
         onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); setFlipped(!flipped); } }}
-        style={landscape}
+        style={landscapeFor(entry.topic)}
         className="relative flex min-h-[22rem] cursor-pointer flex-col items-center justify-start rounded-3xl p-5 text-center shadow-md sm:min-h-[26rem]">
         <div className="flex w-full items-center justify-between">
           <span className="rounded-full bg-white/70 px-3 py-1 text-sm font-semibold">{showGerman ? "Tiếng Đức" : "Tiếng Việt"} · {flipped ? "Đáp án" : "Câu hỏi"}</span>
@@ -196,12 +206,6 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
         <button type="button" onClick={() => grade(false)} className="flex min-h-14 grow items-center justify-center gap-2 rounded-2xl border-2 border-[var(--bad)] bg-[var(--bad-soft)] font-bold text-[var(--bad)]"><X size={20} />Chưa nhớ</button>
         <button type="button" onClick={() => grade(true)} className="flex min-h-14 grow items-center justify-center gap-2 rounded-2xl bg-[var(--ok)] font-bold text-white"><Check size={20} />Đã nhớ</button>
         <button type="button" aria-label="Ngẫu nhiên" aria-pressed={random} className={round + (random ? " bg-[var(--brand)] text-[var(--surface)]" : "")} onClick={() => rebuild(filter, !random)}><Shuffle size={20} /></button>
-      </div>
-      <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Tuỳ chọn thẻ">
-        <button type="button" className={chip} onClick={() => go(index + 1)}>Thẻ sau</button>
-        <button type="button" className={chip} aria-pressed={!reverse} onClick={() => { setReverse(!reverse); setFlipped(false); }}>{reverse ? "Việt → Đức" : "Đức → Việt"}</button>
-        {cardFilters.map(([id, label]) => <button key={id} type="button" aria-pressed={filter === id} onClick={() => rebuild(id, random)}
-          className={chip + (filter === id ? " bg-[var(--brand-soft)] font-bold" : "")}>{label}</button>)}
       </div>
       {audioError && <p role="status" className="text-center">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
       </>}
