@@ -14,7 +14,7 @@ export function GET() {
   }).map(({ entry, theme }) => ({
     i: entry.id, d: entry.de, v: entry.vi, k: entry.kind, t: theme.id,
     ...(entry.status === "unverified" ? { u: 1 } : {}),
-    ...(entry.examples?.[0] ? { e: entry.examples[0].de, ev: entry.examples[0].vi } : {}),
+    ...(entry.examples?.[0] ? { e: entry.examples[0].de, ev: entry.examples[0].vi, ...(entry.examples[0].ai ? { ea: 1 } : {}) } : {}),
     ...(entry.grammar ? { g: entry.grammar } : {}),
   }));
   const themesDe = Object.fromEntries(bank.themes.map((theme) => [theme.id, theme.de]));

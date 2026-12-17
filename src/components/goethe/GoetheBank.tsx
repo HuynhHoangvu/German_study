@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { day, rateCard, trackWordMistake, useGoetheProgress, wordState, type Rating } from "@/lib/goetheProgress";
 import { Eye, EyeOff } from "lucide-react";
 import type { bank } from "@/data/goethe";
@@ -117,8 +117,29 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
   }
   const showGerman = reverse ? flipped : !flipped;
   const example = entry?.examples?.[0];
+  useEffect(() => {
+    // Phím tắt: ← → đổi thẻ, P nghe, 1-4 chấm (sau khi lật)
+    function onKey(event: KeyboardEvent) {
+      const target = event.target as HTMLElement;
+      if (!entry || /INPUT|SELECT|TEXTAREA/.test(target.tagName) || event.ctrlKey || event.metaKey) return;
+      if (event.key === "ArrowRight") go(index + 1);
+      else if (event.key === "ArrowLeft") go(index - 1);
+      else if (event.key.toLowerCase() === "p") listen();
+      else if (flipped && "1234".includes(event.key)) {
+        const rating = (["Again", "Hard", "Good", "Easy"] as Rating[])["1234".indexOf(event.key)];
+        rateCard(entry.id, rating);
+        trackWordMistake(entry.id, entry, rating === "Good" || rating === "Easy");
+        go(index + 1);
+      }
+    }
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  });
   return (
     <div className="space-y-4">
+      {entry && <div className="h-2 overflow-hidden rounded-full bg-[var(--border)]" role="progressbar" aria-label="Tiến độ phiên học" aria-valuemin={1} aria-valuemax={entries.length} aria-valuenow={index + 1}>
+        <div className="h-full rounded-full bg-[var(--brand)] transition-all" style={{ width: ((index + 1) / entries.length) * 100 + "%" }} />
+      </div>}
       <div className="flex flex-wrap items-center gap-2">
         <button className={button} type="button" aria-pressed={!reverse} onClick={() => { setReverse(false); setFlipped(false); }}>Đức → Việt</button>
         <button className={button} type="button" aria-pressed={reverse} onClick={() => { setReverse(true); setFlipped(false); }}>Việt → Đức</button>
@@ -145,8 +166,9 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
             </button>}
           </div>
           {showTranslation && example.vi && <p lang="vi" className="mt-2 text-neutral-500">{example.vi}</p>}
+          {example.ai && <p className="mt-2 text-xs text-neutral-500">Ví dụ do AI viết, chưa được kiểm chứng.</p>}
         </div>}
-        <span className="mt-6 text-sm opacity-70">Bấm vào thẻ để lật</span>
+        <span className="mt-6 text-sm opacity-70">Bấm vào thẻ để lật · ← → đổi thẻ · P nghe{flipped ? " · 1-4 chấm" : ""}</span>
       </div>
       <div className="flex items-center justify-center gap-3">
         <button className={button} type="button" aria-label="Thẻ trước" onClick={() => go(index - 1)}>‹</button>

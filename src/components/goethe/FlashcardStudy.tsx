@@ -11,7 +11,7 @@ const LAST = "german-study:flashcard-last:v1";
 const noop = () => () => {};
 const readLast = () => window.localStorage.getItem(LAST);
 
-type Source = { themes: Record<string, string>; themesDe: Record<string, string>; words: { i: string; d: string; v: string; t: string; g?: string; e?: string; ev?: string }[] };
+type Source = { themes: Record<string, string>; themesDe: Record<string, string>; words: { i: string; d: string; v: string; t: string; g?: string; e?: string; ev?: string; ea?: 1 }[] };
 
 export default function FlashcardStudy({ initial }: { initial?: string }) {
   const [source, setSource] = useState<Source | null>(null);
@@ -22,7 +22,7 @@ export default function FlashcardStudy({ initial }: { initial?: string }) {
   const decks = useMemo<Deck[]>(() => source ? Object.keys(source.themes).map((id) => ({
     id, vi: source.themes[id], de: source.themesDe[id],
     entries: source.words.filter((word) => word.t === id).map((word) => ({
-      id: word.i, de: word.d, vi: word.v, grammar: word.g, examples: word.e ? [{ de: word.e, vi: word.ev }] : undefined,
+      id: word.i, de: word.d, vi: word.v, grammar: word.g, examples: word.e ? [{ de: word.e, vi: word.ev, ai: !!word.ea }] : undefined,
     })),
   })) : [], [source]);
   if (failed) return <p role="alert" className="rounded-xl border border-[var(--border)] p-4">Không tải được thẻ. Tải lại trang để thử lại.</p>;

@@ -1,4 +1,5 @@
 import { expansionEntries, expansionRedemittel } from "./expansion";
+import writtenExamples from "./examples.json";
 import { topics, getTopic } from "../topics";
 import type { VocabNode } from "../../types/topic";
 import { wortGruppen } from "../wortUpgrade";
@@ -47,7 +48,7 @@ type Entry = {
   grammar?: string;
   definition?: string;
   related?: string[];
-  examples?: { de: string; vi?: string }[];
+  examples?: { de: string; vi?: string; ai?: boolean }[];
   path?: string[];
   tier?: "core";
   article?: string | null;
@@ -155,7 +156,10 @@ const themes = themeRows.split("\n").map((row) => {
     ...expansionFor(id),
     { id: id + ":collocation", kind: "verbPhrase" as const, ...bilingual(collocation), source: "goethe/themes" },
     ...inherited(id).filter((entry) => !entry.path?.includes("Aktuelle Trend-Themen")),
-  ], (entry) => entry.de);
+  ], (entry) => entry.de).map((entry): Entry => {
+    const written = (writtenExamples as unknown as Record<string, [string, string]>)[entry.id];
+    return entry.examples?.length || !written ? entry : { ...entry, examples: [{ de: written[0], vi: written[1], ai: true }] };
+  });
   const sourceTopics = handoff.topics.filter((item) => rawTopicIds.includes(item.id));
   return { id, de, vi, subtopics, question, ideas, entries, existingMindmap: !!getTopic(id), sourceTopics };
 });
