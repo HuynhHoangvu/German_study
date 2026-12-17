@@ -18,7 +18,7 @@ for (const w of src) {
   if (!w.meaning_vi?.length || have.has(norm(w.de))) { dup++; continue; }
   have.add(norm(w.de));
   const id = "exp:flashcart-b2:" + String(++i).padStart(3, "0");
-  rows.push({ id, topic_id: topic, kind: kindMap[w.pos] ?? "noun", display_de: w.de, lemma_de: w.lemma, vi: w.meaning_vi.join("; "),
+  rows.push({ id, topic_id: topic, kind: kindMap[w.pos] ?? "noun", display_de: w.de, lemma_de: w.lemma, vi: w.meaning_vi.join("; ").replace(/đ\uFFFD+ờng/g, "đường"),
     article: w.article || null, plural_de: w.plural || null, plural_status: null, preposition_de: null, governed_case: null,
     source_id: "flashcart-handoff", verification_status: "unverified" });
   if (w.example_de && w.example_vi) ex[id] = [w.example_de, w.example_vi];

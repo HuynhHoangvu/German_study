@@ -65,7 +65,7 @@ function LexicalList({ entries }: { entries: Entry[] }) {
   );
 }
 
-export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples">;
+export type CardEntry = Pick<Entry, "id" | "de" | "vi" | "grammar" | "examples"> & { kind?: string };
 
 type CardFilter = "all" | "new" | "again" | "known";
 const cardFilters: [CardFilter, string][] = [["all", "Tất cả"], ["new", "Chưa học"], ["again", "Cần ôn lại"], ["known", "Đã thuộc"]];
@@ -197,21 +197,12 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
         <button type="button" onClick={() => grade(true)} className="flex min-h-14 grow items-center justify-center gap-2 rounded-2xl bg-[var(--ok)] font-bold text-white"><Check size={20} />Đã nhớ</button>
         <button type="button" aria-label="Ngẫu nhiên" aria-pressed={random} className={round + (random ? " bg-[var(--brand)] text-[var(--surface)]" : "")} onClick={() => rebuild(filter, !random)}><Shuffle size={20} /></button>
       </div>
-      <p className="hidden flex-wrap items-center justify-center gap-x-5 gap-y-1 text-sm opacity-80 sm:flex">
-        <span><kbd className="rounded border border-[var(--border)] px-1.5">←</kbd> Chưa nhớ</span>
-        <span><kbd className="rounded border border-[var(--border)] px-1.5">Space</kbd> Lật thẻ</span>
-        <span><kbd className="rounded border border-[var(--border)] px-1.5">→</kbd> Đã nhớ</span>
-        <span><kbd className="rounded border border-[var(--border)] px-1.5">P</kbd> Nghe</span>
-        <span><kbd className="rounded border border-[var(--border)] px-1.5">S</kbd> Lưu</span>
-        <span><kbd className="rounded border border-[var(--border)] px-1.5">T</kbd> Dịch ví dụ</span>
-      </p>
       <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Tuỳ chọn thẻ">
         <button type="button" className={chip} onClick={() => go(index + 1)}>Thẻ sau</button>
         <button type="button" className={chip} aria-pressed={!reverse} onClick={() => { setReverse(!reverse); setFlipped(false); }}>{reverse ? "Việt → Đức" : "Đức → Việt"}</button>
         {cardFilters.map(([id, label]) => <button key={id} type="button" aria-pressed={filter === id} onClick={() => rebuild(id, random)}
           className={chip + (filter === id ? " bg-[var(--brand-soft)] font-bold" : "")}>{label}</button>)}
       </div>
-      {reviews[entry.id] && <p role="status" className="text-center text-sm">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
       {audioError && <p role="status" className="text-center">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
       </>}
     </div>
