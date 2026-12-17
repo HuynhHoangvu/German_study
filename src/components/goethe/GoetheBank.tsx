@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 import { day, rateCard, trackWordMistake, useGoetheProgress, wordState, type Rating } from "@/lib/goetheProgress";
 import { Eye, EyeOff } from "lucide-react";
+import WordQuiz from "./WordQuiz";
 import type { bank } from "@/data/goethe";
 import { isSpeechSupported, speakGerman } from "@/lib/speech";
 
@@ -84,6 +85,7 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
   const [audioError, setAudioError] = useState(false);
   const [filter, setFilter] = useState<CardFilter>("all");
   const [random, setRandom] = useState(false);
+  const [quiz, setQuiz] = useState(false);
   const [queue, setQueue] = useState<CardEntry[] | null>(null);
   const { reviews } = useGoetheProgress();
   const entries = queue ?? source;
@@ -137,6 +139,11 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
   });
   return (
     <div className="space-y-4">
+      <div className="flex gap-2" aria-label="Kiểu học">
+        <button type="button" className={button} aria-pressed={!quiz} onClick={() => setQuiz(false)}>Thẻ</button>
+        <button type="button" className={button} aria-pressed={quiz} onClick={() => setQuiz(true)}>Trắc nghiệm</button>
+      </div>
+      {quiz ? <WordQuiz key={entries.length + ":" + filter + random} entries={entries} /> : <>
       {entry && <div className="h-2 overflow-hidden rounded-full bg-[var(--border)]" role="progressbar" aria-label="Tiến độ phiên học" aria-valuemin={1} aria-valuemax={entries.length} aria-valuenow={index + 1}>
         <div className="h-full rounded-full bg-[var(--brand)] transition-all" style={{ width: ((index + 1) / entries.length) * 100 + "%" }} />
       </div>}
@@ -187,6 +194,7 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
       </div>}
       {reviews[entry.id] && <p role="status" className="text-center text-sm">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
       {audioError && <p role="status" className="text-center">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
+      </>}
       </>}
     </div>
   );
