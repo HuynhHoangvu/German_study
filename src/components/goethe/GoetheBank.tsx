@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { day, rateCard, trackWordMistake, useGoetheProgress, wordState, type Rating } from "@/lib/goetheProgress";
-import { Bookmark, Eye, EyeOff } from "lucide-react";
+import { day, rateCard, trackWordMistake, useGoetheProgress, wordState } from "@/lib/goetheProgress";
+import { Bookmark, Check, Eye, EyeOff, RefreshCw, Shuffle, Undo2, Volume2, X } from "lucide-react";
+import { landscape } from "./study-ui";
 import { toggleSaved, useSavedWords } from "@/lib/savedWords";
 import WordQuiz from "./WordQuiz";
 import type { bank } from "@/data/goethe";
@@ -78,7 +79,7 @@ function shuffled<T>(list: T[]) {
   return copy;
 }
 
-export function Cards({ entries: source, startAt = 0, onPosition }: { entries: CardEntry[]; startAt?: number; onPosition?: (index: number) => void }) {
+export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }: { entries: CardEntry[]; startAt?: number; onPosition?: (index: number) => void; onOpenSaved?: () => void }) {
   const [index, setIndex] = useState(startAt);
   const [flipped, setFlipped] = useState(false);
   const [reverse, setReverse] = useState(false);
@@ -119,90 +120,97 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
     if (isSpeechSupported()) speakGerman(entry.de);
     else setAudioError(true);
   }
+  function grade(remembered: boolean) {
+    rateCard(entry.id, remembered ? "Good" : "Again");
+    trackWordMistake(entry.id, entry, remembered);
+    go(index + 1);
+  }
   const showGerman = reverse ? flipped : !flipped;
   const example = entry?.examples?.[0];
+  const isSaved = !!entry && saved.includes(entry.id);
   useEffect(() => {
-    // Phím tắt: ← → đổi thẻ, P nghe, 1-4 chấm (sau khi lật)
+    // Phím tắt: Space lật, ← chưa nhớ, → đã nhớ, P nghe, S lưu
     function onKey(event: KeyboardEvent) {
       const target = event.target as HTMLElement;
-      if (!entry || /INPUT|SELECT|TEXTAREA/.test(target.tagName) || event.ctrlKey || event.metaKey) return;
-      if (event.key === "ArrowRight") go(index + 1);
-      else if (event.key === "ArrowLeft") go(index - 1);
+      if (quiz || !entry || /INPUT|SELECT|TEXTAREA|BUTTON/.test(target.tagName) && event.key === " " || /INPUT|SELECT|TEXTAREA/.test(target.tagName) || event.ctrlKey || event.metaKey) return;
+      if (event.key === " ") { event.preventDefault(); setFlipped(!flipped); }
+      else if (event.key === "ArrowRight") grade(true);
+      else if (event.key === "ArrowLeft") grade(false);
       else if (event.key.toLowerCase() === "p") listen();
       else if (event.key.toLowerCase() === "s") toggleSaved(entry.id);
-      else if (flipped && "1234".includes(event.key)) {
-        const rating = (["Again", "Hard", "Good", "Easy"] as Rating[])["1234".indexOf(event.key)];
-        rateCard(entry.id, rating);
-        trackWordMistake(entry.id, entry, rating === "Good" || rating === "Easy");
-        go(index + 1);
-      }
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
   });
+  const tab = "flex min-h-11 items-center gap-2 rounded-full px-4 font-semibold border border-[var(--border)]";
+  const round = "flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-[var(--border)] bg-[var(--surface)]";
+  const chip = "min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium";
   return (
     <div className="space-y-4">
-      <div className="flex gap-2" aria-label="Kiểu học">
-        <button type="button" className={button} aria-pressed={!quiz} onClick={() => setQuiz(false)}>Thẻ</button>
-        <button type="button" className={button} aria-pressed={quiz} onClick={() => setQuiz(true)}>Trắc nghiệm</button>
+      <div className="flex flex-wrap items-center gap-2" aria-label="Kiểu học">
+        <button type="button" className={tab + (!quiz ? " bg-[var(--brand)] text-[var(--surface)]" : "")} aria-pressed={!quiz} onClick={() => setQuiz(false)}>Flashcard</button>
+        <button type="button" className={tab + (quiz ? " bg-[var(--brand)] text-[var(--surface)]" : "")} aria-pressed={quiz} onClick={() => setQuiz(true)}>Trắc nghiệm</button>
+        {onOpenSaved && <button type="button" className={tab + " ml-auto"} onClick={onOpenSaved}><Bookmark size={18} />Từ đã lưu <span className="rounded-full bg-[var(--brand-soft)] px-2 text-sm">{saved.length}</span></button>}
       </div>
-      {quiz ? <WordQuiz key={entries.length + ":" + filter + random} entries={entries} /> : <>
-      {entry && <div className="h-2 overflow-hidden rounded-full bg-[var(--border)]" role="progressbar" aria-label="Tiến độ phiên học" aria-valuemin={1} aria-valuemax={entries.length} aria-valuenow={index + 1}>
-        <div className="h-full rounded-full bg-[var(--brand)] transition-all" style={{ width: ((index + 1) / entries.length) * 100 + "%" }} />
-      </div>}
-      <div className="flex flex-wrap items-center gap-2">
-        <button className={button} type="button" aria-pressed={!reverse} onClick={() => { setReverse(false); setFlipped(false); }}>Đức → Việt</button>
-        <button className={button} type="button" aria-pressed={reverse} onClick={() => { setReverse(true); setFlipped(false); }}>Việt → Đức</button>
-        <button className={button} type="button" aria-pressed={random} onClick={() => rebuild(filter, !random)}>Ngẫu nhiên</button>
+      {quiz ? <WordQuiz key={entries.length + ":" + filter + random} entries={entries} /> : !entry
+        ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Không có thẻ nào ở mục này. Chọn mục khác ở dưới.</p> : <>
+      <div className="flex items-center gap-3">
+        <div className="h-2.5 grow overflow-hidden rounded-full bg-[var(--border)]" role="progressbar" aria-label="Tiến độ phiên học" aria-valuemin={1} aria-valuemax={entries.length} aria-valuenow={index + 1}>
+          <div className="h-full rounded-full bg-[var(--ok)] transition-all" style={{ width: ((index + 1) / entries.length) * 100 + "%" }} />
+        </div>
+        <span className="text-sm font-semibold">Thẻ <span>{index + 1} / {entries.length}</span></span>
       </div>
-      <div className="flex flex-wrap items-center gap-2" aria-label="Lọc thẻ để ôn">
-        {cardFilters.map(([id, label]) => <button key={id} type="button" aria-pressed={filter === id} onClick={() => rebuild(id, random)}
-          className="min-h-11 rounded-full border border-[var(--border)] px-4 text-sm font-semibold">{label}</button>)}
-      </div>
-      {!entry ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Không có thẻ nào ở mục này. Chọn mục khác ở trên.</p> : <>
       <div role="button" tabIndex={0} aria-label="Bấm để lật thẻ" onClick={() => setFlipped(!flipped)}
-        onKeyDown={(event) => { if (event.key === " " || event.key === "Enter") { event.preventDefault(); setFlipped(!flipped); } }}
-        className="relative flex min-h-72 cursor-pointer flex-col items-center justify-center rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center shadow-sm">
-        <button type="button" aria-pressed={saved.includes(entry.id)} aria-label={saved.includes(entry.id) ? "Bỏ lưu từ" : "Lưu từ"}
-          onClick={(event) => { event.stopPropagation(); toggleSaved(entry.id); }}
-          className="absolute right-3 top-3 flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border)]">
-          <Bookmark size={20} fill={saved.includes(entry.id) ? "currentColor" : "none"} />
-        </button>
-        <span className="mb-4 rounded-full bg-[var(--brand-soft)] px-3 py-1 text-xs font-bold uppercase tracking-wide">{flipped ? "Đáp án" : "Câu hỏi"}</span>
-        <p lang={showGerman ? "de" : "vi"} className="text-3xl font-bold">{showGerman ? entry.de : entry.vi}</p>
-        {flipped && entry.grammar && <p className="mt-3">{entry.grammar}</p>}
-        {flipped && example && <div className="mt-4 w-full border-t border-[var(--border)] pt-3">
-          <div className="flex items-start justify-center gap-2">
-            <p lang="de">{example.de}</p>
-            {example.vi && <button type="button" aria-pressed={showTranslation} aria-label={showTranslation ? "Ẩn bản dịch ví dụ" : "Xem bản dịch ví dụ"}
-              onClick={(event) => { event.stopPropagation(); setShowTranslation(!showTranslation); }}
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-[var(--border)]">
-              {showTranslation ? <EyeOff size={18} /> : <Eye size={18} />}
-            </button>}
-          </div>
-          {showTranslation && example.vi && <p lang="vi" className="mt-2 text-neutral-500">{example.vi}</p>}
-          {example.ai && <p className="mt-2 text-xs text-neutral-500">Ví dụ do AI viết, chưa được kiểm chứng.</p>}
-        </div>}
-        <span className="mt-6 text-sm opacity-70">Bấm vào thẻ để lật · ← → đổi thẻ · P nghe · S lưu{flipped ? " · 1-4 chấm" : ""}</span>
+        onKeyDown={(event) => { if (event.key === "Enter") { event.preventDefault(); setFlipped(!flipped); } }}
+        style={landscape}
+        className="relative flex min-h-[22rem] cursor-pointer flex-col items-center justify-start rounded-3xl p-5 text-center shadow-md sm:min-h-[26rem]">
+        <div className="flex w-full items-center justify-between">
+          <span className="rounded-full bg-white/70 px-3 py-1 text-sm font-semibold">{showGerman ? "Tiếng Đức" : "Tiếng Việt"} · {flipped ? "Đáp án" : "Câu hỏi"}</span>
+          <span className="flex gap-2">
+            <button type="button" aria-label="Nghe" onClick={(event) => { event.stopPropagation(); listen(); }} className="flex h-11 w-11 items-center justify-center rounded-full bg-white/80"><Volume2 size={20} /></button>
+            <button type="button" aria-pressed={isSaved} aria-label={isSaved ? "Bỏ lưu từ" : "Lưu từ"} onClick={(event) => { event.stopPropagation(); toggleSaved(entry.id); }}
+              className="flex h-11 w-11 items-center justify-center rounded-full bg-white/80"><Bookmark size={20} fill={isSaved ? "currentColor" : "none"} /></button>
+          </span>
+        </div>
+        <div className="flex w-full grow flex-col items-center justify-center gap-2 py-4">
+          <p lang={showGerman ? "de" : "vi"} className="text-4xl font-extrabold sm:text-5xl">{showGerman ? entry.de : entry.vi}</p>
+          {flipped && entry.grammar && <p className="font-medium">{entry.grammar}</p>}
+          {flipped && example && <div className="mt-3 w-full max-w-lg rounded-2xl bg-white/75 p-3">
+            <div className="flex items-start justify-center gap-2">
+              <p lang="de">{example.de}</p>
+              {example.vi && <button type="button" aria-pressed={showTranslation} aria-label={showTranslation ? "Ẩn bản dịch ví dụ" : "Xem bản dịch ví dụ"}
+                onClick={(event) => { event.stopPropagation(); setShowTranslation(!showTranslation); }}
+                className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-white/80">
+                {showTranslation ? <EyeOff size={18} /> : <Eye size={18} />}
+              </button>}
+            </div>
+            {showTranslation && example.vi && <p lang="vi" className="mt-2">{example.vi}</p>}
+            {example.ai && <p className="mt-2 text-xs">Ví dụ do AI viết, chưa được kiểm chứng.</p>}
+          </div>}
+        </div>
+        {!flipped && <span className="mb-2 flex items-center gap-2 rounded-full bg-white/85 px-5 py-2.5 font-semibold"><RefreshCw size={18} />Lật thẻ</span>}
       </div>
-      <div className="flex items-center justify-center gap-3">
-        <button className={button} type="button" aria-label="Thẻ trước" onClick={() => go(index - 1)}>‹</button>
-        <span className="min-w-20 text-center font-semibold">{index + 1} / {entries.length}</span>
-        <button className={button} type="button" aria-label="Thẻ sau" onClick={() => go(index + 1)}>›</button>
-        <button className={button} type="button" onClick={listen}>Nghe</button>
+      <div className="flex items-center gap-3">
+        <button type="button" aria-label="Thẻ trước" className={round} onClick={() => go(index - 1)}><Undo2 size={20} /></button>
+        <button type="button" onClick={() => grade(false)} className="flex min-h-14 grow items-center justify-center gap-2 rounded-2xl border-2 border-[var(--bad)] bg-[var(--bad-soft)] font-bold text-[var(--bad)]"><X size={20} />Chưa nhớ</button>
+        <button type="button" onClick={() => grade(true)} className="flex min-h-14 grow items-center justify-center gap-2 rounded-2xl bg-[var(--ok)] font-bold text-white"><Check size={20} />Đã nhớ</button>
+        <button type="button" aria-label="Ngẫu nhiên" aria-pressed={random} className={round + (random ? " bg-[var(--brand)] text-[var(--surface)]" : "")} onClick={() => rebuild(filter, !random)}><Shuffle size={20} /></button>
       </div>
-      {flipped && <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Lập lịch ôn">
-        {([["Again", "Quên"], ["Hard", "Khó"], ["Good", "Nhớ"], ["Easy", "Dễ"]] as [Rating, string][]).map(([rating, label]) =>
-          <button key={rating} type="button" className={button} onClick={() => {
-            rateCard(entry.id, rating);
-            trackWordMistake(entry.id, entry, rating === "Good" || rating === "Easy");
-            go(index + 1);
-          }}>{label}</button>
-        )}
-      </div>}
+      <p className="hidden flex-wrap items-center justify-center gap-x-5 gap-y-1 text-sm opacity-80 sm:flex">
+        <span><kbd className="rounded border border-[var(--border)] px-1.5">←</kbd> Chưa nhớ</span>
+        <span><kbd className="rounded border border-[var(--border)] px-1.5">Space</kbd> Lật thẻ</span>
+        <span><kbd className="rounded border border-[var(--border)] px-1.5">→</kbd> Đã nhớ</span>
+        <span><kbd className="rounded border border-[var(--border)] px-1.5">P</kbd> Nghe</span>
+        <span><kbd className="rounded border border-[var(--border)] px-1.5">S</kbd> Lưu</span>
+      </p>
+      <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Tuỳ chọn thẻ">
+        <button type="button" className={chip} onClick={() => go(index + 1)}>Thẻ sau</button>
+        <button type="button" className={chip} aria-pressed={!reverse} onClick={() => { setReverse(!reverse); setFlipped(false); }}>{reverse ? "Việt → Đức" : "Đức → Việt"}</button>
+        {cardFilters.map(([id, label]) => <button key={id} type="button" aria-pressed={filter === id} onClick={() => rebuild(id, random)}
+          className={chip + (filter === id ? " bg-[var(--brand-soft)] font-bold" : "")}>{label}</button>)}
+      </div>
       {reviews[entry.id] && <p role="status" className="text-center text-sm">Lần ôn tiếp theo: {reviews[entry.id].due}</p>}
       {audioError && <p role="status" className="text-center">Trình duyệt này chưa hỗ trợ đọc thành tiếng.</p>}
-      </>}
       </>}
     </div>
   );

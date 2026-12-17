@@ -36,8 +36,8 @@ async function run() {
     await page.goto(base + "/flashcard?chu-de=wissenschaft");
     await page.getByRole("heading", { name: "Flashcard" }).waitFor();
     await page.getByRole("button", { name: "Bấm để lật thẻ" }).click();
-    await page.getByText("Đáp án", { exact: true }).waitFor();
-    await page.getByRole("button", { name: "Nhớ", exact: true }).click();
+    await page.getByText(/Đáp án/).waitFor();
+    await page.getByRole("button", { name: "Đã nhớ", exact: true }).click();
     await page.getByText("2 /", { exact: false }).waitFor();
 
     await page.goto(base + "/goethe-b2/de-thi");

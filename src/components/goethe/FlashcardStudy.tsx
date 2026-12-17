@@ -75,7 +75,7 @@ function Study({ decks, initial }: { decks: Deck[]; initial?: string }) {
       </div>
       {entries.length === 0
         ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">{choice === "saved" ? "Chưa lưu từ nào. Bấm biểu tượng dấu trang trên thẻ để lưu." : choice === "weak" ? "Chưa có thẻ nào bạn chấm Quên hoặc Khó. Học một bộ thẻ trước rồi quay lại đây." : "Chưa có thẻ đến hạn. Chọn một bộ thẻ khác để học thẻ mới."}</p>
-        : <Cards key={choice} entries={entries} startAt={start}
+        : <Cards key={choice} entries={entries} startAt={start} onOpenSaved={() => pick("saved")}
           onPosition={(index) => setResume({ flashcard: { deck: choice!, deckLabel: label, index, total: entries.length } })} />}
     </div>;
   }

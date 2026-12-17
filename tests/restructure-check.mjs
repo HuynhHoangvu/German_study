@@ -24,7 +24,7 @@ try {
 
   await page.getByRole("button", { name: /Học riêng nhóm này/ }).first().click();
   await page.getByRole("button", { name: "Bấm để lật thẻ" }).click();
-  await page.getByRole("button", { name: "Quên", exact: true }).click();
+  await page.getByRole("button", { name: "Chưa nhớ", exact: true }).click();
   const errorNotebook = await page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("deutsch-mindmap:goethe-b2:v1")).errors));
   assert.ok(errorNotebook.some((id) => id.startsWith("vocab:gesundheit:")), "chấm Quên phải vào sổ lỗi");
 
