@@ -3,7 +3,8 @@
 import Link from "next/link";
 import { useEffect, useState } from "react";
 import { day, rateCard, trackWordMistake, useGoetheProgress, wordState, type Rating } from "@/lib/goetheProgress";
-import { Eye, EyeOff } from "lucide-react";
+import { Bookmark, Eye, EyeOff } from "lucide-react";
+import { toggleSaved, useSavedWords } from "@/lib/savedWords";
 import WordQuiz from "./WordQuiz";
 import type { bank } from "@/data/goethe";
 import { isSpeechSupported, speakGerman } from "@/lib/speech";
@@ -88,6 +89,7 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
   const [quiz, setQuiz] = useState(false);
   const [queue, setQueue] = useState<CardEntry[] | null>(null);
   const { reviews } = useGoetheProgress();
+  const saved = useSavedWords();
   const entries = queue ?? source;
   const entry = entries[index];
   const custom = queue !== null;
@@ -127,6 +129,7 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
       if (event.key === "ArrowRight") go(index + 1);
       else if (event.key === "ArrowLeft") go(index - 1);
       else if (event.key.toLowerCase() === "p") listen();
+      else if (event.key.toLowerCase() === "s") toggleSaved(entry.id);
       else if (flipped && "1234".includes(event.key)) {
         const rating = (["Again", "Hard", "Good", "Easy"] as Rating[])["1234".indexOf(event.key)];
         rateCard(entry.id, rating);
@@ -159,7 +162,12 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
       {!entry ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Không có thẻ nào ở mục này. Chọn mục khác ở trên.</p> : <>
       <div role="button" tabIndex={0} aria-label="Bấm để lật thẻ" onClick={() => setFlipped(!flipped)}
         onKeyDown={(event) => { if (event.key === " " || event.key === "Enter") { event.preventDefault(); setFlipped(!flipped); } }}
-        className="flex min-h-72 cursor-pointer flex-col items-center justify-center rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center shadow-sm">
+        className="relative flex min-h-72 cursor-pointer flex-col items-center justify-center rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-6 text-center shadow-sm">
+        <button type="button" aria-pressed={saved.includes(entry.id)} aria-label={saved.includes(entry.id) ? "Bỏ lưu từ" : "Lưu từ"}
+          onClick={(event) => { event.stopPropagation(); toggleSaved(entry.id); }}
+          className="absolute right-3 top-3 flex h-11 w-11 items-center justify-center rounded-full border border-[var(--border)]">
+          <Bookmark size={20} fill={saved.includes(entry.id) ? "currentColor" : "none"} />
+        </button>
         <span className="mb-4 rounded-full bg-[var(--brand-soft)] px-3 py-1 text-xs font-bold uppercase tracking-wide">{flipped ? "Đáp án" : "Câu hỏi"}</span>
         <p lang={showGerman ? "de" : "vi"} className="text-3xl font-bold">{showGerman ? entry.de : entry.vi}</p>
         {flipped && entry.grammar && <p className="mt-3">{entry.grammar}</p>}
@@ -175,7 +183,7 @@ export function Cards({ entries: source, startAt = 0, onPosition }: { entries: C
           {showTranslation && example.vi && <p lang="vi" className="mt-2 text-neutral-500">{example.vi}</p>}
           {example.ai && <p className="mt-2 text-xs text-neutral-500">Ví dụ do AI viết, chưa được kiểm chứng.</p>}
         </div>}
-        <span className="mt-6 text-sm opacity-70">Bấm vào thẻ để lật · ← → đổi thẻ · P nghe{flipped ? " · 1-4 chấm" : ""}</span>
+        <span className="mt-6 text-sm opacity-70">Bấm vào thẻ để lật · ← → đổi thẻ · P nghe · S lưu{flipped ? " · 1-4 chấm" : ""}</span>
       </div>
       <div className="flex items-center justify-center gap-3">
         <button className={button} type="button" aria-label="Thẻ trước" onClick={() => go(index - 1)}>‹</button>
