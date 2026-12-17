@@ -87,7 +87,8 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
   const [audioError, setAudioError] = useState(false);
   const [filter, setFilter] = useState<CardFilter>("all");
   const [random, setRandom] = useState(false);
-  const [quiz, setQuiz] = useState(false);
+  const [mode, setMode] = useState<"cards" | "quiz" | "exam">("cards");
+  const quiz = mode !== "cards";
   const [queue, setQueue] = useState<CardEntry[] | null>(null);
   const { reviews } = useGoetheProgress();
   const saved = useSavedWords();
@@ -148,8 +149,8 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center gap-2" aria-label="Kiểu học">
-        <button type="button" className={tab + (!quiz ? " bg-[var(--brand)] text-[var(--surface)]" : "")} aria-pressed={!quiz} onClick={() => setQuiz(false)}>Flashcard</button>
-        <button type="button" className={tab + (quiz ? " bg-[var(--brand)] text-[var(--surface)]" : "")} aria-pressed={quiz} onClick={() => setQuiz(true)}>Trắc nghiệm</button>
+        {([["cards", "Flashcard"], ["quiz", "Trắc nghiệm"], ["exam", "Đề từ vựng"]] as const).map(([id, label]) =>
+          <button key={id} type="button" className={tab + (mode === id ? " bg-[var(--brand)] text-[var(--surface)]" : "")} aria-pressed={mode === id} onClick={() => setMode(id)}>{label}</button>)}
         {onOpenSaved && <button type="button" className={tab + " ml-auto"} onClick={onOpenSaved}><Bookmark size={18} />Từ đã lưu <span className="rounded-full bg-[var(--brand-soft)] px-2 text-sm">{saved.length}</span></button>}
       </div>
       {!quiz && <div className="flex items-center gap-2" aria-label="Lọc thẻ">
@@ -163,7 +164,7 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
         <button type="button" aria-pressed={reverse} aria-label={reverse ? "Đang học Việt sang Đức" : "Đang học Đức sang Việt"} onClick={() => { setReverse(!reverse); setFlipped(false); }}
           className="flex min-h-11 items-center gap-1 rounded-full border border-[var(--border)] px-3 text-sm font-semibold"><ArrowLeftRight size={16} />{reverse ? "Việt → Đức" : "Đức → Việt"}</button>
       </div>}
-      {quiz ? <WordQuiz key={entries.length + ":" + filter + random} entries={entries} /> : !entry
+      {quiz ? <WordQuiz key={mode + ":" + entries.length + ":" + filter + random} entries={entries} exam={mode === "exam"} /> : !entry
         ? <p className="rounded-xl border border-[var(--border)] bg-[var(--surface)] p-4">Không có thẻ nào ở mục này. Chọn mục khác ở dưới.</p> : <>
       <div className="flex items-center gap-3">
         <div className="h-2.5 grow overflow-hidden rounded-full bg-[var(--border)]" role="progressbar" aria-label="Tiến độ phiên học" aria-valuemin={1} aria-valuemax={entries.length} aria-valuenow={index + 1}>

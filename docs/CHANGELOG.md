@@ -20,3 +20,4 @@
 - 5.597 ví dụ do Codex viết (`research/ex60`, gộp bằng `scripts/merge-examples.mjs`), nhãn "Ví dụ do AI viết, chưa được kiểm chứng". Chưa ai đọc lại ngữ pháp từng câu.
 - Ảnh nền theo chủ đề: `public/bg/<mã chủ đề>.jpg`, thêm ảnh thì chạy `node scripts/list-bg.mjs`. Đang có 22/26; thiếu haustiere, wissenschaft, person, wirtschaft (dùng tạm ảnh Alps).
 - Trắc nghiệm theo bố cục trang mẫu: vào là có câu hỏi (mặc định Đức→Việt), nhãn tiếng, nút lưu, ✓ ✕, "Xem ví dụ"; kiểu đề khác gom vào "Tuỳ chọn đề". Chấm ngay thì ghi lịch ôn từng câu; không cho nghe trước khi trả lời nếu nghe là lộ đáp án.
+- Tách hai tab: "Trắc nghiệm" (luyện, chấm ngay, 5 kiểu câu hỏi) và "Đề từ vựng" (20 câu trộn dạng, trình bày như giấy thi, nộp bài mới chấm và ghi lịch ôn). Bỏ nút "Chấm ngay".

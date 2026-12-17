@@ -69,9 +69,19 @@ try {
   await page.locator("main button[lang=vi]").first().click(); // bấm chuột rồi Enter vẫn phải sang câu
   await page.keyboard.press("Enter");
   await page.getByText("Câu 3 / 20").waitFor();
-  await page.getByText(/^Tuỳ chọn đề/).click();
+  await page.getByText(/^Kiểu câu hỏi/).click();
   await page.getByRole("button", { name: "Việt → Đức", exact: true }).click();
   assert.equal(await page.getByRole("button", { name: "Nghe", exact: true }).count(), 0, "Việt → Đức không được nghe trước khi trả lời");
+
+  // Đề từ vựng: không chấm từng câu, nộp bài mới có điểm và mới ghi lịch ôn
+  await page.getByRole("button", { name: "Đề từ vựng", exact: true }).click();
+  const beforeExam = await reviewCount();
+  await page.keyboard.press("1");
+  assert.equal(await page.getByRole("status").filter({ hasText: /Chính xác|Đáp án đúng/ }).count(), 0, "đề thi không được chấm trước khi nộp");
+  assert.equal(await reviewCount(), beforeExam, "chưa nộp thì chưa ghi lịch ôn");
+  await page.getByRole("button", { name: /^Nộp bài và chấm/ }).click();
+  await page.getByText(/^\d+\/20$/).waitFor();
+  assert.ok((await reviewCount()) > beforeExam, "nộp bài phải ghi lịch ôn");
 
   await page.goto(base + "/goethe-b2/bai-tap?topic=umwelt");
   await page.getByRole("button", { name: "Câu tiếp theo" }).click();

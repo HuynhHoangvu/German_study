@@ -11,7 +11,7 @@ import type { CardEntry } from "./GoetheBank";
 type Mode = "de-vi" | "vi-de" | "listen" | "cloze" | "article";
 type Kind = Mode | "mixed";
 const SIZE = 20;
-const modes: [Kind, string][] = [["de-vi", "Đức → Việt"], ["mixed", "Đề tổng hợp"], ["vi-de", "Việt → Đức"], ["listen", "Nghe → Việt"], ["cloze", "Điền vào câu"], ["article", "Mạo từ der/die/das"]];
+const modes: [Kind, string][] = [["de-vi", "Đức → Việt"], ["vi-de", "Việt → Đức"], ["listen", "Nghe → Việt"], ["cloze", "Điền vào câu"], ["article", "Mạo từ der/die/das"]];
 type Option = { label: string; ok: boolean };
 type Question = { prompt: string; promptLang: "de" | "vi"; hint?: string; title: string; options: Option[]; optionLang: "de" | "vi"; speak: boolean };
 
@@ -110,11 +110,13 @@ const flags = {
   vi: { label: "Tiếng Việt", style: { background: "#da251d", color: "#ff0" }, mark: "★" },
 };
 
-export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
+// Trắc nghiệm: luyện, chọn là chấm ngay. exam: đề trộn nhiều dạng, làm hết rồi nộp mới chấm.
+export default function WordQuiz({ entries, exam = false }: { entries: CardEntry[]; exam?: boolean }) {
+  const first: Kind = exam ? "mixed" : "de-vi";
+  const instant = !exam;
   // Component chỉ được gắn sau khi bấm tab Trắc nghiệm (phía client), nên tạo đề ngẫu nhiên ngay được.
-  const [session, setSession] = useState<Session | null>(() => entries.length > 3 ? newSession("de-vi", entries) : null);
-  const [kind, setKind] = useState<Kind>("de-vi");
-  const [instant, setInstant] = useState(true); // chấm ngay sau mỗi câu, tắt thì làm hết rồi nộp
+  const [session, setSession] = useState<Session | null>(() => entries.length > 3 ? newSession(first, entries) : null);
+  const [kind, setKind] = useState<Kind>(first);
   const saved = useSavedWords();
 
   function start(nextKind: Kind, only?: CardEntry[]) { setKind(nextKind); setSession(newSession(nextKind, entries, only)); }
@@ -153,11 +155,10 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
 
   if (!session) return <p className="rounded-xl border border-[var(--border)] p-4">Cần ít nhất 4 thẻ để làm trắc nghiệm.</p>;
   const chip = (on: boolean) => "min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium" + (on ? " bg-[var(--brand-soft)] font-bold" : "");
-  const settings = <details className="rounded-2xl border border-[var(--border)] px-4 py-2">
-    <summary className="cursor-pointer py-1 text-sm font-semibold">Tuỳ chọn đề · {modes.find(([id]) => id === kind)?.[1]}</summary>
-    <div className="flex flex-wrap gap-2 py-2" aria-label="Kiểu đề">
+  const settings = !exam && <details className="rounded-2xl border border-[var(--border)] px-4 py-2">
+    <summary className="cursor-pointer py-1 text-sm font-semibold">Kiểu câu hỏi · {modes.find(([id]) => id === kind)?.[1]}</summary>
+    <div className="flex flex-wrap gap-2 py-2" aria-label="Kiểu câu hỏi">
       {modes.map(([id, label]) => <button key={id} type="button" className={chip(kind === id)} aria-pressed={kind === id} onClick={() => start(id)}>{label}</button>)}
-      <button type="button" className={chip(instant)} aria-pressed={instant} onClick={() => { setInstant(!instant); start(kind); }}>Chấm ngay</button>
     </div>
   </details>;
   const big = "min-h-12 rounded-2xl px-6 font-bold";
@@ -170,12 +171,12 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
   if (done) {
     const wrong = items.filter((_, i) => !isRight(i)).map((item) => item.entry);
     return <div className="space-y-4">
-      <div className="space-y-3 rounded-3xl p-8 text-center shadow-md" style={landscape}>
+      <div className={"space-y-3 rounded-3xl p-8 text-center " + (exam ? "border-2 border-[var(--border)] bg-[var(--surface)]" : "shadow-md")} style={exam ? undefined : landscape}>
         <p className="text-4xl font-extrabold">{right}/{items.length}</p>
         <p className="font-semibold">{Math.round((right / items.length) * 100)}% câu đúng</p>
         <div className="flex flex-wrap justify-center gap-2">
-          {wrong.length > 0 && <button type="button" className={big + " bg-white/85"} onClick={() => start(session.kind, wrong)}>Làm lại {wrong.length} câu sai</button>}
-          <button type="button" className={big + " bg-white/85"} onClick={() => start(session.kind)}>Đề mới</button>
+          {wrong.length > 0 && <button type="button" className={big + (exam ? " border border-[var(--border)]" : " bg-white/85")} onClick={() => start(session.kind, wrong)}>Làm lại {wrong.length} câu sai</button>}
+          <button type="button" className={big + (exam ? " border border-[var(--border)]" : " bg-white/85")} onClick={() => start(session.kind)}>{exam ? "Đề mới" : "Lượt mới"}</button>
         </div>
       </div>
       <ol className="space-y-3">
@@ -208,7 +209,11 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
         </div>
         <span className="text-sm font-semibold">Câu {at + 1} / {items.length}</span>
       </div>
-      <div className="flex min-h-64 flex-col items-center rounded-3xl p-5 text-center shadow-md" style={landscapeFor(entry.topic)}>
+      {exam ? <div className="rounded-2xl border-2 border-[var(--border)] bg-[var(--surface)] p-5">
+        <p className="text-sm font-semibold opacity-70">Câu {at + 1}. {q.title}</p>
+        <p lang={q.promptLang} className="mt-3 text-2xl font-bold sm:text-3xl">{q.prompt}</p>
+        {q.hint && <p lang="vi" className="mt-2 opacity-80">{q.hint}</p>}
+      </div> : <><div className="flex min-h-64 flex-col items-center rounded-3xl p-5 text-center shadow-md" style={landscapeFor(entry.topic)}>
         <div className="flex w-full items-center justify-between">
           <span className="flex items-center gap-2 rounded-full bg-white/75 px-3 py-1 text-sm font-bold">
             <span aria-hidden className="flex h-4 w-6 items-center justify-center rounded-sm text-[10px]" style={flag.style}>{flag.mark}</span>{flag.label}
@@ -226,8 +231,8 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
       <div className="flex items-center justify-between gap-3">
         <p className="text-lg font-bold">{q.title}</p>
         {instant && <p className="flex shrink-0 items-center gap-1 font-semibold text-[var(--ok)]"><Check size={18} />{right} đúng</p>}
-      </div>
-      <div className="grid gap-3 sm:grid-cols-2">
+      </div></>}
+      <div className={"grid gap-3" + (exam ? "" : " sm:grid-cols-2")}>
         {q.options.map((option, i) => {
           const good = shown && option.ok;
           const bad = shown && !option.ok && answers[at] === i;
