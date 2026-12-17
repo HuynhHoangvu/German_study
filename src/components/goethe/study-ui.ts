@@ -1,14 +1,10 @@
 import type { CSSProperties } from "react";
 
-// Nền phong cảnh vẽ bằng CSS (trời, đồi, hồ), tự thiết kế, chữ luôn tối vì nền luôn sáng.
+// Ảnh phong cảnh Alps (public/study-bg.jpg, tạo bằng công cụ tạo ảnh). Lớp trắng mờ ở giữa giữ chữ tối luôn dễ đọc.
 export const landscape: CSSProperties = {
   color: "#14532d",
   backgroundColor: "#cdeaf3",
-  backgroundImage: [
-    "radial-gradient(ellipse 60% 22% at 22% 108%, #3f9a5d 0 62%, transparent 63%)",
-    "radial-gradient(ellipse 70% 26% at 78% 110%, #2f7f4d 0 62%, transparent 63%)",
-    "radial-gradient(ellipse 90% 18% at 50% 92%, #8fcfd8 0 60%, transparent 61%)",
-    "radial-gradient(circle at 50% 13%, #ffe39a 0 7%, transparent 7.5%)",
-    "linear-gradient(180deg, #bfe3f1 0%, #eaf5e4 70%, #cfe8c6 100%)",
-  ].join(","),
+  backgroundImage: "radial-gradient(ellipse 70% 55% at 50% 50%, rgba(255,255,255,0.62), rgba(255,255,255,0) 100%), url(/study-bg.jpg)",
+  backgroundSize: "cover",
+  backgroundPosition: "center",
 };
