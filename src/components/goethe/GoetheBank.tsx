@@ -138,6 +138,7 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
       else if (event.key === "ArrowLeft") grade(false);
       else if (event.key.toLowerCase() === "p") listen();
       else if (event.key.toLowerCase() === "s") toggleSaved(entry.id);
+      else if (event.key.toLowerCase() === "t" && flipped && example?.vi) setShowTranslation(!showTranslation);
     }
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
@@ -202,6 +203,7 @@ export function Cards({ entries: source, startAt = 0, onPosition, onOpenSaved }:
         <span><kbd className="rounded border border-[var(--border)] px-1.5">→</kbd> Đã nhớ</span>
         <span><kbd className="rounded border border-[var(--border)] px-1.5">P</kbd> Nghe</span>
         <span><kbd className="rounded border border-[var(--border)] px-1.5">S</kbd> Lưu</span>
+        <span><kbd className="rounded border border-[var(--border)] px-1.5">T</kbd> Dịch ví dụ</span>
       </p>
       <div className="flex flex-wrap items-center justify-center gap-2" aria-label="Tuỳ chọn thẻ">
         <button type="button" className={chip} onClick={() => go(index + 1)}>Thẻ sau</button>
