@@ -1,5 +1,6 @@
 import { expansionEntries, expansionRedemittel } from "./expansion";
 import writtenExamples from "./examples.json";
+import translations from "./translations.json";
 import { topics, getTopic } from "../topics";
 import type { VocabNode } from "../../types/topic";
 import { wortGruppen } from "../wortUpgrade";
@@ -158,6 +159,8 @@ const themes = themeRows.split("\n").map((row) => {
     ...inherited(id).filter((entry) => !entry.path?.includes("Aktuelle Trend-Themen")),
   ], (entry) => entry.de).map((entry): Entry => {
     const written = (writtenExamples as unknown as Record<string, [string, string]>)[entry.id];
+    const translated = (translations as Record<string, string>)[entry.id];
+    if (entry.examples?.length && translated && !entry.examples[0].vi) return { ...entry, examples: [{ ...entry.examples[0], vi: translated }] };
     return entry.examples?.length || !written ? entry : { ...entry, examples: [{ de: written[0], vi: written[1], ai: true }] };
   });
   const sourceTopics = handoff.topics.filter((item) => rawTopicIds.includes(item.id));
