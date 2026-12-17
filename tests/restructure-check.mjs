@@ -56,6 +56,23 @@ try {
   await weak.click();
   await page.getByRole("button", { name: "Bấm để lật thẻ" }).waitFor();
 
+  // Trắc nghiệm: vào là có câu hỏi, chấm ngay, ghi lịch ôn từ câu đầu, không lộ đáp án qua nút nghe
+  await page.goto(base + "/flashcard?chu-de=wissenschaft");
+  await page.getByRole("button", { name: "Trắc nghiệm", exact: true }).click();
+  const reviewCount = () => page.evaluate(() => Object.keys(JSON.parse(localStorage.getItem("deutsch-mindmap:goethe-b2:v1")).reviews).length);
+  const before = await reviewCount();
+  await page.keyboard.press("1");
+  await page.getByRole("status").filter({ hasText: /Chính xác|Đáp án đúng/ }).waitFor();
+  assert.equal(await reviewCount(), before + 1, "chấm ngay phải ghi lịch ôn");
+  await page.getByText("Xem ví dụ").click();
+  await page.getByRole("button", { name: "Câu tiếp theo" }).click();
+  await page.locator("main button[lang=vi]").first().click(); // bấm chuột rồi Enter vẫn phải sang câu
+  await page.keyboard.press("Enter");
+  await page.getByText("Câu 3 / 20").waitFor();
+  await page.getByText(/^Tuỳ chọn đề/).click();
+  await page.getByRole("button", { name: "Việt → Đức", exact: true }).click();
+  assert.equal(await page.getByRole("button", { name: "Nghe", exact: true }).count(), 0, "Việt → Đức không được nghe trước khi trả lời");
+
   await page.goto(base + "/goethe-b2/bai-tap?topic=umwelt");
   await page.getByRole("button", { name: "Câu tiếp theo" }).click();
   await page.reload();

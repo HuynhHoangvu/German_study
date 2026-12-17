@@ -19,3 +19,4 @@
 - Nhập 286 từ từ gói Flashcart (`scripts/import-handoff.mjs`, nguồn `flashcart-handoff`, chưa kiểm).
 - 5.597 ví dụ do Codex viết (`research/ex60`, gộp bằng `scripts/merge-examples.mjs`), nhãn "Ví dụ do AI viết, chưa được kiểm chứng". Chưa ai đọc lại ngữ pháp từng câu.
 - Ảnh nền theo chủ đề: `public/bg/<mã chủ đề>.jpg`, thêm ảnh thì chạy `node scripts/list-bg.mjs`. Đang có 22/26; thiếu haustiere, wissenschaft, person, wirtschaft (dùng tạm ảnh Alps).
+- Trắc nghiệm theo bố cục trang mẫu: vào là có câu hỏi (mặc định Đức→Việt), nhãn tiếng, nút lưu, ✓ ✕, "Xem ví dụ"; kiểu đề khác gom vào "Tuỳ chọn đề". Chấm ngay thì ghi lịch ôn từng câu; không cho nghe trước khi trả lời nếu nghe là lộ đáp án.

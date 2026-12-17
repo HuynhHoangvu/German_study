@@ -1,16 +1,17 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { Volume2 } from "lucide-react";
+import { Bookmark, Check, MessageCircle, Volume2, X } from "lucide-react";
 import { rateCard, trackWordMistake } from "@/lib/goetheProgress";
 import { speakGerman } from "@/lib/speech";
+import { toggleSaved, useSavedWords } from "@/lib/savedWords";
 import { landscape, landscapeFor } from "./study-ui";
 import type { CardEntry } from "./GoetheBank";
 
 type Mode = "de-vi" | "vi-de" | "listen" | "cloze" | "article";
 type Kind = Mode | "mixed";
 const SIZE = 20;
-const modes: [Kind, string][] = [["mixed", "Đề tổng hợp"], ["de-vi", "Đức → Việt"], ["vi-de", "Việt → Đức"], ["listen", "Nghe → Việt"], ["cloze", "Điền vào câu"], ["article", "Mạo từ der/die/das"]];
+const modes: [Kind, string][] = [["de-vi", "Đức → Việt"], ["mixed", "Đề tổng hợp"], ["vi-de", "Việt → Đức"], ["listen", "Nghe → Việt"], ["cloze", "Điền vào câu"], ["article", "Mạo từ der/die/das"]];
 type Option = { label: string; ok: boolean };
 type Question = { prompt: string; promptLang: "de" | "vi"; hint?: string; title: string; options: Option[]; optionLang: "de" | "vi"; speak: boolean };
 
@@ -73,7 +74,7 @@ function build(entry: CardEntry, mode: Mode, pool: CardEntry[], seed: number): Q
   if (mode === "article") {
     const noun = entry.de.split(" ")[1];
     return finish(["der", "die", "das"].map((label) => ({ label, ok: label === articleOf(entry) })), {
-      title: "Mạo từ nào đúng?", prompt: "___ " + noun, promptLang: "de", hint: entry.vi, optionLang: "de", speak: true });
+      title: "Mạo từ nào đúng?", prompt: "___ " + noun, promptLang: "de", hint: entry.vi, optionLang: "de", speak: false });
   }
   if (mode === "cloze") {
     const cloze = clozeOf(entry)!;
@@ -86,7 +87,7 @@ function build(entry: CardEntry, mode: Mode, pool: CardEntry[], seed: number): Q
   return finish(options, {
     title: mode === "vi-de" ? "Từ tiếng Đức nào đúng?" : "Từ này nghĩa là gì?",
     prompt: mode === "listen" ? "Nghe và chọn nghĩa đúng" : mode === "de-vi" ? entry.de : entry.vi,
-    promptLang: mode === "de-vi" ? "de" : "vi", optionLang: field, speak: true });
+    promptLang: mode === "de-vi" ? "de" : "vi", optionLang: field, speak: mode !== "vi-de" });
 }
 
 type Item = { entry: CardEntry; q: Question };
@@ -104,37 +105,45 @@ function newSession(kind: Kind, entries: CardEntry[], only?: CardEntry[]): Sessi
   return { kind, items, answers: items.map(() => null), at: 0, done: false };
 }
 
+const flags = {
+  de: { label: "Tiếng Đức", style: { background: "linear-gradient(#000 33%, #d00 33% 66%, #fc0 66%)" }, mark: "" },
+  vi: { label: "Tiếng Việt", style: { background: "#da251d", color: "#ff0" }, mark: "★" },
+};
+
 export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
-  const [session, setSession] = useState<Session | null>(null);
-  const [kind, setKind] = useState<Kind>("mixed");
+  // Component chỉ được gắn sau khi bấm tab Trắc nghiệm (phía client), nên tạo đề ngẫu nhiên ngay được.
+  const [session, setSession] = useState<Session | null>(() => entries.length > 3 ? newSession("de-vi", entries) : null);
+  const [kind, setKind] = useState<Kind>("de-vi");
   const [instant, setInstant] = useState(true); // chấm ngay sau mỗi câu, tắt thì làm hết rồi nộp
-  // Chỉ tạo đề sau khi vào trang, vì đề được xáo ngẫu nhiên.
-  const current = session ?? (entries.length > 3 ? null : undefined);
+  const saved = useSavedWords();
 
   function start(nextKind: Kind, only?: CardEntry[]) { setKind(nextKind); setSession(newSession(nextKind, entries, only)); }
+  function record(entry: CardEntry, ok: boolean) { rateCard(entry.id, ok ? "Good" : "Again"); trackWordMistake(entry.id, entry, ok); }
   function pick(choice: number) {
-    if (instant && session && !session.done && session.answers[session.at] === null) speakGerman(session.items[session.at].entry.de);
-    setSession((prev) => prev && !prev.done && prev.items[prev.at].q.options[choice] && !(instant && prev.answers[prev.at] !== null) ? { ...prev, answers: prev.answers.map((value, i) => i === prev.at ? choice : value) } : prev);
+    if (!session || session.done) return;
+    const { entry, q } = session.items[session.at];
+    if (!q.options[choice] || (instant && session.answers[session.at] !== null)) return;
+    if (instant) { record(entry, q.options[choice].ok); speakGerman(entry.de); } // ghi ngay, thoát giữa chừng không mất
+    setSession({ ...session, answers: session.answers.map((value, i) => i === session.at ? choice : value) });
   }
   function move(delta: number) { setSession((prev) => prev && { ...prev, at: Math.min(Math.max(prev.at + delta, 0), prev.items.length - 1) }); }
-  function advance() { if (session && session.at < session.items.length - 1) move(1); else submit(); }
   function submit() {
     if (!session) return;
-    session.items.forEach(({ entry, q }, i) => {
-      const ok = session.answers[i] !== null && q.options[session.answers[i]!].ok;
-      rateCard(entry.id, ok ? "Good" : "Again");
-      trackWordMistake(entry.id, entry, ok);
-    });
+    if (!instant) session.items.forEach(({ entry, q }, i) => record(entry, session.answers[i] !== null && q.options[session.answers[i]!].ok));
     setSession({ ...session, done: true });
   }
+  function advance() { if (session && session.at < session.items.length - 1) move(1); else submit(); }
 
   useEffect(() => {
-    // 1-4 chọn đáp án, ← → đổi câu
+    // 1-4 chọn đáp án, Enter sang câu, ← → đổi câu khi làm kiểu nộp bài
     function onKey(event: KeyboardEvent) {
-      if (!session || session.done || /INPUT|SELECT|TEXTAREA/.test((event.target as HTMLElement).tagName)) return;
+      const target = event.target as HTMLElement;
+      if (!session || session.done || /INPUT|SELECT|TEXTAREA/.test(target.tagName) || event.ctrlKey || event.metaKey) return;
+      const confirm = event.key === "Enter" || event.key === " ";
+      if (confirm && target.closest("summary, button:not(:disabled)")) return;
       const choice = "1234".indexOf(event.key);
       if (choice >= 0) pick(choice);
-      else if (instant && (event.key === "Enter" || event.key === " ") && session.answers[session.at] !== null) { event.preventDefault(); advance(); }
+      else if (instant && confirm && session.answers[session.at] !== null) { event.preventDefault(); advance(); }
       else if (!instant && event.key === "ArrowRight") move(1);
       else if (!instant && event.key === "ArrowLeft") move(-1);
     }
@@ -142,90 +151,125 @@ export default function WordQuiz({ entries }: { entries: CardEntry[] }) {
     return () => window.removeEventListener("keydown", onKey);
   });
 
-  if (entries.length < 4) return <p className="rounded-xl border border-[var(--border)] p-4">Cần ít nhất 4 thẻ để làm trắc nghiệm.</p>;
-  const toggle = <button type="button" aria-pressed={instant} onClick={() => setInstant(!instant)} className={"min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium" + (instant ? " bg-[var(--brand-soft)] font-bold" : "")}>Chấm ngay</button>;
-  const tabs = <div className="flex flex-wrap gap-2" aria-label="Kiểu đề">
-    {toggle}{modes.map(([id, label]) => <button key={id} type="button" className={"min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium" + (kind === id ? " bg-[var(--brand-soft)] font-bold" : "")} aria-pressed={kind === id} onClick={() => start(id)}>{label}</button>)}
-  </div>;
+  if (!session) return <p className="rounded-xl border border-[var(--border)] p-4">Cần ít nhất 4 thẻ để làm trắc nghiệm.</p>;
+  const chip = (on: boolean) => "min-h-9 rounded-full border border-[var(--border)] px-3 text-sm font-medium" + (on ? " bg-[var(--brand-soft)] font-bold" : "");
+  const settings = <details className="rounded-2xl border border-[var(--border)] px-4 py-2">
+    <summary className="cursor-pointer py-1 text-sm font-semibold">Tuỳ chọn đề · {modes.find(([id]) => id === kind)?.[1]}</summary>
+    <div className="flex flex-wrap gap-2 py-2" aria-label="Kiểu đề">
+      {modes.map(([id, label]) => <button key={id} type="button" className={chip(kind === id)} aria-pressed={kind === id} onClick={() => start(id)}>{label}</button>)}
+      <button type="button" className={chip(instant)} aria-pressed={instant} onClick={() => { setInstant(!instant); start(kind); }}>Chấm ngay</button>
+    </div>
+  </details>;
   const big = "min-h-12 rounded-2xl px-6 font-bold";
-  if (!current) return <div className="space-y-4">{tabs}
-    <div className="space-y-3 rounded-3xl p-8 text-center shadow-md" style={landscape}>
-      <p className="text-2xl font-extrabold">Bài kiểm tra {Math.min(SIZE, entries.length)} câu</p>
-      <button type="button" className={big + " bg-[var(--brand)] text-[var(--surface)]"} onClick={() => start(kind)}>Bắt đầu làm bài</button>
-    </div></div>;
-  if (!current.items.length) return <div className="space-y-4">{tabs}<p className="rounded-xl border border-[var(--border)] p-4">Bộ này không có từ hợp kiểu đề đang chọn. Chọn kiểu khác.</p></div>;
+  if (!session.items.length) return <div className="space-y-4"><p className="rounded-xl border border-[var(--border)] p-4">Bộ này không có từ hợp kiểu đề đang chọn. Chọn kiểu khác.</p>{settings}</div>;
 
-  const { items, answers, at, done } = current;
-  const right = items.filter(({ q }, i) => answers[i] !== null && q.options[answers[i]!].ok).length;
+  const { items, answers, at, done } = session;
+  const isRight = (i: number) => answers[i] !== null && items[i].q.options[answers[i]!].ok;
+  const right = items.filter((_, i) => isRight(i)).length;
   const letters = ["A", "B", "C", "D"];
   if (done) {
-    const wrong = items.filter(({ q }, i) => !(answers[i] !== null && q.options[answers[i]!].ok)).map((item) => item.entry);
-    return <div className="space-y-4">{tabs}
+    const wrong = items.filter((_, i) => !isRight(i)).map((item) => item.entry);
+    return <div className="space-y-4">
       <div className="space-y-3 rounded-3xl p-8 text-center shadow-md" style={landscape}>
         <p className="text-4xl font-extrabold">{right}/{items.length}</p>
         <p className="font-semibold">{Math.round((right / items.length) * 100)}% câu đúng</p>
         <div className="flex flex-wrap justify-center gap-2">
-          {wrong.length > 0 && <button type="button" className={big + " bg-white/85"} onClick={() => start(current.kind, wrong)}>Làm lại {wrong.length} câu sai</button>}
-          <button type="button" className={big + " bg-white/85"} onClick={() => start(current.kind)}>Đề mới</button>
+          {wrong.length > 0 && <button type="button" className={big + " bg-white/85"} onClick={() => start(session.kind, wrong)}>Làm lại {wrong.length} câu sai</button>}
+          <button type="button" className={big + " bg-white/85"} onClick={() => start(session.kind)}>Đề mới</button>
         </div>
       </div>
       <ol className="space-y-3">
-        {items.map(({ q }, i) => {
-          const ok = answers[i] !== null && q.options[answers[i]!].ok;
-          return <li key={i} className={"rounded-2xl border-2 p-4 " + (ok ? "border-[var(--ok)] bg-[var(--ok-soft)]" : "border-[var(--bad)] bg-[var(--bad-soft)]")}>
-            <p className="text-sm font-semibold">Câu {i + 1} · {ok ? "Đúng" : answers[i] === null ? "Chưa trả lời" : "Sai"}</p>
-            <p lang={q.promptLang} className="mt-1 text-lg font-bold">{q.prompt}</p>
-            {q.hint && <p lang="vi" className="text-sm">{q.hint}</p>}
-            <p className="mt-2">Đáp án: <b lang={q.optionLang}>{q.options.find((option) => option.ok)?.label}</b></p>
-            {!ok && answers[i] !== null && <p>Bạn chọn: <span lang={q.optionLang}>{q.options[answers[i]!].label}</span></p>}
-          </li>;
-        })}
+        {items.map(({ q }, i) => <li key={i} className={"rounded-2xl border-2 p-4 " + (isRight(i) ? "border-[var(--ok)] bg-[var(--ok-soft)]" : "border-[var(--bad)] bg-[var(--bad-soft)]")}>
+          <p className="text-sm font-semibold">Câu {i + 1} · {isRight(i) ? "Đúng" : answers[i] === null ? "Chưa trả lời" : "Sai"}</p>
+          <p lang={q.promptLang} className="mt-1 text-lg font-bold">{q.prompt}</p>
+          {q.hint && <p lang="vi" className="text-sm">{q.hint}</p>}
+          <p className="mt-2">Đáp án: <b lang={q.optionLang}>{q.options.find((option) => option.ok)?.label}</b></p>
+          {!isRight(i) && answers[i] !== null && <p>Bạn chọn: <span lang={q.optionLang}>{q.options[answers[i]!].label}</span></p>}
+        </li>)}
       </ol>
+      {settings}
     </div>;
   }
 
   const { q, entry } = items[at];
   const answered = answers.filter((value) => value !== null).length;
+  const shown = instant && answers[at] !== null;
+  const flag = flags[q.promptLang];
+  const isSaved = saved.includes(entry.id);
+  const example = entry.examples?.[0];
+  const round = "flex h-11 w-11 items-center justify-center rounded-full bg-white/85";
+  const key = "rounded-md border border-[var(--border)] px-2 py-0.5 text-xs font-semibold";
+  const last = at === items.length - 1;
   return (
     <div className="space-y-4">
-      {tabs}
       <div className="flex items-center gap-3">
-        <div className="h-2.5 grow overflow-hidden rounded-full bg-[var(--border)]" role="progressbar" aria-label="Đã làm" aria-valuemin={0} aria-valuemax={items.length} aria-valuenow={answered}>
-          <div className="h-full rounded-full bg-[var(--ok)] transition-all" style={{ width: (answered / items.length) * 100 + "%" }} />
+        <div className="h-2.5 grow overflow-hidden rounded-full bg-[var(--border)]" role="progressbar" aria-label="Tiến độ bài" aria-valuemin={0} aria-valuemax={items.length} aria-valuenow={instant ? at + 1 : answered}>
+          <div className="h-full rounded-full bg-[var(--ok)] transition-all" style={{ width: ((instant ? at + 1 : answered) / items.length) * 100 + "%" }} />
         </div>
         <span className="text-sm font-semibold">Câu {at + 1} / {items.length}</span>
       </div>
-      <div className="flex min-h-56 flex-col items-center justify-center gap-3 rounded-3xl p-5 text-center shadow-md" style={landscapeFor(entry.topic)}>
-        <div className="flex w-full justify-end">
-          <button type="button" aria-label="Nghe" className="flex h-11 w-11 items-center justify-center rounded-full bg-white/80" onClick={() => speakGerman(entry.de)}><Volume2 size={20} /></button>
+      <div className="flex min-h-64 flex-col items-center rounded-3xl p-5 text-center shadow-md" style={landscapeFor(entry.topic)}>
+        <div className="flex w-full items-center justify-between">
+          <span className="flex items-center gap-2 rounded-full bg-white/75 px-3 py-1 text-sm font-bold">
+            <span aria-hidden className="flex h-4 w-6 items-center justify-center rounded-sm text-[10px]" style={flag.style}>{flag.mark}</span>{flag.label}
+          </span>
+          <span className="flex gap-2">
+            {(q.speak || shown) && <button type="button" aria-label="Nghe" className={round} onClick={() => speakGerman(entry.de)}><Volume2 size={20} /></button>}
+            <button type="button" aria-label={isSaved ? "Bỏ lưu từ" : "Lưu từ"} aria-pressed={isSaved} className={round} onClick={() => toggleSaved(entry.id)}><Bookmark size={20} fill={isSaved ? "currentColor" : "none"} /></button>
+          </span>
         </div>
-        <p lang={q.promptLang} className={(q.prompt.includes("_") && q.prompt.length > 20 ? "text-2xl sm:text-3xl" : "text-4xl sm:text-5xl") + " font-extrabold"}>{q.prompt}</p>
-        {q.hint && <p lang="vi" className="rounded-xl bg-white/70 px-3 py-1 font-medium">{q.hint}</p>}
+        <div className="flex grow flex-col items-center justify-center gap-3">
+          <p lang={q.promptLang} className={(q.prompt.length > 20 ? "text-2xl sm:text-3xl" : "text-4xl sm:text-5xl") + " font-extrabold" + (q.promptLang === "de" ? " font-serif" : "")}>{q.prompt}</p>
+          {q.hint && <p lang="vi" className="rounded-xl bg-white/70 px-3 py-1 font-medium">{q.hint}</p>}
+        </div>
       </div>
-      <p className="text-lg font-bold">{q.title}</p>
+      <div className="flex items-center justify-between gap-3">
+        <p className="text-lg font-bold">{q.title}</p>
+        {instant && <p className="flex shrink-0 items-center gap-1 font-semibold text-[var(--ok)]"><Check size={18} />{right} đúng</p>}
+      </div>
       <div className="grid gap-3 sm:grid-cols-2">
         {q.options.map((option, i) => {
-          const shown = instant && answers[at] !== null;
-          const style = shown ? (option.ok ? "border-[var(--ok)] bg-[var(--ok-soft)]" : answers[at] === i ? "border-[var(--bad)] bg-[var(--bad-soft)]" : "border-[var(--border)] opacity-60")
-            : answers[at] === i ? "border-[var(--brand)] bg-[var(--brand-soft)]" : "border-[var(--border)]";
-          return <button key={option.label} type="button" lang={q.optionLang} aria-pressed={answers[at] === i} disabled={shown} onClick={() => pick(i)}
-          className={"flex min-h-16 items-center gap-3 rounded-2xl border-2 bg-[var(--surface)] px-3 text-left text-lg font-semibold " + style}>
-          <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[var(--brand-soft)] font-bold">{letters[i]}</span>{option.label}</button>;
+          const good = shown && option.ok;
+          const bad = shown && !option.ok && answers[at] === i;
+          const picked = !shown && answers[at] === i;
+          return <button key={option.label} type="button" lang={q.optionLang} aria-pressed={picked} disabled={shown} onClick={() => pick(i)}
+            className={"flex min-h-16 items-center gap-3 rounded-2xl border-2 px-3 text-left text-lg font-semibold " + (good ? "border-[var(--ok)] bg-[var(--ok-soft)]" : bad ? "border-[var(--bad)] bg-[var(--bad-soft)] text-[var(--bad)]" : picked ? "border-[var(--brand)] bg-[var(--brand-soft)]" : "border-[var(--border)] bg-[var(--surface)]")}>
+            <span className={"flex h-9 w-9 shrink-0 items-center justify-center rounded-lg font-bold " + (good ? "bg-[var(--ok)] text-[var(--surface)]" : bad ? "bg-[var(--bad)] text-[var(--surface)]" : "bg-[var(--brand-soft)]")}>{letters[i]}</span>
+            <span className="grow">{option.label}</span>
+            {good && <Check size={20} className="shrink-0" />}{bad && <X size={20} className="shrink-0" />}
+          </button>;
         })}
       </div>
-      {instant ? <div className="flex flex-wrap items-center justify-between gap-3">
-        <p role="status" className="font-bold">{answers[at] === null ? "" : q.options[answers[at]!].ok ? "Chính xác!" : "Đáp án đúng là " + q.options.find((option) => option.ok)?.label}</p>
-        <button type="button" disabled={answers[at] === null} onClick={advance} className={big + " bg-[var(--brand)] text-[var(--surface)] disabled:opacity-40"}>{at === items.length - 1 ? "Xem kết quả" : "Câu tiếp theo"}</button>
-      </div> : <>
-      <div className="flex flex-wrap gap-1.5" aria-label="Danh sách câu">
-        {items.map((_, i) => <button key={i} type="button" aria-label={"Câu " + (i + 1)} aria-current={i === at} onClick={() => setSession({ ...current, at: i })}
-          className={"h-9 w-9 rounded-lg border text-sm font-semibold " + (i === at ? "border-[var(--brand)] bg-[var(--brand)] text-[var(--surface)]" : answers[i] !== null ? "border-[var(--ok)] bg-[var(--ok-soft)]" : "border-[var(--border)]")}>{i + 1}</button>)}
-      </div>
-      <div className="flex gap-3">
-        <button type="button" className={big + " border border-[var(--border)]"} disabled={at === 0} onClick={() => move(-1)}>Câu trước</button>
-        <button type="button" className={big + " border border-[var(--border)]"} disabled={at === items.length - 1} onClick={() => move(1)}>Câu sau</button>
-        <button type="button" className={big + " ml-auto bg-[var(--brand)] text-[var(--surface)]"} onClick={submit}>Nộp bài và chấm{answered < items.length ? " (" + answered + "/" + items.length + ")" : ""}</button>
-      </div></>}
+      {shown ? <>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p role="status" className={"flex items-center gap-2 font-bold " + (isRight(at) ? "text-[var(--ok)]" : "text-[var(--bad)]")}>
+            <span className={"flex h-7 w-7 shrink-0 items-center justify-center rounded-full text-[var(--surface)] " + (isRight(at) ? "bg-[var(--ok)]" : "bg-[var(--bad)]")}>{isRight(at) ? <Check size={16} /> : <X size={16} />}</span>
+            {isRight(at) ? "Chính xác!" : "Đáp án đúng là " + q.options.find((option) => option.ok)?.label}
+          </p>
+          <button type="button" onClick={advance} className={big + " ml-auto bg-[var(--ok)] text-[var(--surface)]"}>{last ? "Xem kết quả" : "Câu tiếp theo"}</button>
+        </div>
+        {example && <details key={at}>
+          <summary className="flex w-fit cursor-pointer items-center gap-2 py-1 font-semibold text-[var(--ok)]"><MessageCircle size={18} />Xem ví dụ</summary>
+          <div className="mt-2 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-3">
+            <p lang="de">{example.de}</p>
+            {example.vi && <p lang="vi" className="mt-1 opacity-80">{example.vi}</p>}
+            {example.ai && <p className="mt-2 text-xs opacity-70">Ví dụ do AI viết, chưa được kiểm chứng.</p>}
+          </div>
+        </details>}
+        <p className="hidden items-center justify-center gap-2 text-sm opacity-70 sm:flex"><kbd className={key}>Enter</kbd> Tiếp tục</p>
+      </> : instant && <p className="hidden items-center justify-center gap-2 text-sm opacity-70 sm:flex"><kbd className={key}>1 – 4</kbd> Chọn đáp án</p>}
+      {!instant && <>
+        <div className="flex flex-wrap gap-1.5" aria-label="Danh sách câu">
+          {items.map((_, i) => <button key={i} type="button" aria-label={"Câu " + (i + 1)} aria-current={i === at} onClick={() => setSession({ ...session, at: i })}
+            className={"h-9 w-9 rounded-lg border text-sm font-semibold " + (i === at ? "border-[var(--brand)] bg-[var(--brand)] text-[var(--surface)]" : answers[i] !== null ? "border-[var(--ok)] bg-[var(--ok-soft)]" : "border-[var(--border)]")}>{i + 1}</button>)}
+        </div>
+        <div className="flex flex-wrap gap-3">
+          <button type="button" className={big + " border border-[var(--border)]"} disabled={at === 0} onClick={() => move(-1)}>Câu trước</button>
+          <button type="button" className={big + " border border-[var(--border)]"} disabled={last} onClick={() => move(1)}>Câu sau</button>
+          <button type="button" className={big + " ml-auto bg-[var(--brand)] text-[var(--surface)]"} onClick={submit}>Nộp bài và chấm{answered < items.length ? " (" + answered + "/" + items.length + ")" : ""}</button>
+        </div>
+      </>}
+      {settings}
     </div>
   );
 }
