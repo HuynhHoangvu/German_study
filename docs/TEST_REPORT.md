@@ -25,3 +25,9 @@ M01 có khoảng 17 phút 52 giây lời đọc tổng hợp khi tính đủ lư
 - Chưa kiểm: âm thanh dự phòng Google trên máy người dùng; migration bằng dữ liệu cũ thật (chỉ chạy được trên dữ liệu giả lập, chưa viết test tự động).
 
 - `tests/restructure-check.mjs` PASS: chuyển trạng thái cũ sang lịch ôn, Quên vào sổ lỗi, nhớ vị trí bài tập sau tải lại, nhớ nhánh mindmap đã mở rộng. Test migration chỉ xác nhận có tạo lịch ôn cho chủ đề, chưa so từng id.
+
+## Flashcard và Trắc nghiệm (đợt mới)
+- tsc, eslint, build sạch; `tests/restructure-check.mjs` và `tests/goethe-b2-smoke.mjs` PASS.
+- Chụp màn hình 1280 px và 390 px: không tràn ngang, không lỗi console; chế độ tối đọc được.
+- Thử tay bằng Playwright: phím Space, T, S; nút lưu giữ sau tải lại; trắc nghiệm chấm và sang câu; âm thanh dự phòng khi không có giọng Đức (từ ngoài gói rơi về Google TTS).
+- Chưa kiểm: nghe MP3 thật trên máy, iOS/Android thật, bảng test F01-R01 của gói Flashcart.

@@ -9,3 +9,12 @@
 - Flashcard: danh sách bộ thẻ có tiến độ; dữ liệu thẻ nạp từ `/tu-vung/du-lieu` thay vì nhúng vào trang.
 - Trang Tiến độ (`/dashboard`) có tổng quan từ vựng, theo chủ đề, theo kỹ năng, 7 ngày gần nhất.
 - Sửa tràn ngang `/chu-de` ở màn hình dưới 430 px.
+
+## Đợt Flashcard và Trắc nghiệm
+- Thiết kế lại thẻ: nền phong cảnh CSS (`study-ui.ts`), nút Chưa nhớ / Đã nhớ (Quên / Nhớ trong SRS), nút nghe, lưu, xáo trộn; phím ← → Space P S T.
+- Con mắt xem bản dịch ví dụ (phím T); 51 ví dụ gốc được dịch (`src/data/goethe/translations.json`).
+- Trắc nghiệm (`WordQuiz.tsx`): Đức→Việt, Việt→Đức, Nghe→Việt, đáp án A-D, phím 1-4, làm lại từ sai; kết quả vào lịch ôn và sổ lỗi.
+- Từ đã lưu (`savedWords.ts`, khóa `german-study:saved:v1`, có trong sao lưu).
+- Âm thanh dự phòng: MP3 eSpeak 514 từ trong `public/audio/words`, rồi mới tới Google TTS.
+- Nhập 286 từ từ gói Flashcart (`scripts/import-handoff.mjs`, nguồn `flashcart-handoff`, chưa kiểm).
+- 5.597 ví dụ do Codex viết (`research/ex60`, gộp bằng `scripts/merge-examples.mjs`), nhãn "Ví dụ do AI viết, chưa được kiểm chứng". Chưa ai đọc lại ngữ pháp từng câu.
